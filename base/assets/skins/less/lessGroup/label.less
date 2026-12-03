@@ -1,0 +1,111 @@
+@import "../skins";
+.label {
+  color: @white;
+  a&:hover,
+  a&:focus {
+    color: @white;
+  }
+}
+
+.label.label-outline {
+  color: @grey200;
+  background-color: transparent;
+  border-color: @grey200;
+}
+.label-outline {
+  border: 1px solid transparent;
+}
+
+.label-default {
+  color: @bodyColor;
+  background-color: @grey300;
+  &[href]:hover,
+  &[href]:focus {
+    color: @bodyColor200;
+    background-color: @grey200;
+  }
+  &.label-outline {
+    color: @bodyColor;
+    background-color: transparent;
+    border-color: @grey300;
+  }
+}
+
+.label-primary {
+  background-color: @btn-primary;
+  &[href]:hover,
+  &[href]:focus {
+    background-color: @btn-primary-hover;
+  }
+  &.label-outline {
+    color: @btn-primary;
+    background-color: transparent;
+    border-color: @btn-primary;
+  }
+}
+
+.label-success {
+  background-color: @btn-success;
+  &[href]:hover,
+  &[href]:focus {
+    background-color: @btn-success-hover;
+  }
+  &.label-outline {
+    color: @btn-primary;
+    background-color: transparent;
+    border-color: @btn-primary;
+  }
+}
+
+.label-info {
+  background-color: @btn-info;
+  &[href]:hover,
+  &[href]:focus {
+    background-color: @btn-info-hover;
+  }
+  &.label-outline {
+    color: @btn-info;
+    background-color: transparent;
+    border-color: @btn-info;
+  }
+}
+
+.label-warning {
+  background-color: @btn-warning;
+  &[href]:hover,
+  &[href]:focus {
+    background-color: @btn-warning-hover;
+  }
+  &.label-outline {
+    color: @btn-warning;
+    background-color: transparent;
+    border-color: @btn-warning;
+  }
+}
+
+.label-danger {
+  background-color: @btn-danger;
+  &[href]:hover,
+  &[href]:focus {
+    background-color: @btn-danger-hover;
+  }
+
+  &.label-outline {
+    color: @btn-danger;
+    background-color: transparent;
+    border-color: @btn-danger;
+  }
+}
+
+.label-dark {
+  background-color: @btn-dark;
+  &[href]:hover,
+  &[href]:focus {
+    background-color: @btn-dark-hover;
+  }
+  &.label-outline {
+    color: @btn-dark;
+    background-color: transparent;
+    border-color: @btn-dark;
+  }
+}

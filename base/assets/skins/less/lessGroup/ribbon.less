@@ -1,0 +1,289 @@
+@import "../skins";
+.ribbon {
+  background-color: transparent;
+}
+.ribbon-inner {
+  color: @white;
+  background-color: @focus;
+}
+.ribbon-bookmark .ribbon-inner:before {
+  border: 15px solid @focus;
+  border-right: 10px solid transparent;
+}
+.ribbon-bookmark.ribbon-vertical .ribbon-inner:before {
+  border-right: 15px solid @focus;
+  border-bottom: 10px solid transparent;
+}
+.ribbon-bookmark.ribbon-reverse .ribbon-inner:before {
+  border-right: 15px solid @focus;
+  border-left: 10px solid transparent;
+}
+.ribbon-bookmark.ribbon-reverse.ribbon-vertical .ribbon-inner:before {
+  border-right-color: @focus;
+  border-bottom-color: transparent;
+  border-left: 15px solid @focus;
+}
+.ribbon-corner .ribbon-inner {
+  background-color: transparent;
+}
+.ribbon-corner .ribbon-inner:before {
+  border: 30px solid transparent;
+  border-top-color: @focus;
+  border-left-color: @focus;
+}
+.ribbon-corner.ribbon-reverse .ribbon-inner:before {
+  border-right-color: @focus;
+  border-left-color: transparent;
+}
+.ribbon-corner.ribbon-bottom .ribbon-inner:before {
+  border-top-color: transparent;
+  border-bottom-color: @focus;
+}
+.ribbon-clip .ribbon-inner:after {
+  border: 7px solid transparent;
+  border-top-color: @bodyColor100;
+  border-right-color: @bodyColor100;
+}
+.ribbon-clip.ribbon-reverse .ribbon-inner:after {
+  border-right-color: transparent;
+  border-left-color: @bodyColor100;
+}
+.ribbon-clip.ribbon-bottom .ribbon-inner:after {
+  border-top-color: transparent;
+  border-bottom-color: @bodyColor100;
+}
+.ribbon-primary .ribbon-inner {
+  background-color: @color-500;
+}
+.ribbon-primary.ribbon-bookmark .ribbon-inner:before {
+  border-color: @color-500;
+  border-right-color: transparent;
+}
+.ribbon-primary.ribbon-bookmark.ribbon-reverse .ribbon-inner:before {
+  border-right-color: @color-500;
+  border-left-color: transparent;
+}
+.ribbon-primary.ribbon-bookmark.ribbon-vertical .ribbon-inner:before {
+  border-right-color: @color-500;
+  border-bottom-color: transparent;
+}
+.ribbon-primary.ribbon-bookmark.ribbon-vertical.ribbon-reverse .ribbon-inner:before {
+  border-right-color: @color-500;
+  border-bottom-color: transparent;
+  border-left-color: @color-500;
+}
+.ribbon-primary.ribbon-corner .ribbon-inner {
+  background-color: transparent;
+}
+.ribbon-primary.ribbon-corner .ribbon-inner:before {
+  border-top-color: @color-500;
+  border-left-color: @color-500;
+}
+.ribbon-primary.ribbon-corner.ribbon-reverse .ribbon-inner:before {
+  border-right-color: @color-500;
+  border-left-color: transparent;
+}
+.ribbon-primary.ribbon-corner.ribbon-bottom .ribbon-inner:before {
+  border-top-color: transparent;
+  border-bottom-color: @color-500;
+}
+.ribbon-primary .ribbon-inner:after {
+  border-top-color: @color-600;
+  border-right-color: @color-600;
+}
+.ribbon-primary.ribbon-reverse .ribbon-inner:after {
+  border-right-color: transparent;
+  border-left-color: @color-600;
+}
+.ribbon-primary.ribbon-bottom .ribbon-inner:after {
+  border-top-color: transparent;
+  border-bottom-color: @color-600;
+}
+.ribbon-success .ribbon-inner {
+  background-color: @successColor;
+}
+.ribbon-success.ribbon-bookmark .ribbon-inner:before {
+  border-color: @successColor;
+  border-right-color: transparent;
+}
+.ribbon-success.ribbon-bookmark.ribbon-reverse .ribbon-inner:before {
+  border-right-color: @successColor;
+  border-left-color: transparent;
+}
+.ribbon-success.ribbon-bookmark.ribbon-vertical .ribbon-inner:before {
+  border-right-color: @successColor;
+  border-bottom-color: transparent;
+}
+.ribbon-success.ribbon-bookmark.ribbon-vertical.ribbon-reverse .ribbon-inner:before {
+  border-right-color: @successColor;
+  border-bottom-color: transparent;
+  border-left-color: @successColor;
+}
+.ribbon-success.ribbon-corner .ribbon-inner {
+  background-color: transparent;
+}
+.ribbon-success.ribbon-corner .ribbon-inner:before {
+  border-top-color: @successColor;
+  border-left-color: @successColor;
+}
+.ribbon-success.ribbon-corner.ribbon-reverse .ribbon-inner:before {
+  border-right-color: @successColor;
+  border-left-color: transparent;
+}
+.ribbon-success.ribbon-corner.ribbon-bottom .ribbon-inner:before {
+  border-top-color: transparent;
+  border-bottom-color: @successColor;
+}
+.ribbon-success .ribbon-inner:after {
+  border-top-color: @green600;
+  border-right-color: @green600;
+}
+.ribbon-success.ribbon-reverse .ribbon-inner:after {
+  border-right-color: transparent;
+  border-left-color: @green600;
+}
+.ribbon-success.ribbon-bottom .ribbon-inner:after {
+  border-top-color: transparent;
+  border-bottom-color: @green600;
+}
+.ribbon-info .ribbon-inner {
+  background-color: @infoColor;
+}
+.ribbon-info.ribbon-bookmark .ribbon-inner:before {
+  border-color: @infoColor;
+  border-right-color: transparent;
+}
+.ribbon-info.ribbon-bookmark.ribbon-reverse .ribbon-inner:before {
+  border-right-color: @infoColor;
+  border-left-color: transparent;
+}
+.ribbon-info.ribbon-bookmark.ribbon-vertical .ribbon-inner:before {
+  border-right-color: @infoColor;
+  border-bottom-color: transparent;
+}
+.ribbon-info.ribbon-bookmark.ribbon-vertical.ribbon-reverse .ribbon-inner:before {
+  border-right-color: @infoColor;
+  border-bottom-color: transparent;
+  border-left-color: @infoColor;
+}
+.ribbon-info.ribbon-corner .ribbon-inner {
+  background-color: transparent;
+}
+.ribbon-info.ribbon-corner .ribbon-inner:before {
+  border-top-color: @infoColor;
+  border-left-color: @infoColor;
+}
+.ribbon-info.ribbon-corner.ribbon-reverse .ribbon-inner:before {
+  border-right-color: @infoColor;
+  border-left-color: transparent;
+}
+.ribbon-info.ribbon-corner.ribbon-bottom .ribbon-inner:before {
+  border-top-color: transparent;
+  border-bottom-color: @infoColor;
+}
+.ribbon-info .ribbon-inner:after {
+  border-top-color: @cyan600;
+  border-right-color: @cyan600;
+}
+.ribbon-info.ribbon-reverse .ribbon-inner:after {
+  border-right-color: transparent;
+  border-left-color: @cyan600;
+}
+.ribbon-info.ribbon-bottom .ribbon-inner:after {
+  border-top-color: transparent;
+  border-bottom-color: @cyan600;
+}
+.ribbon-warning .ribbon-inner {
+  background-color: @warningColor;
+}
+.ribbon-warning.ribbon-bookmark .ribbon-inner:before {
+  border-color: @warningColor;
+  border-right-color: transparent;
+}
+.ribbon-warning.ribbon-bookmark.ribbon-reverse .ribbon-inner:before {
+  border-right-color: @warningColor;
+  border-left-color: transparent;
+}
+.ribbon-warning.ribbon-bookmark.ribbon-vertical .ribbon-inner:before {
+  border-right-color: @warningColor;
+  border-bottom-color: transparent;
+}
+.ribbon-warning.ribbon-bookmark.ribbon-vertical.ribbon-reverse .ribbon-inner:before {
+  border-right-color: @warningColor;
+  border-bottom-color: transparent;
+  border-left-color: @warningColor;
+}
+.ribbon-warning.ribbon-corner .ribbon-inner {
+  background-color: transparent;
+}
+.ribbon-warning.ribbon-corner .ribbon-inner:before {
+  border-top-color: @warningColor;
+  border-left-color: @warningColor;
+}
+.ribbon-warning.ribbon-corner.ribbon-reverse .ribbon-inner:before {
+  border-right-color: @warningColor;
+  border-left-color: transparent;
+}
+.ribbon-warning.ribbon-corner.ribbon-bottom .ribbon-inner:before {
+  border-top-color: transparent;
+  border-bottom-color: @warningColor;
+}
+.ribbon-warning .ribbon-inner:after {
+  border-top-color: @orange600;
+  border-right-color: @orange600;
+}
+.ribbon-warning.ribbon-reverse .ribbon-inner:after {
+  border-right-color: transparent;
+  border-left-color: @orange600;
+}
+.ribbon-warning.ribbon-bottom .ribbon-inner:after {
+  border-top-color: transparent;
+  border-bottom-color: @orange600;
+}
+.ribbon-danger .ribbon-inner {
+  background-color: @dangerColor;
+}
+.ribbon-danger.ribbon-bookmark .ribbon-inner:before {
+  border-color: @dangerColor;
+  border-right-color: transparent;
+}
+.ribbon-danger.ribbon-bookmark.ribbon-reverse .ribbon-inner:before {
+  border-right-color: @dangerColor;
+  border-left-color: transparent;
+}
+.ribbon-danger.ribbon-bookmark.ribbon-vertical .ribbon-inner:before {
+  border-right-color: @dangerColor;
+  border-bottom-color: transparent;
+}
+.ribbon-danger.ribbon-bookmark.ribbon-vertical.ribbon-reverse .ribbon-inner:before {
+  border-right-color: @dangerColor;
+  border-bottom-color: transparent;
+  border-left-color: @dangerColor;
+}
+.ribbon-danger.ribbon-corner .ribbon-inner {
+  background-color: transparent;
+}
+.ribbon-danger.ribbon-corner .ribbon-inner:before {
+  border-top-color: @dangerColor;
+  border-left-color: @dangerColor;
+}
+.ribbon-danger.ribbon-corner.ribbon-reverse .ribbon-inner:before {
+  border-right-color: @dangerColor;
+  border-left-color: transparent;
+}
+.ribbon-danger.ribbon-corner.ribbon-bottom .ribbon-inner:before {
+  border-top-color: transparent;
+  border-bottom-color: @dangerColor;
+}
+.ribbon-danger .ribbon-inner:after {
+  border-top-color: #e53935;
+  border-right-color: #e53935;
+}
+.ribbon-danger.ribbon-reverse .ribbon-inner:after {
+  border-right-color: transparent;
+  border-left-color: #e53935;
+}
+.ribbon-danger.ribbon-bottom .ribbon-inner:after {
+  border-top-color: transparent;
+  border-bottom-color: #e53935;
+}

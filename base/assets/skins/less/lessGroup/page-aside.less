@@ -1,0 +1,69 @@
+@import "../skins";
+.page-aside {
+  .border-right-line;
+  background: @white;
+}
+.page-aside-section:after {
+  .border-bottom-line;
+}
+.page-aside-switch {
+  background-color: white;
+}
+.page-aside-title {
+  color: @focus;
+}
+.page-aside .list-group-item {
+  border: none;
+}
+.page-aside .list-group-item .icon {
+  color: @bodyColor200;
+}
+.page-aside .list-group-item:hover,
+.page-aside .list-group-item:focus {
+  background-color: #eeeeee;
+  border: none;
+  color: @color-500;
+}
+.page-aside .list-group-item:hover > .icon,
+.page-aside .list-group-item:focus > .icon {
+  color: @color-500;
+}
+.page-aside .list-group-item.active {
+  background-color: transparent;
+  color: @color-500;
+}
+.page-aside .list-group-item.active > .icon {
+  color: @color-500;
+}
+.page-aside .list-group-item.active:hover,
+.page-aside .list-group-item.active:focus {
+  background-color: #eeeeee;
+  border: none;
+  color: @color-500;
+}
+.page-aside .list-group-item.active:hover > .icon,
+.page-aside .list-group-item.active:focus > .icon {
+  color: @color-500;
+}
+.page-aside .list-group.has-actions .list-group-item .list-editable .input-editable-close {
+  background: 0 0;
+  border: 0;
+}
+.page-aside .list-group.has-actions .list-group-item .item-actions .btn-icon {
+  background-color: transparent;
+}
+.page-aside .list-group.has-actions .list-group-item .item-actions .btn-icon:hover .icon {
+  color: @color-500;
+}
+.page-aside .list-group.has-actions .list-group-item:hover .item-actions .icon {
+  color: @bodyColor;
+}
+@media (max-width: 767px) {
+  .page-aside {
+    border-color: transparent;
+  }
+  .page-aside .page-aside-inner {
+    background-color: white;
+    .border-right-line;
+  }
+}

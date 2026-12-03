@@ -1,0 +1,111 @@
+@import "../skins";
+.btn-font-color(@x:@white;){
+    color:@x;
+}
+.black {
+  color: @black !important;
+}
+.white {
+  color: @white !important;
+}
+.bg-white {
+  color: @bodyColor;
+  background-color: @white;
+}
+.bg-primary {
+  .btn-font-color;
+  background-color: @btn-primary;
+  &:hover {
+    background-color: #51adf6;
+  }
+  & a,
+  a& {
+    .btn-font-color;
+  }
+  & a:hover,
+  a&:hover {
+    .btn-font-color;
+  }
+}
+
+
+.bg-success {
+  .btn-font-color;
+  background-color: @btn-success;
+  &:hover {
+  background-color: #6ec071;
+  }
+  & a,
+  a& {
+  .btn-font-color;
+  }
+  & a:hover,
+  a&:hover {
+    .btn-font-color;
+  }
+}
+
+
+.bg-info {
+  .btn-font-color;
+  background-color: @btn-info;
+  &:hover {
+  background-color: #08e3ff;
+  }
+  & a,
+  a& {
+  .btn-font-color;
+  }
+  & a:hover,
+  a&:hover {
+  .btn-font-color;
+  }
+}
+
+.bg-warning {
+  .btn-font-color;
+  background-color: @btn-warning;
+  &:hover {
+  background-color: #ffad33;
+  }
+  & a,
+  a& {
+    .btn-font-color;
+  }
+  & a:hover,
+  a&:hover {
+    .btn-font-color;
+  }
+}
+
+.bg-danger {
+  .btn-font-color;
+    background-color: @btn-danger;
+  &:hover {
+    background-color: #f77066;
+  }
+  & a,
+  a& {
+    .btn-font-color;
+  }
+  & a:hover,
+  a&:hover {
+    .btn-font-color;
+  }
+}
+
+.bg-dark {
+  .btn-font-color;
+    background-color: @btn-dark;
+  &:hover {
+    background-color: #7a7a7a;
+  }
+  & a,
+  a& {
+    .btn-font-color;
+  }
+  & a:hover,
+  a&:hover {
+    .btn-font-color;
+  }
+}

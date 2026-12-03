@@ -1,0 +1,43 @@
+.site-menubar-body {
+    background-color: #3f51b5;
+}
+.site-menu-title {
+    color: #fff;
+}
+.page-header {
+    margin: 0;
+}
+.flex-wrap {
+    display: flex;
+}
+.bootstrap-select-block .bootstrap-select{
+    width: 100%!important;
+}
+.flex-wrap>label {
+    width: 150px;
+}
+.page, .page-content > .row, .page-content .panel, .nav-tabs-vertical {
+    height: 100%;
+}
+.nav-tabs-vertical > .nav-tabs {
+    height: 100%;
+}
+.page-content {
+    height: calc(100% - 54px);
+}
+.page-content .panel-body {
+    height: calc(100% - 109px);
+    overflow: auto;
+}
+.nav-tabs-vertical .nav-tabs>li.active > a {
+    background-color: #d8e2f7;
+    color: rgb(61, 114, 204);
+    border-color: transparent rgb(61, 114, 204) transparent transparent;
+}
+.nav-tabs-vertical .nav-tabs-line>li.active>a, .nav-tabs-vertical .nav-tabs-line>li.active>a:focus, .nav-tabs-vertical .nav-tabs-line>li.active>a:hover{
+    border-right: 2px solid rgb(61, 114, 204);
+}
+.navbar>.navbar-fixed-top {
+    background: url(../images/apple-touch-icon.png) 0 -12px no-repeat ;
+    background-color: #181e2a;
+}

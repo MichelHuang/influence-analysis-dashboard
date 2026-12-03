@@ -1,0 +1,291 @@
+.page-aside {
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    width: 260px;
+    border-right: 1px solid #e0e0e0;
+    background: #fff;
+    -webkit-transition: visibility 0.1s ease, top 0.3s ease, left 0.5s ease;
+    -o-transition: visibility 0.1s ease, top 0.3s ease, left 0.5s ease;
+    transition: visibility 0.1s ease, top 0.3s ease, left 0.5s ease;
+    overflow-y: hidden;
+}
+
+.page-aside+.page-main {
+    margin-left: 260px;
+}
+
+.page-aside .list-group-item.active,
+.page-aside .list-group-item.active:focus,
+.page-aside .list-group-item.active:hover {
+    z-index: 0;
+}
+
+.page-aside-fixed .page-aside {
+    position: fixed;
+    top: 66px;
+    height: -webkit-calc(~"100% - 66px");
+    height: calc(~"100% - 66px");
+}
+
+.page-aside-fixed .page-aside-inner {
+    overflow-y: scroll;
+    height: 100%;
+}
+
+.page-aside-fixed .site-footer {
+    margin-left: 260px;
+}
+
+.page-aside-section {
+    position: relative;
+}
+
+.page-aside-section:first-child {
+    padding-top: 22px;
+}
+
+.page-aside-section:last-child {
+    margin-bottom: 22px;
+}
+
+.page-aside-section:after {
+    content: '';
+    position: relative;
+    display: block;
+    margin: 22px;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.page-aside-section:last-child:after {
+    display: none;
+}
+
+.page-aside-switch {
+    display: none;
+    cursor: pointer;
+    position: absolute;
+    left: -webkit-calc(~"100% - 1px");
+    left: calc(~"100% - 1px");
+    top: -webkit-calc(~"50% - 25px");
+    top: calc(~"50% - 25px");
+    background-color: #fff;
+    -webkit-box-shadow: 1px 0 3px rgba(0, 0, 0, .2);
+    box-shadow: 1px 0 3px rgba(0, 0, 0, .2);
+    border-radius: 0 100px 100px 0;
+    line-height: 1;
+    padding: 15px 8px 15px 4px;
+}
+
+.page-aside-switch .md-chevron-right {
+    display: inline;
+}
+
+.page-aside-switch .md-chevron-left {
+    display: none;
+}
+
+.page-aside-title {
+    padding: 10px 30px;
+    margin: 20px 0 10px;
+    font-weight: 500;
+    color: #616161;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    cursor: default;
+}
+
+.page-aside .list-group {
+    margin-bottom: 22px;
+}
+
+.page-aside .list-group-item {
+    padding: 13px 30px;
+    margin-bottom: 1px;
+    border: none;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.page-aside .list-group-item .icon {
+    color: #9e9e9e;
+}
+
+.page-aside .list-group-item .item-right {
+    float: right;
+}
+
+.page-aside .list-group-item:focus,
+.page-aside .list-group-item:hover {
+    background-color: #eee;
+    border: none;
+    color: #66bb6a;
+}
+
+.page-aside .list-group-item:focus>.icon,
+.page-aside .list-group-item:hover>.icon {
+    color: #66bb6a;
+}
+
+.page-aside .list-group-item.active {
+    background-color: transparent;
+    color: #66bb6a;
+}
+
+.page-aside .list-group-item.active>.icon {
+    color: #66bb6a;
+}
+
+.page-aside .list-group-item.active:focus,
+.page-aside .list-group-item.active:hover {
+    background-color: #eee;
+    border: none;
+    color: #66bb6a;
+}
+
+.page-aside .list-group-item.active:focus>.icon,
+.page-aside .list-group-item.active:hover>.icon {
+    color: #66bb6a;
+}
+
+.page-aside .list-group.has-actions .list-group-item {
+    cursor: pointer;
+    padding-top: 6px;
+    padding-bottom: 6px;
+    line-height: 36px;
+}
+
+.page-aside .list-group.has-actions .list-group-item .list-editable {
+    display: none;
+    position: relative;
+}
+
+.page-aside .list-group.has-actions .list-group-item .list-editable .input-editable-close {
+    position: absolute;
+    top: 50%;
+    right: 0;
+    -webkit-transform: translateY(-50%);
+    -ms-transform: translateY(-50%);
+    -o-transform: translateY(-50%);
+    transform: translateY(-50%);
+    z-index: 1;
+    margin: 0;
+    padding: 0;
+    cursor: pointer;
+    background: 0 0;
+    border: 0;
+    outline: 0;
+    -webkit-appearance: none;
+}
+
+.page-aside .list-group.has-actions .list-group-item .list-editable .form-group {
+    margin: 0;
+}
+
+.page-aside .list-group.has-actions .list-group-item .item-actions {
+    display: none;
+    position: absolute;
+    right: 20px;
+    top: 6px;
+}
+
+.page-aside .list-group.has-actions .list-group-item .item-actions .btn-icon {
+    padding-left: 2px;
+    padding-right: 2px;
+    background-color: transparent;
+}
+
+.page-aside .list-group.has-actions .list-group-item .item-actions .btn-icon:hover .icon {
+    color: #66bb6a;
+}
+
+.page-aside .list-group.has-actions .list-group-item .item-actions .icon {
+    margin: 0;
+}
+
+.page-aside .list-group.has-actions .list-group-item:hover .item-right {
+    display: none;
+}
+
+.page-aside .list-group.has-actions .list-group-item:hover .item-actions {
+    display: block;
+}
+
+.page-aside .list-group.has-actions .list-group-item:hover .item-actions .icon {
+    color: #757575;
+}
+
+@media (max-width:1199px) {
+    .page-aside {
+        width: 220px;
+    }
+    .page-aside+.page-main {
+        margin-left: 220px;
+    }
+    .page-aside-fixed .site-footer {
+        margin-left: 220px;
+    }
+}
+
+@media (max-width:767px) {
+    .page-aside {
+        position: fixed;
+        top: 66px;
+        width: 260px;
+        left: -260px;
+        border-color: transparent;
+        z-index: 1100;
+        overflow-y: visible;
+        height: -webkit-calc(~"100% - 66px");
+        height: calc(~"100% - 66px");
+        visibility: visible;
+    }
+    .page-header{padding: 15px;}
+    .page-title{font-size: 20px}
+    .panel{margin-bottom: 10px; }
+    .site-navbar-collapse-show .page-aside {
+        top: 132px;
+        height: -webkit-calc(~"100% - 132px");
+        height: calc(~"100% - 132px");
+    }
+    .site-menubar-changing .page-aside,
+    .site-menubar-open .page-aside {
+        height: 100%;
+    }
+    .page-aside .page-aside-inner {
+        height: 100%;
+        background-color: #fff;
+        border-right: 1px solid #e0e0e0;
+    }
+    .page-aside.open {
+        left: 0;
+    }
+    .site-menubar-changing .page-aside.open,
+    .site-menubar-open .page-aside.open {
+        visibility: hidden;
+    }
+    .page-aside.open .page-aside-switch .md-chevron-right {
+        display: none;
+    }
+    .page-aside.open .page-aside-switch .md-chevron-left {
+        display: inline;
+    }
+    .page-aside+.page-main {
+        margin-left: 0;
+    }
+    .page-aside-fixed .page-aside {
+        left: -260px!important;
+    }
+    .page-aside-fixed .page-aside.open {
+        left: 0!important;
+    }
+    .page-aside-fixed .site-footer {
+        margin-left: 0!important;
+    }
+    .page-aside-switch {
+        display: block;
+    }
+}

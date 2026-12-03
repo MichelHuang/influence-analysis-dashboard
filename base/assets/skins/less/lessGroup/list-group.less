@@ -1,0 +1,255 @@
+@import "../skins";
+
+.list-group-item {
+    background-color: @white;
+    border: 1px solid transparent;
+  a&,
+  button& {
+    color: @bodyColor;
+  }
+  a& &-heading,
+  button& &-heading {
+    color: @bodyColor100;
+  }
+  a&:hover,
+  button&:hover,
+  a&:focus,
+  button&:focus {
+    color: @bodyColor;
+    background-color: @grey200;
+  }
+  &.disabled,
+  &.disabled:hover,
+  &.disabled:focus {
+    background-color: transparent;
+    color: @grey400;
+  }
+  &.disabled &-text,
+  &.disabled:hover &-text,
+  &.disabled:focus &-text {
+    color: @grey400;
+  }
+  &.active,
+  &.active:hover,
+  &.active:focus {
+    color: @color-500;
+    background-color: transparent;
+    border-color: transparent;
+  }
+  &.active &-text,
+  &.active:hover &-text,
+  &.active:focus &-text {
+    color: @color-50;
+  }
+  a&.disabled,
+  a&.disabled:hover,
+  a&.disabled:focus {
+    color: #bdbdbd;
+    background-color: #eeeeee;
+  }
+  a&.active,
+  a&.active:hover,
+  a&.active:focus {
+    color: @white;
+    background-color: @color-500;
+  }
+}
+
+
+
+.list-group-item-success {
+  color: @white;
+  background-color: @btn-success;
+  a&,
+  button& {
+    color: @white;
+  }
+  a& .list-group-item-heading,
+  button& .list-group-item-heading {
+    color: inherit;
+  }
+  a&:hover,
+  button&:hover,
+  a&:focus,
+  button&:focus {
+    color: @white;
+    background-color: #449d48;
+  }
+  a&.active,
+  button&.active,
+  a&.active:hover,
+  button&.active:hover,
+  a&.active:focus,
+  button&.active:focus {
+    color: #fff;
+    background-color: @white;
+    border-color: @white;
+  }
+}
+
+.list-group-item-info {
+  color: @white;
+  background-color: @btn-info;
+  a&,
+  button& {
+    color: @white;
+  }
+  a& .list-group-item-heading,
+  button& .list-group-item-heading {
+    color: inherit;
+  }
+  a&:hover,
+  button&:hover,
+  a&:focus,
+  button&:focus {
+    color: @white;
+    background-color: #00a5bb;
+  }
+  a&.active,
+  button&.active,
+  a&.active:hover,
+  button&.active:hover,
+  a&.active:focus,
+  button&.active:focus {
+    color: #fff;
+    background-color: @white;
+    border-color: @white;
+  }
+}
+
+.list-group-item-warning {
+    color: @white;
+    background-color: @btn-warning;
+  a&,
+  button& {
+    color: @white;
+  }
+  a& .list-group-item-heading,
+  button& .list-group-item-heading {
+    color: inherit;
+  }
+  a&:hover,
+  button&:hover,
+  a&:focus,
+  button&:focus {
+    color: @white;
+    background-color: #e68900;
+  }
+  a&.active,
+  button&.active,
+  a&.active:hover,
+  button&.active:hover,
+  a&.active:focus,
+  button&.active:focus {
+    color: #fff;
+    background-color: @white;
+    border-color: @white;
+  }
+}
+
+
+
+.list-group-item-danger {
+  color: @white;
+  background-color: @btn-danger;
+  a&,
+  button& {
+    color: @white;
+  }
+  a& .list-group-item-heading,
+  button& .list-group-item-heading {
+    color: inherit;
+  }
+  a&:hover,
+  button&:hover,
+  a&:focus,
+  button&:focus {
+    color: @white;
+    background-color: #f32c1e;
+  }
+  a&.active,
+  button&.active,
+  a&.active:hover,
+  button&.active:hover,
+  a&.active:focus,
+  button&.active:focus {
+    color: #fff;
+    background-color: @white;
+    border-color: @white;
+  }
+}
+
+
+
+/////////////////////////////////////////
+
+.list-group.bg-inherit .list-group-item {
+  background-color: transparent;
+  border-bottom-color: fadeout(@black, 92.5%);
+}
+.list-group.bg-inherit .list-group-item:last-child {
+  border-bottom-color: transparent;
+}
+.list-group.bg-inherit .list-group-item:hover {
+  background-color:  fadeout(@black, 92.5%);
+  border-color: transparent;
+}
+
+
+.list-group-bordered {
+    .box-shadow(0; 1px; 4px; fadeout(@black, 99%););
+}
+.list-group-bordered .list-group-item {
+  border-color: @grey300;
+}
+.list-group-bordered .list-group-item.active,
+.list-group-bordered .list-group-item.active:hover,
+.list-group-bordered .list-group-item.active:focus {
+  color: @white;
+  background-color: #1976d2;
+  border-color: #1976d2;
+}
+.list-group-dividered .list-group-item {
+  border-top-color: @grey300;
+}
+.list-group-dividered .list-group-item.active:hover {
+  border-top-color: @grey300;
+}
+.list-group-dividered .list-group-item:last-child {
+  border-bottom-color: @grey300;
+}
+.list-group-dividered .list-group-item:first-child {
+  border-top-color: transparent;
+}
+.list-group-dividered .list-group-item:first-child.active:hover {
+  border-top-color: transparent;
+}
+.list-group-item-dark {
+  color: @white;
+  background-color: @focus;
+}
+a.list-group-item-dark,
+button.list-group-item-dark {
+  color: @white;
+}
+a.list-group-item-dark .list-group-item-heading,
+button.list-group-item-dark .list-group-item-heading {
+  color: inherit;
+}
+a.list-group-item-dark:hover,
+button.list-group-item-dark:hover,
+a.list-group-item-dark:focus,
+button.list-group-item-dark:focus {
+  color: @white;
+  background-color: #545454;
+}
+a.list-group-item-dark.active,
+button.list-group-item-dark.active,
+a.list-group-item-dark.active:hover,
+button.list-group-item-dark.active:hover,
+a.list-group-item-dark.active:focus,
+button.list-group-item-dark.active:focus {
+  color: #fff;
+  background-color: @white;
+  border-color: @white;
+}

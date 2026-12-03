@@ -1,0 +1,65 @@
+.rating {
+    display: inline-block;
+    margin: 0 0.5rem 0 0;
+    font-size: 0;
+    vertical-align: middle;
+}
+
+.rating:before {
+    display: block;
+    height: 0;
+    clear: both;
+    visibility: hidden;
+    content: '';
+}
+
+.rating.hover .icon.active {
+    opacity: 0.5;
+}
+
+.rating .icon {
+    width: 1em;
+    height: auto;
+    padding: 0;
+    margin: 0 10px 0 0;
+    font-size: 14px;
+    color: #bdbdbd;
+    vertical-align: middle;
+    cursor: pointer;
+}
+
+.rating .icon:before {
+    -webkit-transition: color 0.3s ease, opacity 0.3s ease;
+    -o-transition: color 0.3s ease, opacity 0.3s ease;
+    transition: color 0.3s ease, opacity 0.3s ease;
+}
+
+.rating .icon.active {
+    color: #fb8c00!important;
+}
+
+.rating .icon.active.hover {
+    color: #fb8c00!important;
+    opacity: 1;
+}
+
+.rating .icon.hover {
+    color: #fb8c00!important;
+    opacity: 1;
+}
+
+.rating .icon:last-child {
+    margin-right: 0;
+}
+
+.rating-disabled .icon {
+    cursor: default;
+}
+
+.rating-sm .icon {
+    font-size: 12px;
+}
+
+.rating-lg .icon {
+    font-size: 18px;
+}

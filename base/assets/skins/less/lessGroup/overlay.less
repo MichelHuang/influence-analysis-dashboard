@@ -1,0 +1,35 @@
+@import "../skins";
+/* Sub-object `overlay-panel`
+ ========================================================================== */
+.overlay-panel {
+  color: @white;
+}
+.overlay-panel a:not([class]) {
+  color: inherit;
+}
+.overlay-panel h1,
+.overlay-panel h2,
+.overlay-panel h3,
+.overlay-panel h4,
+.overlay-panel h5,
+.overlay-panel h6 {
+  color: inherit;
+}
+/* Modifier `overlay-background`
+ ========================================================================== */
+.overlay-background {
+  background: rgba(0, 0, 0, 0.5);
+}
+/* Modifier `overlay-shade`
+ ========================================================================== */
+.overlay-shade {
+  background: rgba(0, 0, 0, 0) -webkit-gradient(linear, left top, left bottom, color-stop(50%, rgba(255, 255, 255, 0)), color-stop(90%, rgba(255, 255, 255, 0.87)), to(@white)) repeat scroll 0 0;
+  background: rgba(0, 0, 0, 0) -webkit-linear-gradient(top, rgba(255, 255, 255, 0) 50%, rgba(255, 255, 255, 0.87) 90%, @white 100%) repeat scroll 0 0;
+  background: rgba(0, 0, 0, 0) -o-linear-gradient(top, rgba(255, 255, 255, 0) 50%, rgba(255, 255, 255, 0.87) 90%, @white 100%) repeat scroll 0 0;
+  background: rgba(0, 0, 0, 0) linear-gradient(to bottom, rgba(255, 255, 255, 0) 50%, rgba(255, 255, 255, 0.87) 90%, @white 100%) repeat scroll 0 0;
+}
+/* Sub-object `overlay-icon`
+ ========================================================================== */
+.overlay-icon .icon {
+  color: @white;
+}

@@ -1,0 +1,218 @@
+/*!
+ * Remark (http://miduchina.com)
+ * Copyright 2016 miduchina.com222
+ *  
+ */
+@import "skins";
+body {
+  color: @bodyColor;
+  background-color: @white;
+}
+a {
+  color: @color-600;
+}
+a:hover,
+a:focus {
+  color: @color-500;
+}
+img {
+vertical-align: middle;
+}
+.img-thumbnail {
+background-color: @white;
+.border-line;
+}
+hr {
+  .border-top-line;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.h1,
+.h2,
+.h3,
+.h4,
+.h5,
+.h6 {
+  color: @bodyColor100;
+}
+h1 small,
+h2 small,
+h3 small,
+h4 small,
+h5 small,
+h6 small,
+.h1 small,
+.h2 small,
+.h3 small,
+.h4 small,
+.h5 small,
+.h6 small,
+h1 .small,
+h2 .small,
+h3 .small,
+h4 .small,
+h5 .small,
+h6 .small,
+.h1 .small,
+.h2 .small,
+.h3 .small,
+.h4 .small,
+.h5 .small,
+.h6 .small {
+  color: @bodyColor200;
+}
+mark,
+.mark {
+  color: @white;
+  background-color: @warningColor;
+}
+.page-header {
+  border-bottom: 1px solid transparent;
+}
+abbr[title],
+abbr[data-original-title] {
+    .border-bottom-line(@x:dotted;);
+  }
+
+code {
+  color: #456d9b;
+  background-color: rgba(187, 222, 251, 0.1);
+  border: 1px solid #bbdefb;
+}
+
+kbd {
+  color: @white;
+  background-color: @color-500;
+}
+pre {
+  color: inherit;
+  background-color: @white;
+  border: 1px solid #e4f2fe;
+}
+table {
+  background-color: transparent;
+}
+caption {
+  color: @focus;
+}
+legend {
+  color: inherit;
+  border-bottom: 1px solid transparent;
+}
+output {
+  color: @bodyColor;
+}
+
+.close {
+  color: #000000;
+  text-shadow: none;
+}
+.close:hover,
+.close:focus {
+  color: #000000;
+}
+.cover-iframe { border: 0 none;}
+@import "lessgroup/text";
+@import "lessgroup/bg";
+@import "lessgroup/table";
+@import "lessgroup/form"; //表单   使用率：极高
+@import "lessgroup/btn";
+@import "lessgroup/dropdown-menu";
+@import "lessgroup/nav";
+@import "lessgroup/navbar";
+@import "lessgroup/breadcrumb";
+@import "lessgroup/pagination";
+@import "lessgroup/pager";
+@import "lessgroup/label";
+@import "lessgroup/jumbotron";
+@import "lessgroup/thumbnail";
+@import "lessgroup/alert";
+@import "lessgroup/progress";
+@import "lessgroup/list-group";
+@import "lessgroup/panel";
+@import "lessgroup/modal";
+@import "lessgroup/tooltip";
+@import "lessgroup/popover";
+@import "lessgroup/carousel";
+@import "lessgroup/img-bordered";
+@import "lessgroup/drop-cap";
+@import "lessgroup/blockquote";
+@import "lessgroup/has";
+@import "lessgroup/media";
+@import "lessgroup/well";
+@import "lessgroup/site-navbar";
+@import "lessgroup/page";
+@import "lessgroup/page-aside";
+@import "lessgroup/site-footer";
+@import "lessgroup/site-menubar";
+@import "lessgroup/custom";
+@import "lessgroup/loader"; //圆圈加载动画    使用率：一般
+
+@import "color/red";
+@import "color/pink";
+@import "color/purple";
+@import "color/deep-purple";
+@import "color/indigo";
+@import "color/blue";
+@import "color/light-blue";
+@import "color/cyan";
+@import "color/teal";
+@import "color/green";
+@import "color/light-green";
+@import "color/lime";
+@import "color/yellow";
+@import "color/amber";
+@import "color/orange";
+@import "color/deep-orange";
+@import "color/primary";
+@import "color/brown";
+@import "color/blue-grey";
+@import "color/grey";
+@import "bg-color/bg-red";
+@import "bg-color/bg-pink";
+@import "bg-color/bg-purple";
+@import "bg-color/bg-deep-purple";
+@import "bg-color/bg-indigo";
+@import "bg-color/bg-blue";
+@import "bg-color/bg-light-blue";
+@import "bg-color/bg-cyan";
+@import "bg-color/bg-teal";
+@import "bg-color/bg-green";
+@import "bg-color/bg-light-green";
+@import "bg-color/bg-lime";
+@import "bg-color/bg-yellow";
+@import "bg-color/bg-amber";
+@import "bg-color/bg-orange";
+@import "bg-color/bg-deep-orange";
+@import "bg-color/bg-primary";
+@import "bg-color/bg-brown";
+@import "bg-color/bg-blue-grey";
+@import "bg-color/bg-grey";
+@import "bg-color/bg-color";
+
+//@import "lessgroup/social"; //分享模块 使用率：极低
+@import "lessgroup/avatar"; //头像  使用率：极高
+@import "lessgroup/status"; //状态标签   使用率：一般
+@import "lessgroup/icon"; //图标应用  使用率：极高
+@import "lessgroup/hamburger"; //移动端导航切换按钮   使用率：极高
+@import "lessgroup/counter"; //计数器，数字展示  使用率：一般
+@import "lessgroup/widget"; //窗口小部件  使用率：极高
+//@import "lessgroup/overlay"; //遮罩覆盖 使用率：极低
+@import "lessgroup/comments"; //评论  使用率：一般
+//@import "lessgroup/chat"; //聊天  使用率：极低
+//@import "lessgroup/step"; //流程 使用率：极低
+//@import "lessgroup/pearl"; // 使用率：极低
+//@import "lessgroup/timeline"; //时间线 使用率：极低
+@import "lessgroup/testimonial"; //类似回复框  使用率：一般
+@import "lessgroup/pricing"; //定价表 使用率：一般
+//@import "lessgroup/rating"; //评级效果 使用率：极低
+//@import "lessgroup/ribbon"; //色带标签 使用率：一般
+//@import "lessgroup/dotnav"; //未知样式 使用率：没有实例
+@import "lessgroup/color-selector";
+@import "lessgroup/example";
+
+

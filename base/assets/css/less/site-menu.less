@@ -1,0 +1,61 @@
+.site-menu {font-size: 14px;overflow-y: hidden; padding-bottom: 20px;}
+.site-menu-item>a {white-space: nowrap; cursor: pointer;}
+.site-menu-icon {display: inline-block; font-size: 22px;    width: 1em; text-align: center;}
+.site-menu-title {vertical-align: middle;overflow: hidden;text-overflow: ellipsis;white-space: nowrap; }
+.site-menu-arrow {
+    font-family: schooliconfont;
+    -webkit-transition: -webkit-transform 0.15s;
+    -o-transition: -o-transform 0.15s;
+    transition: transform 0.15s;
+    position: relative;
+    display: inline-block;
+    font-style: normal;
+    font-weight: 400;
+    text-rendering: auto;
+    speak: none;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    -webkit-transform: translate(0, 0);
+    -ms-transform: translate(0, 0);
+    -o-transform: translate(0, 0);
+    transform: translate(0, 0);
+}
+
+.site-menu-arrow:before {content: '\e601';}
+.site-menu-arrow,
+.site-menu-badge,
+.site-menu-label {position: absolute;right: 30px;display: inline-block; vertical-align: middle;}
+.site-menu .badge,
+.site-menu .label {padding: 2px 5px 3px;font-size: 12px;font-weight: 300;}
+.badge-spot{width: 10px; height: 10px; border: solid 1px #444; display:inline-block !important; padding: 0 !important;}
+.site-menu-item {position: relative;white-space: nowrap;}
+.site-menu-item a {display: block;color: rgba(117, 117, 117, 0.9);}
+.site-menu-item.is-hidden {opacity: 0;}
+.site-menu-item.is-shown {opacity: 1;}
+.site-menu>.site-menu-item {padding: 0;}
+.site-menu>.site-menu-item>a {font-weight: 500;}
+.site-menu>.site-menu-item.open {background: rgba(33, 33, 33, 0.05);}
+.site-menu>.site-menu-item.open>a {color: #424242;background: transparent;}
+.site-menu>.site-menu-item.open.hover>a {background:rgba(0,0,0,.1);}
+.site-menu>.site-menu-item.hover>a,
+.site-menu>.site-menu-item:hover>a {background:rgba(0,0,0,.1);}
+.site-menu>.site-menu-item.active {background: rgba(33, 33, 33, 0.05);
+    border-top: 1px solid rgba(0, 0, 0, 0.04);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.04);}
+.site-menu>.site-menu-item.active>a {color: #424242;    background: transparent;}
+.site-menu>.site-menu-item.active.hover>a {background:rgba(33, 33, 33, 0.05);}
+.site-menu .site-menu-sub {padding: 5px 0;margin: 0;font-size: 14px;background: 0 0;}
+.site-menu .site-menu-sub .site-menu-item {line-height: 36px;color: rgba(117, 117, 117, .9);background: 0 0;}
+.site-menu .site-menu-sub .site-menu-item.has-sub {border-top: 1px solid transparent;border-bottom: 1px solid transparent;}
+.site-menu .site-menu-sub .site-menu-item.active > a { color: #424242;}
+.site-menu .site-menu-sub .site-menu-item>a {padding: 0 30px;}
+.site-menu .site-menu-sub .site-menu-item.open {background: rgba(33, 33, 33, 0.05);}
+.site-menu .site-menu-sub .site-menu-item.open>a {color: #444;}
+.site-menu .site-menu-sub .site-menu-item.open.hover>a {background-color: transparent;}
+.site-menu .site-menu-sub .site-menu-item.hover>a,
+.site-menu .site-menu-sub .site-menu-item:hover>a {color: #424242;}
+.site-menu .site-menu-sub .site-menu-item.active {background: rgba(33, 33, 33, 0.05);}
+/*.site-menu .site-menu-sub .site-menu-item.active>a {color: #43a047;}*/
+.site-menu .site-menu-sub .site-menu-item.active.hover>a {background-color: transparent;}
+
+//.site-menu .site-menu-sub .site-menu-item .site-menu-title{color: rgba(0,0,0,.6);}

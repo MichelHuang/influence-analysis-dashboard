@@ -1,0 +1,44 @@
+
+.site-navbar {background-color: #3f51b5;}
+.navbar-nav>li>a.navbar-avatar, .navbar-toolbar>li>a.navbar-avatar { padding-top: 16px;   padding-bottom: 16px;}
+.site-navbar .navbar-header {background-color: transparent; color: #fff;}
+.site-navbar .navbar-header .navbar-toggle {color: #fff;}
+.site-navbar .navbar-header .hamburger .hamburger-bar,
+.site-navbar .navbar-header .hamburger:after,
+.site-navbar .navbar-header .hamburger:before {background-color: #fff;}
+.site-navbar .navbar-header .navbar-brand {color: #fff;cursor: pointer;}
+
+
+
+@media (min-width:768px) {
+    .site-navbar .navbar-header {width: 260px;}
+}
+
+.site-navbar .navbar-container {background-color: #fff;}
+
+@media (min-width:768px) {
+    .site-navbar .navbar-container {margin-left: 260px;}
+}
+
+.site-navbar.navbar-inverse .navbar-container {background-color: transparent;}
+.site-navbar .waves-effect {z-index: auto;}
+
+.navbar-inverse .navbar-toolbar>.active>a, .navbar-inverse .navbar-toolbar>.active>a:focus, .navbar-inverse .navbar-toolbar>.active>a:hover{background-color: #327ad0; position: relative;}
+.navbar-inverse .navbar-toolbar>.active>a:before, .navbar-inverse .navbar-toolbar>.active>a:focus:before, .navbar-inverse .navbar-toolbar>.active>a:hover:before{content: ""; position: absolute; bottom: 0; left: 0; width: 100%; height: 3px; background-color: #3daefd;}
+
+
+.navbar {border: none;}
+.site-navbar .site-menu{width: 100%; background-color: #5792db; padding: 0;
+transition: all 0.2s;
+-moz-transition: all 0.2s;  /* Firefox 4 */
+-webkit-transition: all 0.2s;   /* Safari 和 Chrome */
+-o-transition: all 0.2s;    /* Opera */
+}
+
+
+@media only screen and (max-width: 768px ) {
+    .site-navbar .site-menu{position: fixed; bottom: 0; left: 0; z-index: 10; height: 42px;}
+    .site-navbar .site-menu .nav{margin: 0; padding: 0 !important;}
+    .site-navbar .site-menu .nav li{display: inline-block; text-align: center; width: 19%; padding: 0;}
+    .site-navbar .site-menu .nav li a{padding:10px 0; font-size: 12px;}
+}

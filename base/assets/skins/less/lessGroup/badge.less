@@ -1,0 +1,100 @@
+@import "../skins";
+.badge {
+  color: @bodyColor;
+  background-color: @grey300;
+}
+a.badge:hover,
+a.badge:focus {
+  color: @bodyColor200;
+}
+.list-group-item.active > .badge,
+.nav-pills > .active > a > .badge {
+  color: @focus;
+  background-color: @grey300;
+}
+
+.badge-primary {
+  color: @white;
+  background-color: @color-500;
+}
+.badge-primary[href]:hover,
+.badge-primary[href]:focus {
+  color: @white;
+  background-color: @primaryFocus;
+}
+.list-group-item.active > .badge-primary,
+.nav-pills > .active > a > .badge-primary {
+  color: @white;
+  background-color: @color-500;
+}
+.badge-success {
+  color: @white;
+  background-color: @successColor;
+}
+.badge-success[href]:hover,
+.badge-success[href]:focus {
+  color: @white;
+  background-color: @successFocus;
+}
+.list-group-item.active > .badge-success,
+.nav-pills > .active > a > .badge-success {
+  color: @white;
+  background-color: @successColor;
+}
+.badge-info {
+  color: @white;
+  background-color: @infoColor;
+}
+.badge-info[href]:hover,
+.badge-info[href]:focus {
+  color: @white;
+  background-color: @infoFocus;
+}
+.list-group-item.active > .badge-info,
+.nav-pills > .active > a > .badge-info {
+  color: @white;
+  background-color: @infoColor;
+}
+.badge-warning {
+  color: @white;
+  background-color: @warningColor;
+}
+.badge-warning[href]:hover,
+.badge-warning[href]:focus {
+  color: @white;
+  background-color: @warningFocus;
+}
+.list-group-item.active > .badge-warning,
+.nav-pills > .active > a > .badge-warning {
+  color: @white;
+  background-color: @warningColor;
+}
+.badge-danger {
+  color: @white;
+  background-color: @dangerColor;
+}
+.badge-danger[href]:hover,
+.badge-danger[href]:focus {
+  color: @white;
+  background-color: @dangerFocus;
+}
+.list-group-item.active > .badge-danger,
+.nav-pills > .active > a > .badge-danger {
+  color: @white;
+  background-color: @dangerColor;
+}
+.badge-dark {
+  color: @white;
+  background-color: @focus;
+}
+
+.badge-dark[href]:hover,
+.badge-dark[href]:focus {
+  color: @white;
+  background-color: darken(@grey700, 10%);
+}
+.list-group-item.active > .badge-dark,
+.nav-pills > .active > a > .badge-dark {
+  color: @white;
+  background-color: @focus;
+}

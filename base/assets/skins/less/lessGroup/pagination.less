@@ -1,0 +1,54 @@
+@import "../skins";
+.pagination > li > a,
+.pagination > li > span {
+  color: @bodyColor;
+  background-color: transparent;
+  .border-line;
+}
+.pagination > li > a:hover,
+.pagination > li > span:hover,
+.pagination > li > a:focus,
+.pagination > li > span:focus {
+  color: @color-500;
+  background-color: #eeeeee;
+  border-color: #e0e0e0;
+}
+.pagination > .active > a,
+.pagination > .active > span,
+.pagination > .active > a:hover,
+.pagination > .active > span:hover,
+.pagination > .active > a:focus,
+.pagination > .active > span:focus {
+  color: @white;
+  background-color: @color-500;
+  border-color: @color-500;
+}
+//.pagination > .disabled > span,
+//.pagination > .disabled > span:hover,
+//.pagination > .disabled > span:focus,
+//.pagination > .disabled > a,
+//.pagination > .disabled > a:hover,
+//.pagination > .disabled > a:focus {
+//color: #bdbdbd;
+//background-color: transparent;
+//border-color: #e0e0e0;
+//}
+
+
+.pagination > .disabled > span,
+.pagination > .disabled > span:hover,
+.pagination > .disabled > span:focus,
+.pagination > .disabled > a,
+.pagination > .disabled > a:hover,
+.pagination > .disabled > a:focus {
+  color: #bdbdbd;
+  background-color: transparent;
+  border-color: #e0e0e0;
+}
+.pagination-gap > li > a:hover {
+  background-color: transparent;
+  border-color: @color-500;
+}
+.pagination-no-border > li > a {
+  border: none;
+}

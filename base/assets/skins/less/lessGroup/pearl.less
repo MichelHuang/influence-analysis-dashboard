@@ -1,0 +1,56 @@
+@import "../skins";
+.pearl:before,
+.pearl:after {
+  background-color: #eeeeee;
+}
+.pearl-number,
+.pearl-icon {
+  color: @white;
+  background: #bdbdbd;
+  border: 2px solid #bdbdbd;
+}
+.pearl-title {
+  color: @focus;
+}
+.pearl.current:before,
+.pearl.current:after {
+  background-color: @color-500;
+}
+.pearl.current .pearl-number,
+.pearl.current .pearl-icon {
+  color: @color-500;
+  background-color: @white;
+  border-color: @color-500;
+}
+.pearl.disabled:before,
+.pearl.disabled:after {
+  background-color: #eeeeee;
+}
+.pearl.disabled .pearl-number,
+.pearl.disabled .pearl-icon {
+  color: @white;
+  background-color: #bdbdbd;
+  border-color: #bdbdbd;
+}
+.pearl.error:before {
+  background-color: @color-500;
+}
+.pearl.error:after {
+  background-color: #eeeeee;
+}
+.pearl.error .pearl-number,
+.pearl.error .pearl-icon {
+  color: @dangerColor;
+  background-color: @white;
+  border-color: @dangerColor;
+}
+.pearl.done:before,
+.pearl.done:after {
+  background-color: @color-500;
+}
+.pearl.done .pearl-number,
+.pearl.done .pearl-icon {
+  color: @white;
+  background-color: @color-500;
+  border-color: @color-500;
+}

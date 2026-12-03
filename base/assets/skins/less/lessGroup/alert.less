@@ -1,0 +1,316 @@
+@import "../skins";
+
+.alert-success {
+  background-color: fadeout(@green100, 20%);
+  border-color: @green100;
+  color: @successColor;
+}
+.alert-success hr {
+  border-top-color: darken(@green100, 5%);
+}
+.alert-success .alert-link {
+  color: @successFocus;
+}
+.alert-success .close {
+  color: @successColor;
+}
+.alert-success .close:hover,
+.alert-success .close:focus {
+  color: @successColor;
+}
+
+.alert-info {
+  background-color: fadeout(@cyan100, 20%);
+  border-color: @blue100;
+  color: @infoColor;
+}
+.alert-info hr {
+  border-top-color: darken(@cyan100, 5%);
+}
+.alert-info .alert-link {
+  color: @infoFocus;
+}
+.alert-info .close {
+  color: @infoColor;
+}
+.alert-info .close:hover,
+.alert-info .close:focus {
+  color: @infoColor;
+}
+
+.alert-warning {
+  background-color: fadeout(@orange100, 20%);
+  border-color: @orange100;
+  color: @warningColor;
+}
+
+.alert-warning hr {
+  border-top-color: darken(@orange100, 5%);
+}
+.alert-warning .alert-link {
+  color: @warningFocus;
+}
+.alert-warning .close {
+  color: @warningColor;
+}
+.alert-warning .close:hover,
+.alert-warning .close:focus {
+  color: @warningColor;
+}
+
+.alert-danger {
+  background-color: fadeout(@red100, 20%);
+  border-color: @red100;
+  color: @dangerColor;
+}
+.alert-danger hr {
+  border-top-color: darken(@red100, 5%);
+}
+.alert-danger .alert-link {
+  color: @dangerFocus;
+}
+.alert-danger .close {
+  color: @dangerColor;
+}
+.alert-danger .close:hover,
+.alert-danger .close:focus {
+  color: @dangerColor;
+}
+
+
+///////////////////////
+
+.alert-alt {
+  color: @bodyColor;
+  background-color: fadeout(@grey200, 20%);
+  border: none;
+  border-left: 3px solid transparent;
+}
+.alert-dismissible.alert-alt .close {
+  color: @bodyColor200;
+}
+.alert-dismissible.alert-alt .close:hover,
+.alert-dismissible.alert-alt .close:focus {
+  color: @bodyColor200;
+}
+
+.alert-primary {
+  background-color: @rgba-a;
+  border-color: @color-100;
+  color: @color-500;
+}
+
+.alert-primary hr {
+  border-top-color: @color-105;
+}
+.alert-primary .alert-link {
+  color: @primaryFocus;
+}
+.alert-primary .close {
+  color: @color-500;
+}
+.alert-primary .close:hover,
+.alert-primary .close:focus {
+  color: @color-500;
+}
+.alert-primary .alert-link {
+  color: @color-600;
+}
+.alert-alt.alert-primary {
+  border-color: @color-500;
+}
+.alert-alt.alert-primary a,
+.alert-alt.alert-primary .alert-link {
+  color: @color-500;
+}
+.alert-success .alert-link {
+  color: @green600;
+}
+.alert-alt.alert-success {
+  border-color: @successColor;
+}
+.alert-alt.alert-success a,
+.alert-alt.alert-success .alert-link {
+  color: @successColor;
+}
+.alert-info .alert-link {
+  color: @cyan600;
+}
+.alert-alt.alert-info {
+  border-color: @infoColor;
+}
+.alert-alt.alert-info a,
+.alert-alt.alert-info .alert-link {
+  color: @infoColor;
+}
+.alert-warning .alert-link {
+  color: @orange600;
+}
+.alert-alt.alert-warning {
+  border-color: @warningColor;
+}
+.alert-alt.alert-warning a,
+.alert-alt.alert-warning .alert-link {
+  color: @warningColor;
+}
+
+
+.alert-danger .alert-link {
+  color: @red600;
+}
+.alert-alt.alert-danger {
+  border-color: @dangerColor;
+}
+.alert-alt.alert-danger a,
+.alert-alt.alert-danger .alert-link {
+  color: @dangerColor;
+}
+
+.alert.dark .alert-link {
+  color: @white !important;
+}
+.alert.dark .alert-left-border {
+  border: none;
+}
+.alert.dark.alert-dismissible.alert-alt .close {
+  color: @white;
+}
+.alert.dark.alert-dismissible.alert-alt .close:hover,
+.alert.dark.alert-dismissible.alert-alt .close:focus {
+  color: @white;
+}
+.alert.dark.alert-primary {
+  background-color: @color-500;
+  border-color: @color-500;
+  color: @white;
+}
+
+.alert.dark.alert-primary hr {
+  border-top-color:@color-505;
+}
+.alert.dark.alert-primary .alert-link {
+  color: @hover;
+}
+.alert.dark.alert-primary .close {
+  color: @white;
+}
+.alert.dark.alert-primary .close:hover,
+.alert.dark.alert-primary .close:focus {
+  color: @white;
+}
+
+.alert-alt.alert.dark.alert-primary {
+  border-color: @color-615;
+}
+.alert-alt.alert.dark.alert-primary a,
+.alert-alt.alert.dark.alert-primary .alert-link {
+  color: @white;
+}
+.alert.dark.alert-success {
+  background-color: @successColor;
+  border-color: @successColor;
+  color: @white;
+}
+
+.alert.dark.alert-success hr {
+  border-top-color: darken(@green500, 5%);
+}
+.alert.dark.alert-success .alert-link {
+  color: @hover;
+}
+.alert.dark.alert-success .close {
+  color: @white;
+}
+.alert.dark.alert-success .close:hover,
+.alert.dark.alert-success .close:focus {
+  color: @white;
+}
+
+.alert-alt.alert.dark.alert-success {
+  border-color: darken(@green600, 15%);
+}
+.alert-alt.alert.dark.alert-success a,
+.alert-alt.alert.dark.alert-success .alert-link {
+  color: @white;
+}
+.alert.dark.alert-info {
+  background-color: @infoColor;
+  border-color: @infoColor;
+  color: @white;
+}
+
+
+.alert.dark.alert-info hr {
+  border-top-color: darken(@cyan500, 5%);
+}
+.alert.dark.alert-info .alert-link {
+  color: @hover;
+}
+.alert.dark.alert-info .close {
+  color: @white;
+}
+.alert.dark.alert-info .close:hover,
+.alert.dark.alert-info .close:focus {
+  color: @white;
+}
+
+.alert-alt.alert.dark.alert-info {
+  border-color: darken(@cyan600, 15%);
+}
+.alert-alt.alert.dark.alert-info a,
+.alert-alt.alert.dark.alert-info .alert-link {
+  color: @white;
+}
+.alert.dark.alert-warning {
+  background-color: @warningColor;
+  border-color: @warningColor;
+  color: @white;
+}
+
+.alert.dark.alert-warning hr {
+  border-top-color: darken(@orange500, 5%);
+}
+.alert.dark.alert-warning .alert-link {
+  color: @hover;
+}
+.alert.dark.alert-warning .close {
+  color: @white;
+}
+.alert.dark.alert-warning .close:hover,
+.alert.dark.alert-warning .close:focus {
+  color: @white;
+}
+
+.alert-alt.alert.dark.alert-warning {
+  border-color: darken(@orange600, 15%);
+}
+.alert-alt.alert.dark.alert-warning a,
+.alert-alt.alert.dark.alert-warning .alert-link {
+  color: @white;
+}
+.alert.dark.alert-danger {
+  background-color: @dangerColor;
+  border-color: @dangerColor;
+  color: @white;
+}
+
+.alert.dark.alert-danger hr {
+  border-top-color: darken(@red500, 5%);
+}
+.alert.dark.alert-danger .alert-link {
+  color: @hover;
+}
+.alert.dark.alert-danger .close {
+  color: @white;
+}
+.alert.dark.alert-danger .close:hover,
+.alert.dark.alert-danger .close:focus {
+  color: @white;
+}
+.alert-alt.alert.dark.alert-danger {
+  border-color: darken(@red600, 15%);
+}
+.alert-alt.alert.dark.alert-danger a,
+.alert-alt.alert.dark.alert-danger .alert-link {
+  color: @white;
+}

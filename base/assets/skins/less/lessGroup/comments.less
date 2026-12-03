@@ -1,0 +1,21 @@
+@import "../skins";
+.comments .comment {
+  border: none;
+  .border-bottom-line;
+  & .comment:first-child {
+     .border-top-line;
+  }
+  & .comment:last-child {
+     border-bottom: none;
+  }
+}
+ 
+ 
+.comment-author,
+.comment-author:hover,
+.comment-author:focus {
+  color: @bodyColor100;
+}
+.comment-meta {
+  color: @bodyColor200;
+}

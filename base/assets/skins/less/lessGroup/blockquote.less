@@ -1,0 +1,35 @@
+@import "../skins";
+blockquote {
+   .border-left-line(@y:5px;);
+}
+blockquote footer,
+blockquote small,
+blockquote .small {
+  color: @bodyColor200;
+}
+.blockquote-reverse,
+blockquote.pull-right {
+  .border-right-line(@y:5px;);
+}
+
+blockquote {
+  color: @focus;
+}
+.blockquote-success {
+  background-color: fadeout(@green500, 90%);
+  border-color: @successColor;
+}
+
+.blockquote-info {
+  background-color: fadeout(@cyan500, 90%);
+  border-color: @infoColor;
+}
+
+.blockquote-warning {
+  background-color: fadeout(@orange500, 90%);
+  border-color: @warningColor;
+}
+.blockquote-danger {
+  background-color: fadeout(@red500, 90%);
+  border-color: @dangerColor;
+}

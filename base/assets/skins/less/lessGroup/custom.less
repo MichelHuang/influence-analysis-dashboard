@@ -1,0 +1,120 @@
+@import "../skins";
+
+.checkbox-custom label::before {
+  .border-line;
+  background-color: @white;
+}
+.checkbox-custom label::after {
+  color: @bodyColor;
+}
+.checkbox-custom input[type="checkbox"]:checked + label::before,
+.checkbox-custom input[type="radio"]:checked + label::before {
+  border-color: @grey300;
+}
+.checkbox-custom input[type="checkbox"]:disabled + label::before,
+.checkbox-custom input[type="radio"]:disabled + label::before {
+  background-color: @grey200;
+  border-color: @grey300;
+}
+.checkbox-default input[type="checkbox"]:checked + label::before,
+.checkbox-default input[type="radio"]:checked + label::before {
+  background-color: @white;
+  border-color: @grey300;
+}
+.checkbox-default input[type="checkbox"]:checked + label::after,
+.checkbox-default input[type="radio"]:checked + label::after {
+  color: @btn-primary;
+}
+.checkbox-primary input[type="checkbox"]:checked + label::before,
+.checkbox-primary input[type="radio"]:checked + label::before {
+  background-color: @btn-primary;
+  border-color: @btn-primary;
+}
+.checkbox-primary input[type="checkbox"]:checked + label::after,
+.checkbox-primary input[type="radio"]:checked + label::after {
+  color: @white;
+}
+.checkbox-danger input[type="checkbox"]:checked + label::before,
+.checkbox-danger input[type="radio"]:checked + label::before {
+  background-color: @btn-danger;
+  border-color: @btn-danger;
+}
+.checkbox-danger input[type="checkbox"]:checked + label::after,
+.checkbox-danger input[type="radio"]:checked + label::after {
+  color: @white;
+}
+.checkbox-info input[type="checkbox"]:checked + label::before,
+.checkbox-info input[type="radio"]:checked + label::before {
+  background-color: @btn-info;
+  border-color: @btn-info;
+}
+.checkbox-info input[type="checkbox"]:checked + label::after,
+.checkbox-info input[type="radio"]:checked + label::after {
+  color: @white;
+}
+.checkbox-warning input[type="checkbox"]:checked + label::before,
+.checkbox-warning input[type="radio"]:checked + label::before {
+  background-color: @btn-warning;
+  border-color: @btn-warning;
+}
+.checkbox-warning input[type="checkbox"]:checked + label::after,
+.checkbox-warning input[type="radio"]:checked + label::after {
+  color: @white;
+}
+.checkbox-success input[type="checkbox"]:checked + label::before,
+.checkbox-success input[type="radio"]:checked + label::before {
+  background-color: @btn-success;
+  border-color: @btn-success;
+}
+.checkbox-success input[type="checkbox"]:checked + label::after,
+.checkbox-success input[type="radio"]:checked + label::after {
+  color: @white;
+}
+.radio-custom label::before {
+  .border-line;;
+  background-color: @white;
+}
+.radio-custom label::after {
+  border: 2px solid #757575;
+  background-color: transparent;
+}
+.radio-custom input[type="radio"]:checked + label::before {
+  border-color: @grey300;
+}
+.radio-default input[type="radio"]:checked + label::before {
+  background-color: @white;
+  border-color: @grey300;
+}
+.radio-default input[type="radio"]:checked + label::after {
+  border-color: @btn-primary;
+}
+.radio-primary input[type="radio"]:checked + label::before {
+  border-color: @btn-primary;
+}
+.radio-primary input[type="radio"]:checked + label::after {
+  border-color: @white;
+}
+.radio-danger input[type="radio"]:checked + label::before {
+  border-color: @btn-danger;
+}
+.radio-danger input[type="radio"]:checked + label::after {
+  border-color: @white;
+}
+.radio-info input[type="radio"]:checked + label::before {
+  border-color: @btn-info;
+}
+.radio-info input[type="radio"]:checked + label::after {
+  border-color: @white;
+}
+.radio-warning input[type="radio"]:checked + label::before {
+  border-color: @btn-warning;
+}
+.radio-warning input[type="radio"]:checked + label::after {
+  border-color: @white;
+}
+.radio-success input[type="radio"]:checked + label::before {
+  border-color: @btn-success;
+}
+.radio-success input[type="radio"]:checked + label::after {
+  border-color: @white;
+}

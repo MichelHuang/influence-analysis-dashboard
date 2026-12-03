@@ -1,0 +1,9 @@
+html,body{
+    font-size: 12px
+}
+.account-table>tbody>tr>td{
+    border: none
+}
+.site-navbar {
+    background-color: #3e404a;
+}

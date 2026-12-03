@@ -1,0 +1,1431 @@
+@import "../skins";
+.btn-style(@x: @bodyColor; @y: @btn-default; @b: @btn-default;){
+    color: @x;
+    background-color: @y;
+    border-color: @b;
+}
+
+.btn:hover,
+.btn:focus,
+.btn.focus {
+  color: @bodyColor;
+}
+
+.btn-default {
+  .btn-style;
+  &:hover,
+  &:focus,
+  &.focus {
+   .btn-style(@y: @btn-default-hover; @b: @btn-default-hover;);
+  }
+  &:active,
+  &.active,
+  .open > .dropdown-toggle& {
+  .btn-style(@y: @btn-default-active; @b: @btn-default-active;);
+  }
+  &:active:hover,
+  &.active:hover,
+  .open > .dropdown-toggle&:hover,
+  &:active:focus,
+  &.active:focus,
+  .open > .dropdown-toggle&:focus,
+  &:active.focus,
+  &.active.focus,
+  .open > .dropdown-toggle&.focus {
+    .btn-style(@y: @btn-default-active; @b: @btn-default-active;);
+  }
+
+  &:active,
+  &.active,
+  .open > .dropdown-toggle& {
+  background-image: none;
+  background-color: @btn-default-active;
+  border-color: @btn-default-active;
+  }
+  &.disabled:hover,
+  &[disabled]:hover,
+  fieldset[disabled] &:hover,
+  &.disabled:focus,
+  &[disabled]:focus,
+  fieldset[disabled] &:focus,
+  &.disabled.focus,
+  &[disabled].focus,
+  fieldset[disabled] &.focus {
+  background-color: @btn-default-disabled;
+  border-color: @btn-default-disabled;
+  }
+  & .badge {
+  color: @grey200;
+  background-color: @bodyColor;
+  }
+  
+  &.disabled,
+  &[disabled],
+  fieldset[disabled] &,
+  &.disabled:hover,
+  &[disabled]:hover,
+  fieldset[disabled] &:hover,
+  &.disabled:focus,
+  &[disabled]:focus,
+  fieldset[disabled] &:focus,
+  &.disabled.focus,
+  &[disabled].focus,
+  fieldset[disabled] &.focus,
+  &.disabled:active,
+  &[disabled]:active,
+  fieldset[disabled] &:active,
+  &.disabled.active,
+  &[disabled].active,
+  fieldset[disabled] &.active {
+      .btn-style(@y: @btn-default; @b: @btn-default;);
+  }
+  &.btn-up:before {
+     border-bottom-color: @btn-default;
+  }
+  &.btn-up:hover:before,
+  &.btn-up:focus:before {
+     border-bottom-color: @btn-default-hover;
+  }
+  &.btn-up:active:before,
+  &.btn-up.active:before,
+  .open > .dropdown-toggle&.btn-up:before {
+     border-bottom-color: @btn-default-active;
+  }
+  &.btn-right:before {
+     border-left-color: @btn-default;
+  }
+  &.btn-right:hover:before,
+  &.btn-right:focus:before {
+     border-left-color: @btn-default-hover;
+  }
+  &.btn-right:active:before,
+  &.btn-right.active:before,
+  .open > .dropdown-toggle&.btn-right:before {
+     border-left-color: @btn-default-active;
+  }
+  &.btn-bottom:before {
+      border-top-color: @btn-default;
+  }
+  &.btn-bottom:hover:before,
+  &.btn-bottom:focus:before {
+     border-top-color: @btn-default-hover;
+  }
+  &.btn-bottom:active:before,
+  &.btn-bottom.active:before,
+  .open > .dropdown-toggle&.btn-bottom:before {
+     border-top-color: @btn-default-active;
+  }
+  &.btn-left:before {
+     border-right-color: @btn-default;
+  }
+  &.btn-left:hover:before,
+  &.btn-left:focus:before {
+     border-right-color: @btn-default-hover;
+  }
+  &.btn-left:active:before,
+  &.btn-left.active:before,
+  .open > .dropdown-toggle&.btn-left:before {
+     border-right-color: @btn-default-active;
+  }
+}
+
+
+.btn-primary-style(@x: @white; @y: @btn-primary; @b: @btn-primary;){
+    color: @x;
+    background-color: @y;
+    border-color: @b;
+}
+
+.btn-primary {
+   .btn-primary-style;
+   &:hover,
+   &:focus,
+   &.focus {
+      .btn-primary-style(@y: @btn-primary-hover;@b: @btn-primary-hover;);
+  }
+  &:active,
+  &.active,
+  .open > .dropdown-toggle& {
+     .btn-primary-style(@y: @btn-primary-active; @b: @btn-primary-active;);
+  }
+  &:active:hover,
+  &.active:hover,
+  .open > .dropdown-toggle&:hover,
+  &:active:focus,
+  &.active:focus,
+  .open > .dropdown-toggle&:focus,
+  &:active.focus,
+  &.active.focus,
+  .open > .dropdown-toggle&.focus {
+      .btn-primary-style(@y: @btn-primary-active; @b: @btn-primary-active;);
+  }
+
+  &:active,
+  &.active,
+  .open > .dropdown-toggle& {
+    background-image: none;
+  }
+  &.disabled:hover,
+  &[disabled]:hover,
+  fieldset[disabled] &:hover,
+  &.disabled:focus,
+  &[disabled]:focus,
+  fieldset[disabled] &:focus,
+  &.disabled.focus,
+  &[disabled].focus,
+  fieldset[disabled] &.focus {
+    background-color: @btn-primary-disabled;
+    border-color: @btn-primary-disabled;
+  }
+  &.disabled,
+&[disabled],
+fieldset[disabled] &,
+&.disabled:hover,
+&[disabled]:hover,
+fieldset[disabled] &:hover,
+&.disabled:focus,
+&[disabled]:focus,
+fieldset[disabled] &:focus,
+&.disabled.focus,
+&[disabled].focus,
+fieldset[disabled] &.focus,
+&.disabled:active,
+&[disabled]:active,
+fieldset[disabled] &:active,
+&.disabled.active,
+&[disabled].active,
+fieldset[disabled] &.active {
+    .btn-primary-style(@y: @btn-primary-disabled; @b: @btn-primary-disabled;);
+}
+  & .badge {
+  color: @btn-primary;
+  background-color: @white;
+ }
+ &.btn-up:before {
+  border-bottom-color: @btn-primary;
+ }
+  &.btn-up:hover:before,
+  &.btn-up:focus:before {
+    border-bottom-color: @btn-primary-hover;
+  }
+  &.btn-up:active:before,
+  &.btn-up.active:before,
+  .open > .dropdown-toggle&.btn-up:before {
+    border-bottom-color: @btn-primary-active;
+  }
+  &.btn-right:before {
+    border-left-color: @btn-primary;
+  }
+  &.btn-right:hover:before,
+  &.btn-right:focus:before {
+    border-left-color: @btn-primary-hover;
+  }
+  &.btn-right:active:before,
+  &.btn-right.active:before,
+  .open > .dropdown-toggle&.btn-right:before {
+    border-left-color: @btn-primary-active;
+  }
+  &.btn-bottom:before {
+    border-top-color: @btn-primary;
+  }
+  &.btn-bottom:hover:before,
+  &.btn-bottom:focus:before {
+    border-top-color: @btn-primary-hover;
+  }
+  &.btn-bottom:active:before,
+  &.btn-bottom.active:before,
+  .open > .dropdown-toggle&.btn-bottom:before {
+    border-top-color: @btn-primary-active;
+  }
+  &.btn-left:before {
+    border-right-color: @btn-primary;
+  }
+  &.btn-left:hover:before,
+  &.btn-left:focus:before {
+    border-right-color: @btn-primary-hover;
+  }
+  &.btn-left:active:before,
+  &.btn-left.active:before,
+  .open > .dropdown-toggle&.btn-left:before {
+    border-right-color: @btn-primary-active;
+  }
+
+}
+
+.btn-success-style(@x: @white; @y: @btn-success; @b: @btn-success;){
+    color: @x;
+    background-color: @y;
+    border-color: @b;
+}
+.btn-success {
+    .btn-success-style;
+    &:hover,
+    &:focus,
+    &.focus {
+       .btn-success-style(@y: @btn-success-hover; @b: @btn-success-hover;);
+   }
+   &:active,
+   &.active,
+   .open > .dropdown-toggle& {
+       .btn-success-style(@y: @btn-success-active; @b: @btn-success-active;);
+    }
+
+    &:active:hover,
+    &.active:hover,
+   .open > .dropdown-toggle&:hover,
+   &:active:focus,
+   &.active:focus,
+   .open > .dropdown-toggle&:focus,
+   &:active.focus,
+   &.active.focus,
+   .open > .dropdown-toggle&.focus {
+       .btn-success-style(@y: @btn-success-active; @b: @btn-success-active;);
+   }
+
+   &:active,
+   &.active,
+   .open > .dropdown-toggle& {
+     background-image: none;
+   }
+   &.disabled:hover,
+   &[disabled]:hover,
+   fieldset[disabled] &:hover,
+   &.disabled:focus,
+   &[disabled]:focus,
+   fieldset[disabled] &:focus,
+   &.disabled.focus,
+   &[disabled].focus,
+   fieldset[disabled] &.focus {
+     background-color: @btn-success-disabled;
+     border-color: @btn-success-disabled;
+}
+&.disabled,
+&[disabled],
+fieldset[disabled] &,
+&.disabled:hover,
+&[disabled]:hover,
+fieldset[disabled] &:hover,
+&.disabled:focus,
+&[disabled]:focus,
+fieldset[disabled] &:focus,
+&.disabled.focus,
+&[disabled].focus,
+fieldset[disabled] &.focus,
+&.disabled:active,
+&[disabled]:active,
+fieldset[disabled] &:active,
+&.disabled.active,
+&[disabled].active,
+fieldset[disabled] &.active {
+    .btn-success-style(@y: @btn-success-disabled; @b: @btn-success-disabled;);
+}
+& .badge {
+    color: @btn-success;
+    background-color: @white;
+}
+&.btn-up:before {
+border-bottom-color: @btn-success;
+}
+&.btn-up:hover:before,
+&.btn-up:focus:before {
+border-bottom-color: @btn-success-hover;
+}
+&.btn-up:active:before,
+&.btn-up.active:before,
+.open > .dropdown-toggle&.btn-up:before {
+border-bottom-color: @btn-success-active;
+}
+&.btn-right:before {
+border-left-color: @btn-success;
+}
+&.btn-right:hover:before,
+&.btn-right:focus:before {
+border-left-color: @btn-success-hover;
+}
+&.btn-right:active:before,
+&.btn-right.active:before,
+.open > .dropdown-toggle&.btn-right:before {
+border-left-color: @btn-success-active;
+}
+&.btn-bottom:before {
+border-top-color: @btn-success;
+}
+&.btn-bottom:hover:before,
+&.btn-bottom:focus:before {
+border-top-color: @btn-success-hover;
+}
+&.btn-bottom:active:before,
+&.btn-bottom.active:before,
+.open > .dropdown-toggle&.btn-bottom:before {
+border-top-color: @btn-success-active;
+}
+&.btn-left:before {
+border-right-color: @btn-success;
+}
+&.btn-left:hover:before,
+&.btn-left:focus:before {
+border-right-color: @btn-success-hover;
+}
+&.btn-left:active:before,
+&.btn-left.active:before,
+.open > .dropdown-toggle&.btn-left:before {
+border-right-color: @btn-success-active;
+}
+}
+
+.btn-info-style(@x: @white; @y: @btn-info; @b: @btn-info;){
+    color: @x;
+    background-color: @y;
+    border-color: @b;
+}
+
+.btn-info {
+    .btn-info-style;
+    &:hover,
+    &:focus,
+    &.focus {
+        .btn-info-style(@y: @btn-info-hover; @b: @btn-info-hover;);
+   } 
+   &:active,
+   &.active,
+   .open > .dropdown-toggle& {
+       .btn-info-style(@y: @btn-info-active; @b: @btn-info-active;);
+   }
+
+   &:active:hover,
+   &.active:hover,
+   .open > .dropdown-toggle&:hover,
+   &:active:focus,
+   &.active:focus,
+   .open > .dropdown-toggle&:focus,
+   &:active.focus,
+   &.active.focus,
+   .open > .dropdown-toggle&.focus {
+       .btn-info-style(@y: @btn-info-active; @b: @btn-info-active;);
+   }
+   &:active,
+   &.active,
+   .open > .dropdown-toggle& {
+     background-image: none;
+   }
+   &.disabled:hover,
+   &[disabled]:hover,
+   fieldset[disabled] &:hover,
+   &.disabled:focus,
+   &[disabled]:focus,
+   fieldset[disabled] &:focus,
+   &.disabled.focus,
+   &[disabled].focus,
+   fieldset[disabled] &.focus {
+      background-color: @btn-info-disabled;
+      border-color: @btn-info-disabled;
+   }
+   
+   &.disabled,
+&[disabled],
+fieldset[disabled] &,
+&.disabled:hover,
+&[disabled]:hover,
+fieldset[disabled] &:hover,
+&.disabled:focus,
+&[disabled]:focus,
+fieldset[disabled] &:focus,
+&.disabled.focus,
+&[disabled].focus,
+fieldset[disabled] &.focus,
+&.disabled:active,
+&[disabled]:active,
+fieldset[disabled] &:active,
+&.disabled.active,
+&[disabled].active,
+fieldset[disabled] &.active {
+    .btn-info-style(@y: @btn-info-disabled; @b: @btn-info-disabled;);
+}
+   & .badge {
+     color: @infoColor;
+     background-color: @white;
+   }
+   &.btn-up:before {
+border-bottom-color: @btn-info;
+}
+&.btn-up:hover:before,
+&.btn-up:focus:before {
+border-bottom-color: @btn-info-hover;
+}
+&.btn-up:active:before,
+&.btn-up.active:before,
+.open > .dropdown-toggle&.btn-up:before {
+border-bottom-color: @btn-info-active;
+}
+&.btn-right:before {
+border-left-color: @btn-info;
+}
+&.btn-right:hover:before,
+&.btn-right:focus:before {
+border-left-color: @btn-info-hover;
+}
+&.btn-right:active:before,
+&.btn-right.active:before,
+.open > .dropdown-toggle&.btn-right:before {
+border-left-color: @btn-info-active;
+}
+&.btn-bottom:before {
+border-top-color: @btn-info;
+}
+&.btn-bottom:hover:before,
+&.btn-bottom:focus:before {
+border-top-color: @btn-info-hover;
+}
+&.btn-bottom:active:before,
+&.btn-bottom.active:before,
+.open > .dropdown-toggle&.btn-bottom:before {
+border-top-color: @btn-info-active;
+}
+&.btn-left:before {
+border-right-color: @btn-info;
+}
+&.btn-left:hover:before,
+&.btn-left:focus:before {
+border-right-color: @btn-info-hover;
+}
+&.btn-left:active:before,
+&.btn-left.active:before,
+.open > .dropdown-toggle&.btn-left:before {
+border-right-color: @btn-info-active;
+}
+
+}
+
+
+.btn-warning-style(@x: @white; @y: @btn-warning; @b: @btn-warning;){
+    color: @x;
+    background-color: @y;
+    border-color: @b;
+}
+
+.btn-warning {
+    .btn-warning-style;
+    &:hover,
+    &:focus,
+    &.focus {
+        .btn-warning-style( @y: @btn-warning-hover; @b: @btn-warning-hover;);
+    }
+      
+   &:active,
+   &.active,
+   .open > .dropdown-toggle& {
+       .btn-warning-style( @y: @btn-warning-active; @b: @btn-warning-active;);
+}
+&:active:hover,
+&.active:hover,
+.open > .dropdown-toggle&:hover,
+&:active:focus,
+&.active:focus,
+.open > .dropdown-toggle&:focus,
+&:active.focus,
+&.active.focus,
+.open > .dropdown-toggle&.focus {
+      .btn-warning-style( @y: @btn-warning-active; @b: @btn-warning-active;);
+   }
+   &:active,
+   &.active,
+   .open > .dropdown-toggle& {
+      background-image: none;
+   }
+   &.disabled:hover,
+   &[disabled]:hover,
+   fieldset[disabled] &:hover,
+   &.disabled:focus,
+   &[disabled]:focus,
+   fieldset[disabled] &:focus,
+   &.disabled.focus,
+   &[disabled].focus,
+   fieldset[disabled] &.focus {
+     background-color: @btn-warning;
+     border-color: @btn-warning;
+   }
+   &.disabled,
+&[disabled],
+fieldset[disabled] &,
+&.disabled:hover,
+&[disabled]:hover,
+fieldset[disabled] &:hover,
+&.disabled:focus,
+&[disabled]:focus,
+fieldset[disabled] &:focus,
+&.disabled.focus,
+&[disabled].focus,
+fieldset[disabled] &.focus,
+&.disabled:active,
+&[disabled]:active,
+fieldset[disabled] &:active,
+&.disabled.active,
+&[disabled].active,
+fieldset[disabled] &.active {
+    .btn-warning-style( @y: @btn-warning-disabled; @b: @btn-warning-disabled;);
+}
+
+   & .badge {
+     color: @warningColor;
+     background-color: @white;
+   }
+   &.btn-up:before {
+border-bottom-color: @btn-warning;
+}
+&.btn-up:hover:before,
+&.btn-up:focus:before {
+border-bottom-color: @btn-warning-hover;
+}
+&.btn-up:active:before,
+&.btn-up.active:before,
+.open > .dropdown-toggle&.btn-up:before {
+border-bottom-color: @btn-warning-active;
+}
+&.btn-right:before {
+border-left-color: @btn-warning;
+}
+&.btn-right:hover:before,
+&.btn-right:focus:before {
+border-left-color: @btn-warning-hover;
+}
+&.btn-right:active:before,
+&.btn-right.active:before,
+.open > .dropdown-toggle&.btn-right:before {
+border-left-color: @btn-warning-active;
+}
+&.btn-bottom:before {
+border-top-color: @btn-warning;
+}
+&.btn-bottom:hover:before,
+&.btn-bottom:focus:before {
+border-top-color: @btn-warning-hover;
+}
+&.btn-bottom:active:before,
+&.btn-bottom.active:before,
+.open > .dropdown-toggle&.btn-bottom:before {
+border-top-color: @btn-warning-active;
+}
+&.btn-left:before {
+border-right-color: @btn-warning;
+}
+&.btn-left:hover:before,
+&.btn-left:focus:before {
+border-right-color: @btn-warning-hover;
+}
+&.btn-left:active:before,
+&.btn-left.active:before,
+.open > .dropdown-toggle&.btn-left:before {
+border-right-color: @btn-warning-active;
+}
+}
+.btn-danger-style(@x: @white; @y: @btn-danger; @b: @btn-danger;){
+    color: @x;
+    background-color: @y;
+    border-color: @b;
+}
+
+.btn-danger {
+   .btn-danger-style;
+   &:hover,
+   &:focus,
+   &.focus {
+         .btn-danger-style( @y: @btn-danger-hover; @b: @btn-danger-hover;)
+   }         
+   &:active,
+   &.active,
+   .open > .dropdown-toggle& {
+      .btn-danger-style( @y: @btn-danger-active; @b: @btn-danger-active;)
+   }
+   &:active:hover,
+   &.active:hover,
+   .open > .dropdown-toggle&:hover,
+   &:active:focus,
+   &.active:focus,
+   .open > .dropdown-toggle&:focus,
+   &:active.focus,
+   &.active.focus,
+   .open > .dropdown-toggle&.focus {
+       .btn-danger-style( @y: @btn-danger-hover; @b: @btn-danger-hover;)
+   }
+   &:active,
+   &.active,
+   .open > .dropdown-toggle& {
+      background-image: none;
+   }
+   &.disabled:hover,
+   &[disabled]:hover,
+   fieldset[disabled] &:hover,
+   &.disabled:focus,
+   &[disabled]:focus,
+   fieldset[disabled] &:focus,
+   &.disabled.focus,
+   &[disabled].focus,
+   fieldset[disabled] &.focus {
+     background-color: @btn-danger-disabled;
+     border-color: @btn-danger-disabled;
+   }
+   &.disabled,
+   &[disabled],
+   fieldset[disabled] &,
+   &.disabled:hover,
+   &[disabled]:hover,
+   fieldset[disabled] &:hover,
+   &.disabled:focus,
+   &[disabled]:focus,
+   fieldset[disabled] &:focus,
+   &.disabled.focus,
+   &[disabled].focus,
+   fieldset[disabled] &.focus,
+   &.disabled:active,
+   &[disabled]:active,
+   fieldset[disabled] &:active,
+   &.disabled.active,
+   &[disabled].active,
+   fieldset[disabled] &.active {
+       .btn-danger-style( @y: @btn-danger-disabled; @b: @btn-danger-disabled;)
+}
+   & .badge {
+     color: @dangerColor;
+     background-color: @white;
+   }
+   &.btn-up:before {
+border-bottom-color: @btn-danger;
+}
+&.btn-up:hover:before,
+&.btn-up:focus:before {
+border-bottom-color: @btn-danger-hover;
+}
+&.btn-up:active:before,
+&.btn-up.active:before,
+.open > .dropdown-toggle&.btn-up:before {
+border-bottom-color: @btn-danger-active;
+}
+&.btn-right:before {
+border-left-color: @btn-danger;
+}
+&.btn-right:hover:before,
+&.btn-right:focus:before {
+border-left-color: @btn-danger-hover;
+}
+&.btn-right:active:before,
+&.btn-right.active:before,
+.open > .dropdown-toggle&.btn-right:before {
+border-left-color: @btn-danger-active;
+}
+&.btn-bottom:before {
+border-top-color: @btn-danger;
+}
+&.btn-bottom:hover:before,
+&.btn-bottom:focus:before {
+border-top-color: @btn-danger-hover;
+}
+&.btn-bottom:active:before,
+&.btn-bottom.active:before,
+.open > .dropdown-toggle&.btn-bottom:before {
+border-top-color: @btn-danger-active;
+}
+&.btn-left:before {
+border-right-color: @btn-danger;
+}
+&.btn-left:hover:before,
+&.btn-left:focus:before {
+border-right-color: @btn-danger-hover;
+}
+&.btn-left:active:before,
+&.btn-left.active:before,
+.open > .dropdown-toggle&.btn-left:before {
+border-right-color: @btn-danger-active;
+}
+}
+
+.btn-link {
+color: @color-600;
+&:hover,
+&:focus {
+    color: @btn-primary;
+    text-decoration: underline;
+}
+&[disabled]:hover,
+fieldset[disabled] &:hover,
+&[disabled]:focus,
+fieldset[disabled] &:focus {
+    color: @bodyColor200;
+}
+}
+
+[data-toggle="buttons"] > .btn input[type="radio"],
+[data-toggle="buttons"] > .btn-group > .btn input[type="radio"],
+[data-toggle="buttons"] > .btn input[type="checkbox"],
+[data-toggle="buttons"] > .btn-group > .btn input[type="checkbox"] {
+clip: rect(0, 0, 0, 0);
+}
+.input-group-addon {
+color: @bodyColor;
+background-color: @grey200;
+.border-line;
+}
+
+
+.btn-inverse-style(@x: @bodyColor; @y: @btn-inverse; @b: @grey200;){
+    color: @x;
+    background-color: @y;
+    border-color: @b;
+}
+
+.btn-inverse {
+    .btn-inverse-style;
+    &:hover,
+    &:focus,
+    &.focus {
+        .btn-inverse-style( @y: @btn-inverse; @b: @btn-inverse-hover;)
+    }
+    &:active,
+    &.active,
+    .open > .dropdown-toggle& {
+        .btn-inverse-style( @y: @btn-inverse; @b: @btn-inverse-active;)
+    }
+    
+      &:active,
+      &.active,
+      .open > .dropdown-toggle& {
+      background-image: none;
+   }
+   &:active:hover,
+   &.active:hover,
+   .open > .dropdown-toggle&:hover,
+   &:active:focus,
+   &.active:focus,
+   .open > .dropdown-toggle&:focus,
+   &:active.focus,
+   &.active.focus,
+   .open > .dropdown-toggle&.focus {
+       .btn-inverse-style( @y: #d4d4d4; @b: #aeaeae;)
+   }
+   &:active:hover,
+    &.active:hover,
+    .open > .dropdown-toggle&:hover,
+    &:active:focus,
+    &.active:focus,
+    .open > .dropdown-toggle&:focus,
+    &:active.focus,
+    &.active.focus,
+    .open > .dropdown-toggle&.focus {
+        background-color: @btn-inverse;
+        border-color: @btn-inverse-active;
+    }
+    
+   &.disabled:hover,
+   &[disabled]:hover,
+   fieldset[disabled] &:hover,
+   &.disabled:focus,
+   &[disabled]:focus,
+   fieldset[disabled] &:focus,
+   &.disabled.focus,
+   &[disabled].focus,
+   fieldset[disabled] &.focus {
+       background-color: @btn-inverse;
+       border-color: @grey200;
+   }
+   & .badge {
+      color: @white;
+      background-color: @bodyColor;
+    }
+    &.disabled,
+    &[disabled],
+    fieldset[disabled] &,
+    &.disabled:hover,
+    &[disabled]:hover,
+    fieldset[disabled] &:hover,
+    &.disabled:focus,
+    &[disabled]:focus,
+    fieldset[disabled] &:focus,
+    &.disabled.focus,
+    &[disabled].focus,
+    fieldset[disabled] &.focus,
+    &.disabled:active,
+    &[disabled]:active,
+    fieldset[disabled] &:active,
+    &.disabled.active,
+    &[disabled].active,
+    fieldset[disabled] &.active {
+       color: #bdbdbd;
+       background-color: @btn-inverse;
+       border-color: @bodyColor200;
+  }
+&.btn-up:before {
+border-bottom-color: @btn-inverse;
+}
+&.btn-up:hover:before,
+&.btn-up:focus:before {
+border-bottom-color: @btn-inverse;
+}
+&.btn-up:active:before,
+&.btn-up.active:before,
+.open > .dropdown-toggle&.btn-up:before {
+border-bottom-color: @btn-inverse;
+}
+&.btn-right:before {
+border-left-color: @btn-inverse;
+}
+&.btn-right:hover:before,
+&.btn-right:focus:before {
+border-left-color: @btn-inverse;
+}
+&.btn-right:active:before,
+&.btn-right.active:before,
+.open > .dropdown-toggle&.btn-right:before {
+border-left-color: @btn-inverse;
+}
+&.btn-bottom:before {
+border-top-color: @btn-inverse;
+}
+&.btn-bottom:hover:before,
+&.btn-bottom:focus:before {
+border-top-color: @btn-inverse;
+}
+&.btn-bottom:active:before,
+&.btn-bottom.active:before,
+.open > .dropdown-toggle&.btn-bottom:before {
+border-top-color: @btn-inverse;
+}
+&.btn-left:before {
+border-right-color: @btn-inverse;
+}
+&.btn-left:hover:before,
+&.btn-left:focus:before {
+border-right-color: @btn-inverse;
+}
+&.btn-left:active:before,
+&.btn-left.active:before,
+.open > .dropdown-toggle&.btn-left:before {
+border-right-color: @btn-inverse;
+}
+
+
+}
+
+.btn-dark-style(@x: @white; @y: @btn-dark; @b: @btn-dark;){
+    color: @x;
+    background-color: @y;
+    border-color: @b;
+}
+
+.btn-dark {
+    .btn-dark-style;
+    &:hover,
+    &:focus,
+    &.focus {
+       .btn-dark-style(@y: @btn-dark-hover; @b: @btn-dark-hover;);
+    }
+    &:active,
+    &.active,
+    .open > .dropdown-toggle& {
+        .btn-dark-style(@y: @btn-dark-active; @b: @btn-dark-active;);
+    }
+   &:active:hover,
+   &.active:hover,
+   .open > .dropdown-toggle&:hover,
+   &:active:focus,
+   &.active:focus,
+   .open > .dropdown-toggle&:focus,
+   &:active.focus,
+   &.active.focus,
+   .open > .dropdown-toggle&.focus {
+       .btn-dark-style(@y: @btn-dark-active; @b: @btn-dark-active;);
+   }
+   
+   &:active,
+   &.active,
+   .open > .dropdown-toggle& {
+        background-image: none;
+   }
+   &.disabled:hover,
+   &[disabled]:hover,
+   fieldset[disabled] &:hover,
+   &.disabled:focus,
+   &[disabled]:focus,
+   fieldset[disabled] &:focus,
+   &.disabled.focus,
+   &[disabled].focus,
+   fieldset[disabled] &.focus {
+   background-color: @btn-dark;
+   border-color: @btn-dark;
+   }
+   & .badge {
+     color: @btn-dark;
+     background-color: @white;
+    }
+   &.disabled,
+   &[disabled],
+   fieldset[disabled] &,
+   &.disabled:hover,
+   &[disabled]:hover,
+   fieldset[disabled] &:hover,
+   &.disabled:focus,
+   &[disabled]:focus,
+   fieldset[disabled] &:focus,
+   &.disabled.focus,
+   &[disabled].focus,
+   fieldset[disabled] &.focus,
+   &.disabled:active,
+   &[disabled]:active,
+   fieldset[disabled] &:active,
+   &.disabled.active,
+   &[disabled].active,
+   fieldset[disabled] &.active {
+       .btn-dark-style(@y: @btn-dark-disabled; @b: @btn-dark-disabled;);
+   }
+   &.btn-up:before {
+border-bottom-color: @btn-dark;
+}
+&.btn-up:hover:before,
+&.btn-up:focus:before {
+border-bottom-color: @btn-dark-hover;
+}
+&.btn-up:active:before,
+&.btn-up.active:before,
+.open > .dropdown-toggle&.btn-up:before {
+border-bottom-color: @btn-dark-active;
+}
+&.btn-right:before {
+border-left-color: @btn-dark;
+}
+&.btn-right:hover:before,
+&.btn-right:focus:before {
+border-left-color: @btn-dark-hover;
+}
+&.btn-right:active:before,
+&.btn-right.active:before,
+.open > .dropdown-toggle&.btn-right:before {
+border-left-color: @btn-dark-active;
+}
+&.btn-bottom:before {
+border-top-color: @btn-dark;
+}
+&.btn-bottom:hover:before,
+&.btn-bottom:focus:before {
+border-top-color: @btn-dark-hover;
+}
+&.btn-bottom:active:before,
+&.btn-bottom.active:before,
+.open > .dropdown-toggle&.btn-bottom:before {
+border-top-color: @btn-dark-active;
+}
+&.btn-left:before {
+border-right-color: @btn-dark;
+}
+&.btn-left:hover:before,
+&.btn-left:focus:before {
+border-right-color: @btn-dark-hover;
+}
+&.btn-left:active:before,
+&.btn-left.active:before,
+.open > .dropdown-toggle&.btn-left:before {
+border-right-color: @btn-dark-active;
+}
+&:hover,
+&:focus {
+color: @white;
+}
+&:active,
+&.active,
+.open > .dropdown-toggle& {
+color: @white;
+}
+&.btn-flat {
+color: @focus;
+}
+
+}
+
+.btn-pure-style(@y: transparent; @b: transparent;){
+    background-color: @y;
+    border-color: @b;
+}
+
+.btn-pure{
+    .btn-pure-style;
+    &:hover,
+    &:focus,
+    &:active,
+    &.active,
+    .open > .dropdown-toggle&,
+    &[disabled],
+    fieldset[disabled] & {
+       .btn-pure-style;
+
+    }
+    &:hover,
+&:hover:hover,
+&:focus:hover,
+&:active:hover,
+&.active:hover,
+.open > .dropdown-toggle&:hover,
+&[disabled]:hover,
+fieldset[disabled] &:hover,
+&:focus,
+&:hover:focus,
+&:focus:focus,
+&:active:focus,
+&.active:focus,
+.open > .dropdown-toggle&:focus,
+&[disabled]:focus,
+fieldset[disabled] &:focus,
+&.focus,
+&:hover.focus,
+&:focus.focus,
+&:active.focus,
+&.active.focus,
+.open > .dropdown-toggle&.focus,
+&[disabled].focus,
+fieldset[disabled] &.focus {
+    .btn-pure-style;
+}
+   &.btn-default {
+     color: @btn-default;
+   }
+   &.btn-default:hover,
+   &.btn-default:focus,
+   &.btn-default:active,
+   &.btn-default.active,
+   .open > .dropdown-toggle&.btn-default {
+      color: @btn-pure-default;
+   }
+   &.btn-default:hover:hover,
+&.btn-default:focus:hover,
+&.btn-default:active:hover,
+&.btn-default.active:hover,
+.open > .dropdown-toggle&.btn-default:hover,
+&.btn-default:hover:focus,
+&.btn-default:focus:focus,
+&.btn-default:active:focus,
+&.btn-default.active:focus,
+.open > .dropdown-toggle&.btn-default:focus,
+&.btn-default:hover.focus,
+&.btn-default:focus.focus,
+&.btn-default:active.focus,
+&.btn-default.active.focus,
+.open > .dropdown-toggle&.btn-default.focus {
+color: @btn-pure-default;
+}
+&.btn-default:hover .badge,
+&.btn-default:focus .badge,
+&.btn-default:active .badge,
+&.btn-default.active .badge,
+.open > .dropdown-toggle&.btn-default .badge {
+color: @btn-pure-default;
+}
+}
+
+
+
+.btn-pure-primary-style(@x: @btn-primary; ){
+    color: @x;
+}
+
+.btn-pure.btn-primary {
+color: @btn-primary;
+&:hover,
+&:focus,
+&:active,
+&.active,
+.open > .dropdown-toggle& {
+    .btn-pure-primary-style(@x: @btn-primary-hover; );
+}
+&:hover:hover,
+&:focus:hover,
+&:active:hover,
+&.active:hover,
+.open > .dropdown-toggle&:hover,
+&:hover:focus,
+&:focus:focus,
+&:active:focus,
+&.active:focus,
+.open > .dropdown-toggle&:focus,
+&:hover.focus,
+&:focus.focus,
+&:active.focus,
+&.active.focus,
+.open > .dropdown-toggle&.focus {
+    .btn-pure-primary-style(@x: @btn-primary-hover; );
+}
+&:hover .badge,
+&:focus .badge,
+&:active .badge,
+&.active .badge,
+.open > .dropdown-toggle& .badge {
+    .btn-pure-primary-style(@x: @btn-primary-hover; );
+}
+}
+
+
+
+.btn-pure-success-style(@x: @btn-success; ){
+    color: @x;
+}
+
+.btn-pure.btn-success {
+    .btn-pure-success-style;
+    &:hover,
+&:focus,
+&:active,
+&.active,
+.open > .dropdown-toggle& {
+    .btn-pure-success-style(@x: @btn-success-hover; );
+}
+&:hover:hover,
+&:focus:hover,
+&:active:hover,
+&.active:hover,
+.open > .dropdown-toggle&:hover,
+&:hover:focus,
+&:focus:focus,
+&:active:focus,
+&.active:focus,
+.open > .dropdown-toggle&:focus,
+&:hover.focus,
+&:focus.focus,
+&:active.focus,
+&.active.focus,
+.open > .dropdown-toggle&.focus {
+    .btn-pure-success-style(@x: @btn-success-hover; );
+}
+&:hover .badge,
+&:focus .badge,
+&:active .badge,
+&.active .badge,
+.open > .dropdown-toggle& .badge {
+    .btn-pure-success-style(@x: @btn-success-hover; );
+}
+}
+
+.btn-pure-info-style(@x: @btn-info; ){
+    color: @x;
+}
+.btn-pure.btn-info {
+    .btn-pure-info-style;
+    &:hover,
+&:focus,
+&:active,
+&.active,
+.open > .dropdown-toggle& {
+   .btn-pure-info-style(@x: @btn-info-hover;);
+}
+&:hover:hover,
+&:focus:hover,
+&:active:hover,
+&.active:hover,
+.open > .dropdown-toggle&:hover,
+&:hover:focus,
+&:focus:focus,
+&:active:focus,
+&.active:focus,
+.open > .dropdown-toggle&:focus,
+&:hover.focus,
+&:focus.focus,
+&:active.focus,
+&.active.focus,
+.open > .dropdown-toggle&.focus {
+     .btn-pure-info-style(@x: @btn-info-hover;);
+}
+&:hover .badge,
+&:focus .badge,
+&:active .badge,
+&.active .badge,
+.open > .dropdown-toggle& .badge {
+      .btn-pure-info-style(@x: @btn-info-hover;);
+}
+}
+
+
+.btn-pure-warning-style(@x: @btn-warning; ){
+    color: @x;
+}
+
+.btn-pure.btn-warning {
+    .btn-pure-warning-style;
+    &:hover,
+&:focus,
+&:active,
+&.active,
+.open > .dropdown-toggle& {
+   .btn-pure-warning-style(@x: @btn-warning-hover; );
+}
+&:hover:hover,
+&:focus:hover,
+&:active:hover,
+&.active:hover,
+.open > .dropdown-toggle&:hover,
+&:hover:focus,
+&:focus:focus,
+&:active:focus,
+&.active:focus,
+.open > .dropdown-toggle&:focus,
+&:hover.focus,
+&:focus.focus,
+&:active.focus,
+&.active.focus,
+.open > .dropdown-toggle&.focus {
+     .btn-pure-warning-style(@x: @btn-warning-hover; );
+}
+&:hover .badge,
+&:focus .badge,
+&:active .badge,
+&.active .badge,
+.open > .dropdown-toggle& .badge {
+     .btn-pure-warning-style(@x: @btn-warning-hover; );
+}
+}
+
+
+.btn-pure-danger-style(@x: @btn-danger;){
+    color: @x;
+}
+.btn-pure.btn-danger {
+   .btn-pure-danger-style;
+   &:hover,
+&:focus,
+&:active,
+&.active,
+.open > .dropdown-toggle& {
+    .btn-pure-danger-style(@x: @btn-danger-hover;);
+}
+&:hover:hover,
+&:focus:hover,
+&:active:hover,
+&.active:hover,
+.open > .dropdown-toggle&:hover,
+&:hover:focus,
+&:focus:focus,
+&:active:focus,
+&.active:focus,
+.open > .dropdown-toggle&:focus,
+&:hover.focus,
+&:focus.focus,
+&:active.focus,
+&.active.focus,
+.open > .dropdown-toggle&.focus {
+    .btn-pure-danger-style(@x: @btn-danger-hover;);
+}
+&:hover .badge,
+&:focus .badge,
+&:active .badge,
+&.active .badge,
+.open > .dropdown-toggle& .badge {
+    .btn-pure-danger-style(@x: @btn-danger-hover;);
+}
+}
+
+
+.btn-pure-dark-style(@x: @btn-dark;){
+    color: @x;
+}
+
+
+.btn-pure.btn-dark {
+    .btn-pure-dark-style;
+    &:hover,
+&:focus,
+&:active,
+&.active,
+.open > .dropdown-toggle& {
+   .btn-pure-dark-style(@x: @btn-dark-hover;);
+}
+&:hover:hover,
+&:focus:hover,
+&:active:hover,
+&.active:hover,
+.open > .dropdown-toggle&:hover,
+&:hover:focus,
+&:focus:focus,
+&:active:focus,
+&.active:focus,
+.open > .dropdown-toggle&:focus,
+&:hover.focus,
+&:focus.focus,
+&:active.focus,
+&.active.focus,
+.open > .dropdown-toggle&.focus {
+   .btn-pure-dark-style(@x: @btn-dark-hover;);
+}
+&:hover .badge,
+&:focus .badge,
+&:active .badge,
+&.active .badge,
+.open > .dropdown-toggle& .badge {
+   .btn-pure-dark-style(@x: @btn-dark-hover;);
+}
+}
+
+
+
+.btn-pure-inverse-style(@x: @btn-inverse;){
+    color: @x;
+}
+.btn-pure.btn-inverse {
+   .btn-pure-inverse-style;
+   &:hover,
+&:focus,
+&:active,
+&.active,
+.open > .dropdown-toggle& {
+    .btn-pure-inverse-style;
+}
+&:hover:hover,
+&:focus:hover,
+&:active:hover,
+&.active:hover,
+.open > .dropdown-toggle&:hover,
+&:hover:focus,
+&:focus:focus,
+&:active:focus,
+&.active:focus,
+.open > .dropdown-toggle&:focus,
+&:hover.focus,
+&:focus.focus,
+&:active.focus,
+&.active.focus,
+.open > .dropdown-toggle&.focus {
+    .btn-pure-inverse-style;
+}
+&:hover .badge,
+&:focus .badge,
+&:active .badge,
+&.active .badge,
+.open > .dropdown-toggle& .badge {
+    .btn-pure-inverse-style;
+}
+}
+
+
+
+.btn-flat {
+background: none;
+border: none;
+}
+.btn-flat.disabled {
+color: @bodyColor200;
+}
+.btn-icon.disabled,
+.btn.icon.disabled {
+color: @bodyColor200;
+}
+.btn-label {
+background-color: rgba(0, 0, 0, 0.15);
+}
+.btn-direction:before {
+border: 8px solid transparent;
+}
+@btn-b-b-c:@grey300;
+.btn-up:before {
+border-bottom-color: @btn-b-b-c;
+}
+.btn-right:before {
+border-left-color: @btn-b-b-c;
+}
+.btn-bottom:before {
+border-top-color: @btn-b-b-c;
+}
+.btn-left:before {
+border-right-color: @btn-b-b-c;
+}

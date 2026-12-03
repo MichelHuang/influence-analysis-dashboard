@@ -1,0 +1,29 @@
+@import "../skins";
+.dotnav > li > a {
+  background-color: rgba(255, 255, 255, 0.3);
+}
+.dotnav > li.active > a,
+.dotnav > li:hover > a,
+.dotnav > li:focus > a {
+  background-color: @white;
+}
+.dotnav-stroke > li > a {
+  border: 2px solid transparent;
+}
+.dotnav-stroke > li.active > a {
+  background-color: transparent;
+  border-color: @white;
+}
+.dotnav-fillin > li > a {
+  background-color: transparent;
+}
+.dotnav-fillin > li:hover > a,
+.dotnav-fillin > li:focus > a {
+  background-color: transparent;
+}
+.dotnav-dotstroke > li.active > a {
+  background-color: rgba(255, 255, 255, 0.3);
+}
+.dotnav-fall > li:after {
+  background-color: rgba(0, 0, 0, 0.3);
+}

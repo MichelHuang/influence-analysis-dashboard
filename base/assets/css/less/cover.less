@@ -1,0 +1,61 @@
+.cover {
+    overflow: hidden;
+}
+
+.cover-background {
+    height: 100%;
+    background-repeat: no-repeat;
+    background-position: center;
+    -webkit-background-size: cover;
+    background-size: cover;
+}
+
+.cover-image {
+    width: 100%;
+}
+
+.cover-quote {
+    position: relative;
+    margin-bottom: 0;
+    padding-left: 35px;
+    border-left: none;
+}
+
+.cover-quote:after,
+.cover-quote:before {
+    position: absolute;
+    top: -20px;
+    font-size: 4em;
+}
+
+.cover-quote:before {
+    left: 0;
+    content: open-quote;
+}
+
+.cover-quote:after {
+    right: 0;
+    content: close-quote;
+    visibility: hidden;
+}
+
+.cover-quote.blockquote-reverse {
+    padding-right: 35px;
+    padding-left: 20px;
+    border-right: none;
+}
+
+.cover-quote.blockquote-reverse:before {
+    right: 0;
+    left: auto;
+    content: close-quote;
+}
+
+.cover-gallery .carousel-inner img {
+    width: 100%;
+}
+
+.cover-iframe {
+    width: 100%;
+    border: 0 none;
+}

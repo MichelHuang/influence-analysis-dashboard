@@ -1,0 +1,241 @@
+@media only screen and (min-width: 1280px) and (max-width: 1800px) {
+    .page>.blocks>li {
+        width: 20% !important;
+        font-size: 12px;
+    }
+}
+@media only screen and (max-width: 1280px) {
+    body {
+        font-size: 12px !important;
+    }
+    .page>.blocks>li {
+        width: 25% !important;
+        font-size: 12px;
+    }
+    .page>.blocks {
+        margin-bottom: 0px !important;
+    }
+    .page-first .page-header {
+        padding: 10px 20px !important;
+        margin: 0px 0 20px !important;
+    }
+    .page-header>h3 {
+        font-size: 14px !important;
+    }
+    .pagination {
+        margin: -35px 0 !important;
+    }
+    .table>tbody>tr>td, .table>tbody>tr>th, .table>tfoot>tr>td, .table>tfoot>tr>th, .table>thead>tr>td, .table>thead>tr>th {
+        padding: 4px !important;
+    }
+
+    .page>.blocks>li>.input-group>input {
+        height: 25px !important;
+    }
+    .page>.blocks>li>label {
+        line-height: 25px !important;
+     }
+     .page>.blocks > li {
+        margin-bottom: 5px !important;
+    }
+
+    .input-group-btn .btn {
+        padding: 1px 10px;
+    }
+    .btn {
+        padding: 1px 15px !important;
+    }
+    .row>.example>table {
+        margin-top: 5px !important;
+    }
+    .pagination li>a, .pagination li>span {
+        padding: 5px 13px !important;
+    }
+    .panel-footer {
+        padding: 0 30px 47px !important;
+    }
+    .navbar li a{
+        font-size: 12px !important;
+    }
+}
+.page-header {
+    position: relative;
+    margin-left: 10px;
+    margin-top: 14px;
+    background-color: #163841;
+    background-image: linear-gradient(to right, #106d82, #0b242e);
+}
+.page-header h3 {
+    color: #55cadb;
+}
+.page-header i {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 3px;
+    height: 100%;
+    background-color: #68f8dc;
+}
+.page>.blocks>li {
+    width: 16.66%;
+    display: flex;
+    color: #fff;
+}
+.page>.blocks {
+    margin-bottom: -5px !important;
+    margin: 0px 22px;
+}
+.page>.blocks>li>label {
+   line-height: 36px;
+}
+.page>.blocks>li>.input-group {
+    flex: 1;
+}
+.page>.blocks>li>.input-group>input {
+    height: 36px;
+    border: 1px solid #004a54;
+    background-color: #002c38;
+    border-radius: 4px !important;
+    color: #fff;
+}
+/* 选择框按钮颜色样式 */
+.btn-default {
+    color: #fff !important;
+    background-color: #0d2c38 !important;
+    border: 1px solid #1a4953 !important;
+    border-radius: 5px !important;
+}
+.page1-drop {
+    color: #fff ;
+    background-color: #0d2c38 ;
+    border: 1px solid #1a4953;
+}
+.dropdown-menu>li>a:focus, .dropdown-menu>li>a:hover {
+    text-decoration: none;
+    background-color: #1a4953;
+}
+/* 结束 */
+.row {
+    flex: 1;
+    margin-right: 0px; 
+    margin-left: 0px;
+}
+.row>.example>table {
+    border-collapse:separate;
+    border-spacing:0px 10px;
+    margin-bottom: -50px;
+    padding: 0 20px 0 20px !important;
+}
+.row>.example>.table>thead>tr {
+    background-color: #194651;
+}
+.row>.example>.table>thead>tr>th {
+    position: relative;
+    text-align: center;
+    color: #fff;
+    border-bottom: none;
+    margin-bottom: 10px;
+}
+.row>.example>.table>thead>tr>th>i {
+    position: absolute;
+    top: 4px;
+    left: 0;
+    width: 0;
+    height: 0;
+    border-top: 5px solid #68f8d6;
+    border-right: 5px solid transparent;
+}
+.row>.example>.table>tbody>tr>td {
+    margin-top: 10px !important;
+    color: #fff;
+    position: relative;
+    line-height: 15px;
+    border-top:  1px solid #1a4953;
+    border-bottom: 1px solid #1a4953;  
+}
+.bl {
+    border-left: 1px solid #1a4953;
+}
+.br {
+    border-right: 1px solid #1a4953;
+}
+.row>.example>.table>tbody>tr>td>i {
+    position: absolute;
+    top: 4px;
+    left: 0;
+    width: 0;
+    height: 0;
+    border-top: 5px solid #68f8d6;
+    border-right: 5px solid transparent;
+}
+.row>.example>.table>tbody>tr {
+    margin: 10px 0;
+    background-color: #0d2c38;
+    border: 1px solid #1a4953;
+}
+.pagination>li>a, .pagination>li>span {
+    color: #fff;
+    background-color: #0d2c38 ;
+    border: 1px solid #1a4953;
+}
+.pagination>li>a:focus, .pagination>li>a:hover, .pagination>li>span:focus, .pagination>li>span:hover {
+    color: #fff;
+    background-color: #3f51b5;
+    border-color: #3f51b5;
+}
+ .row {
+    height: calc(100% - 120px);
+    overflow: auto;
+}
+.row {
+    border-right: 10px solid rgba(0, 0, 0, 0);
+    box-shadow: 8px 0 0 transparent inset;
+    scrollbar-width: thin;
+    scrollbar-color:  #999999 #1a2d36;
+    overflow: auto;
+    border-radius: 10px;
+}
+.row::-webkit-scrollbar {
+    width: 8px;
+    height: 20px;
+    border-radius: 10px;
+}
+.row::-webkit-scrollbar-thumb {
+    background-color: #999999;
+    border-radius: 10px;
+}
+.row::-webkit-scrollbar-track {  
+    background-color: #1a2d36;
+    border-radius: 10px;
+}
+.example {
+    margin-top: 0px;
+}
+.row>.table>tbody>tr>td, .table>tbody>tr>th, .table>tfoot>tr>td, .table>tfoot>tr>th, .table>thead>tr>td, .table>thead>tr>th {
+    vertical-align: middle;
+}
+.table>tbody>tr>td, .table>tbody>tr>th, .table>tfoot>tr>td, .table>tfoot>tr>th, .table>thead>tr>td, .table>thead>tr>th {
+    vertical-align: middle;
+}
+.btn-info {
+    background-color: transparent;
+    border-color: transparent;
+}
+.dropdown-menu>li>a {
+    color: #fff;
+    padding: 6px 13px;
+    text-decoration: none;
+}
+.dropdown-menu>li>a:focus, .dropdown-menu>li>a:hover {
+    text-decoration: none;
+    background-color: #26c6da;
+    color: #fff;
+    outline-style: none;
+}
+.panel-footer {
+    padding: 0 30px 25px;
+}
+.blocks .dropdown-menu {
+    background-color: #0d2c38 ;
+    border: none;
+}

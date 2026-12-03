@@ -1,0 +1,83 @@
+@import "../skins";
+.modal-content {
+  background-color: @white;
+  border: 1px solid #999999;
+  border: 1px solid transparent;
+}
+.modal-backdrop {
+  background-color: #000000;
+}
+.modal-header {
+  .border-bottom-line;
+}
+.modal-footer {
+  .border-top-line;
+}
+
+///////////////////////////
+.modal-content {
+  border: none;
+}
+.modal-header {
+  border-bottom: none;
+}
+.modal-footer {
+  border-top: none;
+}
+.modal-sidebar {
+  background-color: @white;
+}
+.modal-sidebar .modal-content {
+  background-color: transparent;
+}
+.modal-sidebar .modal-header {
+  border-bottom: none;
+}
+.modal-sidebar .modal-footer {
+  border-top: none;
+}
+.modal-fill-in {
+  background-color: transparent;
+}
+.modal-fill-in.in {
+  background-color: rgba(255, 255, 255, 0.95);
+}
+.modal-fill-in .modal-content {
+  background-color: transparent;
+}
+.modal-fill-in .modal-header {
+  border-bottom: none;
+}
+.modal-fill-in .modal-footer {
+  border-top: none;
+}
+.modal-primary .modal-header {
+  background-color: @color-500;
+}
+.modal-primary .modal-header * {
+  color: @white;
+}
+.modal-success .modal-header {
+  background-color: @successColor;
+}
+.modal-success .modal-header * {
+  color: @white;
+}
+.modal-info .modal-header {
+  background-color: @infoColor;
+}
+.modal-info .modal-header * {
+  color: @white;
+}
+.modal-warning .modal-header {
+  background-color: @warningColor;
+}
+.modal-warning .modal-header * {
+  color: @white;
+}
+.modal-danger .modal-header {
+  background-color: @dangerColor;
+}
+.modal-danger .modal-header * {
+  color: @white;
+}

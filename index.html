@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="base/assets/css/common.css">
+    <link rel="stylesheet" href="base/assets/css/site.min.css?v2.2.0" />
+    <link rel="stylesheet" href="global/css/bootstrap.min.css?v2.2.0">
+    <link rel="stylesheet" href="global/css/bootstrap-extend.min.css">
+    <link rel="stylesheet" href="global/vendor/bootstrap-select/bootstrap-select.min.css">
+    <link rel="stylesheet" href="css/daterangepicker.css">
+    <link rel="stylesheet" href="css/htmleaf-demo.css">
+    <link rel="stylesheet" href="css/sweet-alert.min_20190821_111316.css">
+    <link rel="stylesheet" href="css/numberAnimate.css">
+    <link rel="stylesheet" href="css/swiper-bundle.min.css">
+    <link rel="stylesheet" href="css/swiper.css">
+    <link rel="stylesheet" href="css/swiper.min.css">
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="css/index3.css">
+    <link rel="stylesheet" href="css/index2.css">
+    <link rel="stylesheet" href="css/index1.css">
+    <link rel="stylesheet" href="img/font_va5cz1a1x4/iconfont.css">
+    <script src="js/swiper-bundle.min.js"></script>
+        <style>
+            html,
+            body {
+              position: relative;
+              height: 100%;
+            }
+        
+            body {
+              background: #161e2a;
+              margin: 0;
+              padding: 0;
+            }
+        
+            .swiper-container {
+              width: 100%;
+              height: 100%;
+            }     
+            .swiper-pagination-bullet-active {
+              background: #161e2a;
+            }  
+            .swiper-container-horizontal>.swiper-pagination-bullets .swiper-pagination-bullet {
+                margin: 0 6px;
+            }  
+            .swiper-button-next,
+            .swiper-button-prev {
+                width: 60px;
+                height: 60px;
+                background: rgba(0, 0, 0, .3);
+                border-radius: 50%;
+                color: #fff;
+                font-size: 12px;
+            }
+            .swiper-button-next:after, .swiper-button-prev:after {
+               font-family: swiper-icons;
+               font-size: 20px;
+               text-transform: none!important;
+               letter-spacing: 0;
+               text-transform: none;
+               font-variant: initial;
+               line-height: 1;
+             }
+             .mt-number-animate-span {
+                 font-size: 26px !important;
+             }
+          </style>
+</head>
+<body style="padding-top: 66px !important;">
+    <div class="modal fade" id="myModal" tabindex="-1" role="dialog" aria-labelledby="myModalLabel" style="z-index: 9999;">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-header pb0">
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">×</span>
+                    </button>
+                    <h4 class="modal-title" id="myModalLabel">插队</h4>
+                </div>
+                <div class="modal-body text-center">
+                    <p class="text-center" style="color: #333333;">插队优先级</p>
+                    <input type="text" class="form-control" autocomplete="off" style="width: 50%; transform: translate(50%, 0);" id="cutLine">
+                </div>
+                <div class="modal-footer text-center">
+                    <button type="button" class="btn btn-default" data-dismiss="modal">取消</button>
+                    <button type="button" class="btn btn-primary confirmbtn" data-dismiss="modal" >确认</button>
+                </div>
+            </div>
+        </div>
+    </div>
+        <nav class="navbar navbar-fixed-top navbar-inverse site-navbar navbar-mega navbar-defaults" role="navigation" >
+            <ul class="nav navbar-toolbar navbar-right navbar-toolbar-right navbar-mega col-md-8">
+                <li class="font-size-16 nav-tab-step active ">
+                   <a href="javascript:;" aria-expanded="false" role="button">/ <span style="margin: 0 20px;">首页</span></a>
+                </li>
+                <li  class="font-size-16 nav-tab-step ">
+                    <a href="javascript:;" aria-expanded="false" role="button" >/ <span  style="margin: 0 30px;">数据能力</span></a>
+                </li>
+                <li  class="font-size-16 nav-tab-step ">
+                    <a href="javascript:;" aria-expanded="false" role="button" >/ <span  style="margin: 0 30px;">通道概览</span></a>
+                </li>
+                <li  class="font-size-16 nav-tab-step ">
+                    <a href="javascript:;" aria-expanded="false" role="button">/ <span  style="margin: 0 30px;">分析能力</span></a>
+                </li>
+              </ul>
+        </nav>
+    <!-- 第一个页面 -->
+  <div class="swiper-container">
+        <div class="swiper-wrapper" >
+              <div class="swiper-slide swiper-no-swiping" onclick="slidechange(this)"> 
+                 <div class="page page-first">
+                    <div class="page-header p10 ">
+                        <i class="highlight"></i>
+                        <span class="yestdayData ml10">任务详情</span>
+                    </div>
+                    <ul class="blocks">
+                            <li>
+                                <label class="">分析查找：</label>
+                                <div class="inline-block input-group" >
+                                    <input type="text" class="form-control inline-block">
+                                </div>
+                            </li>
+                            <li>
+                                <label for="">总状态：</label>
+                                <div class="inline-block input-group bootstrap-select-auto">
+                                    <select class="selectpicker select-bottom">
+                                        <option value="内容分析平台" style="color: #fff;" >内容分析平台</option>
+                                        <option value="内容分析平台" style="color: #fff;">良好</option>
+                                        <option value="内容分析平台" style="color: #fff;">中等</option>
+                                    </select>
+                                </div>
+                            </li>
+                            <li>
+                                <label for="">同步状态：</label>
+                                <div class="inline-block input-group bootstrap-select-auto">
+                                    <select class="selectpicker select-bottom">
+                                        <option value="内容分析平台" style="color: #fff;" >内容分析平台</option>
+                                        <option value="内容分析平台" style="color: #fff;">良好</option>
+                                        <option value="内容分析平台" style="color: #fff;">中等</option>
+                                    </select>
+                                </div>
+                            </li>
+                            <li>
+                                <label for="">爬虫状态：</label>
+                                <div class="inline-block input-group bootstrap-select-auto">
+                                    <select class="selectpicker select-bottom">
+                                        <option value="内容分析平台" style="color: #fff;" >内容分析平台</option>
+                                        <option value="内容分析平台" style="color: #fff;">良好</option>
+                                        <option value="内容分析平台" style="color: #fff;">中等</option>
+                                    </select>
+                                </div>
+                            </li>
+                            <li>
+                                <label for="">用户名：</label>
+                                <div class="inline-block input-group bootstrap-select-auto">
+                                    <input type="text" class="form-control inline-block">
+                                </div>
+                            </li>
+                            <li>
+                                <label for="">分析状态：</label>
+                                <div class="inline-block input-group bootstrap-select-auto">
+                                    <select class="selectpicker select-bottom">
+                                        <option value="内容分析平台" style="color: #fff;" >内容分析平台</option>
+                                        <option value="内容分析平台" style="color: #fff;">良好</option>
+                                        <option value="内容分析平台" style="color: #fff;">中等</option>
+                                    </select>
+                                </div>
+                            </li>
+                            <li>
+                                <label for="">分析通道：</label>
+                                <div class="inline-block input-group bootstrap-select-auto">
+                                    <select class="selectpicker select-bottom">
+                                        <option value="内容分析平台" style="color: #fff;" >内容分析平台</option>
+                                        <option value="内容分析平台" style="color: #fff;">良好</option>
+                                        <option value="内容分析平台" style="color: #fff;">中等</option>
+                                    </select>
+                                </div>
+                            </li>
+                            <button class="btn btn-primary ml15" style="background-image: linear-gradient(to right, #68f7dc, #58cfde);">查询</button>
+                    </ul>
+                    <div class="row">         
+                        <div class="example" >
+                            <table class="table">
+                              <thead>
+                                <tr >
+                                  <th>
+                                      <i class="inline-block"></i>
+                                      编号
+                                    </th>
+                                  <th>用户名</th>
+                                  <th class="col-md-3" >分析任务</th>
+                                  <th >预估量</th>
+                                  <th>通道</th>
+                                  <th >优先级</th>
+                                  <th >同步状态</th>
+                                  <th >爬行状态</th>
+                                  <th >分析状态</th>
+                                  <th >总状态</th>
+                                  <th >创建时间</th>
+                                  <th >操作</th>
+                                </tr>
+                              </thead>
+                              <tbody id="analysis_table">
+                              
+                              </tbody>
+                            </table>
+                          </div>
+                    </div>
+                    <div class="panel-footer text-right text-bottom ">
+                        <ul class="pagination" id="pagination2">
+                            <li class="first"><a href="javascript:void(0);">首页</a></li>
+                            <li class="prev"><a href="javascript:;">前一页</a></li>
+                            <li class="page active"><a href="javascript:;">1</a></li>
+                            <li class="page"><a href="javascript:;">2</a></li>
+                            <li class="page"><a href="javascript:;">3</a></li>
+                            <li class="page"><a href="javascript:;">4</a></li>
+                            <li class="page"><a href="javascript:;">5</a></li>
+                            <li class="next"><a href="javascript:void(0);">下一页</a></li>
+                            <li class="last"><a href="javascript:void(0);">尾页</a></li>
+                        </ul>
+                       </div>
+                </div>
+              <div class="swiper-button-next"></div>
+                <div class="swiper-button-prev"></div>
+            </div> 
+                <!-- 第二个页面 -->
+            <div class="swiper-slide swiper-no-swiping" onclick="slidechange(this)">
+                <div class="page section-third">
+                    <div class="page-content">
+                        <div class="panel-content" >
+                                <div class="page-main">
+                                    <div class="page-header ml0">
+                                        <i class="highlight"></i>
+                                        <span class="yestdayData ml10">昨日数据</span>
+                                    </div>
+                                    <div class="echart-part2-show col-md-12">
+                                        <div class="circle-chart col-md-8">
+                                           <ul class="blocks blocks-4 circleData-part">
+                                                <li class="cirle-echart pl0 pr0">
+                                                    <div class="circle-mychart" id="circle-chart"></div>
+                                                    <div class="create-amount">
+                                                        <p class="font-size-12 mb5">创建数</p>
+                                                        <h2 class="mt5 font-size-22">212</h2>
+                                                    </div>
+                                                </li>
+                                                <li class="cirle-echart pl0 pr0">
+                                                    <div class="circle-mychart" id="circle-chart1"></div>
+                                                    <div class="create-amount">
+                                                        <p class="font-size-12 mb5">失败数</p>
+                                                        <h2 class="mt5 font-size-22">12</h2>
+                                                    </div>
+                                                </li>
+                                                <li class="cirle-echart pl0 pr0">
+                                                    <div class="circle-mychart" id="circle-chart2"></div>
+                                                    <div class="create-amount ">
+                                                        <p class="font-size-12 mb5">同步速度</p>
+                                                        <h2 class="mt5 font-size-22">12<span class="font-size-12">w/h</span></h2>
+                                                    </div>
+                                                </li>
+                                                <li class="cirle-echart pl0 pr0">
+                                                    <div class="circle-mychart" id="circle-chart3"></div>
+                                                    <div class="create-amount">
+                                                        <p class="font-size-12 mb5">同步数据量</p>
+                                                        <h2 class="mt5 font-size-22">12<span class="font-size-12">亿</span></h2>
+                                                    </div>
+                                                </li>
+                                           </ul>
+                                        </div>
+                                        <div class="taskTime_finish pr0 col-md-4" >
+                                           <div class="taskTime-header">
+                                               <span class="shadow-line pr10"></span>
+                                               <span>任务平均完成时长</span>
+                                               <span class="shadow-line2 pl10"></span>
+                                           </div>
+                                           <div class="taskTime p0 col-sm-12 mt10">
+                                               <ul class="blocks blocks-2 data-total">
+                                                   <li class="taskTime-part  mb5">
+                                                       <div class="task-part">
+                                                            <i class="effect-font1">总</i>
+                                                            <span class="font-size-20 pl10 part-time" style="display: inline-block;">3.2 </span><i class="font-size-14" style="padding-left: 2px;">h</i>
+                                                            <span class="font-size-12 percent-font" style="display: inline-block; color:#06e4cf;">10.58%</span>
+                                                       </div>
+                                                   </li>
+                                                   <li class="taskTime-part  mb5">
+                                                    <div class="task-part">
+                                                        <i class="effect-font2">小</i>
+                                                        <span class="font-size-20 pl10 part-time" style="display: inline-block;">10.2</span><i class="font-size-14" style="padding-left: 2px;">h</i>
+                                                        <span class="font-size-12 percent-font" style="display: inline-block; color:#fc4949;">30.58%</span>
+                                                   </div>
+                                                   </li>
+                                               </ul>
+                                               <ul class="blocks blocks-2 data-total">
+                                                   <li class="taskTime-part mb5">
+                                                    <div class="task-part">
+                                                        <i class="effect-font3">中</i>
+                                                        <span class="font-size-20 pl10 part-time" style="display: inline-block;">3.2</span><i class="font-size-14" style="padding-left: 2px;">h</i>
+                                                        <span class="font-size-12 percent-font" style="display: inline-block; color:#06e4cf;">10.58%</span>
+                                                   </div>
+                                                   </li>
+                                                   <li class="taskTime-part mb5">
+                                                    <div class="task-part">
+                                                        <i class="effect-font4">大</i>
+                                                        <span class="font-size-20 pl10 part-time" style="display: inline-block;">10.2</span><i class="font-size-14" style="padding-left: 2px;">h</i>
+                                                        <span class="font-size-12 percent-font" style="display: inline-block; color:#fc4949;">10.58%</span>
+                                                   </div>
+                                                   </li>
+                                               </ul>
+                                           </div>
+                                        </div> 
+                                    </div>
+                              </div>
+                        </div>
+                        <div class="page-map">
+                           <div class="col-md-12 p0 main-map">
+                            <div class="same-speed col-md-6 pr10">
+                                <div class="page-header mb15 p10 mr0 ml0 mt0" >
+                                    <i class="highlight"></i>
+                                    <span class="yestdayData ml10">昨日数据</span>
+                                </div>
+                               <div class="nav-title">
+                                <input type="text" name ="config-demo" autocomplete="off" class="config-demo col-md-8 text-right" value="2021-12-01">
+                                    <ul class="nav nav-tabs chart-nav">
+                                        <li class="active  text-right" data_type="first">
+                                            <a href="javascript:;" aria-expanded="true" role="tab" >实时</a>
+                                        </li>
+                                        <li class=" text-right" data_type="second">
+                                            <a href="javascript:;" aria-expanded="true" role="tab" > 自定义</a>
+                                        </li>
+                                    </ul>
+                               </div> 
+                               <div class="same-charts" id="single-line-chart">
+                                   
+                               </div>
+                            </div> 
+                            <div class="error-task col-md-6 pr0">
+                                <div class="page-header mb15 p10 m0 " >
+                                    <i class="highlight"></i>
+                                    <span class="yestdayData ml10">失败任务数</span>
+                                    <input type="text" name="config-demo" class="col-md-3 pl10 pull-right config-date " value="2021/12/01">
+                                </div>
+                                <div class="same-chart" id="main3" data2_type="NumberTwo">
+                                   
+                                </div>
+                            </div>
+                           </div>
+                    </div> 
+                    </div>
+                </div>
+                <div class="swiper-button-next"></div>
+                <div class="swiper-button-prev"></div>
+            </div>
+                <!-- 第三个页面 -->
+            <div class="swiper-slide swiper-no-swiping" onclick="slidechange(this)">
+                <div class="page">
+                    <div class="page-content page-content-actions container-fluid" >
+                        <div class="flex-wrap">
+                            <div class="channel ">
+                                <div class="panel-heading">
+                                    <i class="highlight"></i>
+                                    <p class="font-size-16">通道概览</p>
+                                </div>
+                                <div class="panel-body" id="main" >
+                
+                                </div>
+                            </div>
+                            <div class="task">
+                                <div class="panel-heading">
+                                    <i class="highlight"></i>
+                                    <p class="font-size-16">任务概览</p>
+                                </div>
+                                <div class="panel-body" >
+                                    <div class="form-information" style="width: 100%;">
+                                      <ul class="blocks blocks-4 mt25 nav text-center">
+                                          <li>
+                                            <i class="small-icon"></i>
+                                              任务类型
+                                        </li>
+                                          <li>执行中</li>
+                                          <li>等待执行</li>
+                                          <li>失败 </li>
+                                      </ul>
+                                      <ul class="blocks blocks-4 mt10 nav text-center">
+                                        <li style="line-height: 45px;">
+                                            <i class="small-icon"></i>
+                                            总任务
+                                        </li>
+                                        <li class="font-size-26" style="color: #00f6dc;">
+                                           <span class="num1">0</span> 
+                                        </li>
+                                        <li class="font-size-26" style="color: #d68829;">1 8</li>
+                                        <li class="font-size-26" style="color: #da4849;">1 1</li>
+                                    </ul>
+                                    <ul class="blocks blocks-4 mt10 nav text-center">
+                                        <li style="line-height: 45px;">
+                                            <i class="small-icon"></i>
+                                            总任务
+                                        </li>
+                                        <li class="font-size-26" style="color: #00f6dc;"><span class="num2">0</span</li>
+                                        <li class="font-size-26" style="color: #d68829;">1 8</li>
+                                        <li class="font-size-26" style="color: #da4849;">1 1</li>
+                                    </ul>
+                                    <ul class="blocks blocks-4 mt10 nav text-center">
+                                        <li style="line-height: 45px;">
+                                            <i class="small-icon"></i>
+                                            总任务
+                                        </li>
+                                        <li class="font-size-26" style="color: #00f6dc;"><span class="num3">0</span</li>
+                                        <li class="font-size-26" style="color: #d68829;">1 8</li>
+                                        <li class="font-size-26" style="color: #da4849;">1 1</li>
+                                    </ul>
+                                    <ul class="blocks blocks-4 mt10 nav text-center">
+                                        <li style="line-height: 45px;">
+                                            <i class="small-icon"></i>
+                                            总任务
+                                        </li>
+                                        <li class="font-size-26" style="color: #00f6dc;"><span class="num4">0</span</li>
+                                        <li class="font-size-26" style="color: #d68829;">1 8</li>
+                                        <li class="font-size-26" style="color: #da4849;">1 1</li>
+                                    </ul>
+                                    <ul class="blocks blocks-4 mt10 nav text-center">
+                                        <li style="line-height: 45px;">
+                                            <i class="small-icon"></i>
+                                            总任务
+                                        </li>
+                                        <li class="font-size-26" style="color: #00f6dc;"><span class="num5">0</span</li>
+                                        <li class="font-size-26" style="color: #d68829;">1 8</li>
+                                        <li class="font-size-26" style="color: #da4849;">1 1</li>
+                                    </ul>
+              
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="data-amount" >
+                                <div class="panel-heading">
+                                    <i class="highlight"></i>
+                                    <p class="font-size-16">同步数据量</p>
+                                </div>
+                                <div class="panel-body" >
+                                    <div class="form-information" style="width: 100%;">
+                                      <ul class="blocks blocks-5 mt25 nav text-center">
+                                          <li>
+                                            <i class="small-icon"></i>
+                                              通道
+                                        </li>
+                                          <li>数据范围</li>
+                                          <li>通道数</li>
+                                          <li>单用户启动数</li>
+                                          <li>线程数</li>
+                                      </ul>
+                                      <ul class="blocks blocks-5 mt10 nav text-center">
+                                          <li>
+                                            <i class="small-icon"></i>
+                                              总任务
+                                        </li>
+                                          <li>0-200000</li>
+                                          <li>2</li>
+                                          <li>2</li>
+                                          <li>0</li>
+                                      </ul>
+                                      <ul class="blocks blocks-5 mt10 nav text-center">
+                                          <li>
+                                            <i class="small-icon"></i>
+                                              小型通道
+                                        </li>
+                                          <li>0-200000</li>
+                                          <li>2</li>
+                                          <li>2</li>
+                                          <li>0</li>
+                                      </ul>
+                                      <ul class="blocks blocks-5 mt10 nav text-center">
+                                          <li>
+                                            <i class="small-icon"></i>
+                                              中型通道
+                                        </li>
+                                          <li>0-200000</li>
+                                          <li>2</li>
+                                          <li>2</li>
+                                          <li>0</li>
+                                      </ul>
+                                      <ul class="blocks blocks-5 mt10 nav text-center">
+                                          <li>
+                                            <i class="small-icon"></i>
+                                              大型通道
+                                        </li>
+                                          <li>0-200000</li>
+                                          <li>2</li>
+                                          <li>2</li>
+                                          <li>0</li>
+                                      </ul>
+                                      <ul class="blocks blocks-5 mt10 nav text-center">
+                                          <li>
+                                            <i class="small-icon"></i>
+                                              备用通道
+                                        </li>
+                                          <li>0-200000</li>
+                                          <li>2</li>
+                                          <li>2</li>
+                                          <li>0</li>
+                                      </ul>
+                                    </div>              
+                                </div>
+                            </div>
+                        </div>
+                        <div class="final-channel ">
+                            <div class="final-group">
+                              <div class="panel-heading">
+                                  <i class="highlight"></i>
+                                  <p class="font-size-16" >通道概览</p>
+                              </div>
+                              <div class="panel-body text-center">
+                                   <p>暂无数据</p>
+                              </div>
+                            </div>
+                           <div class="final-group">
+                              <div class="panel-heading">
+                                  <i class="highlight"></i>
+                                  <p class="font-size-16" >通道概览</p>
+                              </div>
+                              <div class="panel-body  text-center" >
+                                   <p >暂无数据</p>
+                              </div>
+                           </div>
+                           <div class="final-group" >
+                              <div class="panel-heading" >
+                                  <i class="highlight"></i>
+                                  <p class="font-size-16">通道概览</p>
+                              </div>
+                              <div class="panel-body text-center" >
+                                    <p>暂无数据</p>
+                              </div>
+                           </div>
+                        </div>
+                    </div>
+                    </div> 
+              <div class="swiper-button-next"></div>
+            <div class="swiper-button-prev"></div>
+            </div> 
+            <!-- 第四个页面 -->
+              <div class="swiper-slide swiper-no-swiping" onclick="slidechange(this)">
+             <div class="page swiper-no-swiping">
+                    <div class="page-content page-content-actions container-fluid">
+                        <div class="single-task">
+                          <div class="panel-heading">
+                              <i class="highlight"></i>
+                              <p class="pl25 font-size-18">单任务跑取时长</p>
+                          </div>
+                          <div class="panel-body">
+                              <div class="chanel-information ">
+                                  <ul class="blocks nav text-center">
+                                      <li >
+                                          <i class="small-icon"></i>
+                                          通道
+                                      </li>
+                                      <li >总通道</li>
+                                      <li >小型通道</li>
+                                      <li >中型通道</li>
+                                      <li >大型通道</li>
+                                      <li >备用通道</li>
+                                  </ul>
+                                  <ul class="blocks nav mt10 text-center">
+                                      <li >
+                                          <i class="small-icon"></i>
+                                          单任务跑取平均时长 (从创建到完成)
+                                      </li>
+                                      <li >2000 min</li>
+                                      <li >2000 min</li>
+                                      <li >2000 min</li>
+                                      <li >2000 min</li>
+                                      <li >2000 min</li>
+                                  </ul>
+                                  <ul class="blocks nav mt10 text-center">
+                                      <li >
+                                          <i class="small-icon"></i>
+                                          单任务跑取平均时长 (从启动到完成
+                                      </li>
+                                      <li >2000 min</li>
+                                      <li >2000 min</li>
+                                      <li >2000 min</li>
+                                      <li >2000 min</li>
+                                      <li >2000 min</li>
+                                  </ul>
+                              </div>
+                          </div>
+                        </div>
+                      <div class="main-bottom">
+                          <div class="task-program  ">
+                              <div class="panel-heading">
+                                  <i class="highlight"></i>
+                                  <p class="pl25 font-size-18">任务创建走势</p>
+                                  <input type="text" name="config-demo" class="form-control config-demo pull-right" value="2021/12/01">
+                              </div>
+                              <div class="panel-body m0 p0" id="main1" style="overflow: hidden;" data2_type="NumberOne">
+                                   
+                              </div>
+                          </div>
+                          <div class="channel-program">
+                               <div class="channel-program1">
+                                   <div class="panel-heading">
+                                      <i class="highlight"></i>
+                                      <p class="pl25 font-size-18">通道概览</p>
+                                   </div>
+                                   <div class="panel-body text-center">
+                                      <p >暂无数据</p>
+                                   </div>
+                               </div>
+                               <div class="channel-program2">
+                                   <div class="panel-heading">
+                                          <span class="highlight"></span>
+                                          <p class="pl25 font-size-18">通道概览</p>
+                                   </div>
+                                   <div class="panel-body text-center">
+                                      <p >暂无数据</p>
+                                  </div>
+                               </div>
+                          </div>
+                          <div class="daily-program ">
+                              <div class="panel-heading">
+                                  <i class="highlight"></i>
+                                  <p class="pl25 font-size-18">任务创建走势</p>
+                                  <input type="text" name="config-demo" class="form-control config-demo pull-right" value="2021/12/01">
+                              </div>
+                              <div class="panel-body p0" id="main2" style="overflow: hidden;" data2_type="NumberOne">
+          
+                              </div>
+                          </div>
+                      </div>
+                     </div>
+                    </div>
+                <div class="swiper-button-next"></div>
+                <div class="swiper-button-prev"></div>
+            </div>
+        </div>
+    </div>
+   <script src="js/echarts/echarts.min.js"></script>
+   <script src="global/vendor/jquery/jquery.min.js"></script>
+   <script src="js/numberAnimate.js"></script>
+   <script src="global/vendor/bootstrap/bootstrap.min.js"></script>
+   <script src="global/vendor/bootstrap-select/bootstrap-select.min.js"></script> 
+   <script src="global/vendor/animsition/animsition.min.js"></script>
+   <script src="global/vendor/breakpoints/breakpoints.min.js"></script>
+   <script src="global/js/core.min.js"></script>
+   <script src="js/sweet-alert.min.js"></script>
+   <script src="js/moment.js"></script>
+   <script src="js/moment.min.js"></script>
+   <script src="js/daterangepicker.js"></script>
+   <script src="js/jqPaginator.js"></script>
+   <script src="js/index.js"></script>
+   <script src="js/index_part1.js"></script>
+
+<script type="text/javascript">
+    var swiper = new Swiper('.swiper-container', {
+    preventClicksPropagation : false,
+    direction: 'horizontal',
+    pagination: {
+       el: '.swiper-pagination',
+       clickable: true,
+       renderBullet: function (index, className) {
+       return '<li class="' + className + '">' + (index + 1) + '</li>';
+    },
+   },
+    navigation: {
+    nextEl: '.swiper-button-next',
+    prevEl: '.swiper-button-prev',
+  }, 
+});
+// 获取到导航条所有的li 导航轮播效果
+$(".navbar-toolbar li").click(function() {
+    var index = $(this).index()
+    swiper.slideTo(index, 300, false)
+    $(this).addClass("active").siblings().removeClass("active")
+    $(".page").css({transform:"tranSlateX("+ 0 * index + "rem)"})
+})
+// 点击左侧或右侧轮播图标，导航也发生相应的变化
+function slidechange() {
+    var lis = $(".navbar-toolbar li")
+    var index = swiper.activeIndex
+    for(var i = 0; i < lis.length; i++) {
+        lis.eq(index).addClass("active").siblings().removeClass("active")    
+    }
+}
+// 分页显示
+$.jqPaginator('#pagination2', {
+        totalPages: 5,
+        visiblePages: 10,
+        currentPage: 1,
+        disableClass: false,
+        first: '<li class="first"><a href="javascript:void(0);">首页</a></li>',
+        prev: '<li class="prev"><a href="javascript:;">前一页</a></li>',
+        next: '<li class="next"><a href="javascript:void(0);">下一页</a></li>',
+        last: '<li class="last"><a href="javascript:void(0);">尾页</a></li>',
+        page: '<li class="page"><a href="javascript:;">{{page}}</a></li>',
+        onPageChange: function (num, type) {
+            $('#p2').text(type + ':' + num);
+        }
+});
+$(function() {
+    var numRun1 = $(".num1").numberAnimate({
+        num: 1,
+        speed: 1000,
+    })
+    var numRun2 = $(".num2").numberAnimate({
+        num: 1,
+        speed: 1000,
+    })
+    var numRun3 = $(".num3").numberAnimate({
+        num: 1,
+        speed: 1000,
+    })
+    var numRun4 = $(".num4").numberAnimate({
+        num: 1,
+        speed: 1000,
+    })
+    var numRun5 = $(".num5").numberAnimate({
+        num: 1,
+        speed: 1000,
+    })
+    var nums6 = 1
+    setInterval(function(timer) {
+        nums6 += 1
+        numRun1.resetData(nums6)
+        numRun2.resetData(nums6)
+        numRun3.resetData(nums6)
+        numRun4.resetData(nums6)
+        numRun5.resetData(nums6)
+
+    }, 1000)  
+})
+</script>
+
+</body>
+</html>

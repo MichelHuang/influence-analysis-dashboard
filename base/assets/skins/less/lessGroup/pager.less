@@ -1,0 +1,23 @@
+@import "../skins";
+.pager{
+   & li > a,
+   & li > span {
+     background-color: transparent;
+     .border-line;
+     color: @bodyColor;
+  }
+  & li > a:hover,
+  & li > a:focus {
+     background-color: @white;
+     color: @color-500;
+     border-color: @color-500;
+  }
+  & .disabled > a,
+  & .disabled > a:hover,
+  & .disabled > a:focus,
+  & .disabled > span {
+    color: @grey400;
+    background-color: transparent;
+    border-color: @grey300;
+  }
+}

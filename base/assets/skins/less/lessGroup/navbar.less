@@ -1,0 +1,292 @@
+@import "../skins";
+.navbar-default {
+  background-color: @white;
+  border-color: #e0e0e0;
+}
+.navbar-default .navbar-brand {
+  color: @bodyColor100;
+}
+.navbar-default .navbar-brand:hover,
+.navbar-default .navbar-brand:focus {
+  color: @bodyColor100;
+  background-color: none;
+}
+.navbar-default .navbar-text {
+  color: @bodyColor;
+}
+.navbar-default .navbar-nav > li > a {
+  color: @bodyColor;
+}
+
+.navbar-default .navbar-nav > li > a:hover,
+.navbar-default .navbar-nav > li > a:focus {
+  color: @focus;
+  background-color: fadeout(@grey200, 70%);
+}
+
+.navbar-default .navbar-nav > .active > a,
+.navbar-default .navbar-nav > .active > a:hover,
+.navbar-default .navbar-nav > .active > a:focus {
+  color: @focus;
+  background-color: fadeout(@grey200, 40%);
+}
+.navbar-default .navbar-nav > .disabled > a,
+.navbar-default .navbar-nav > .disabled > a:hover,
+.navbar-default .navbar-nav > .disabled > a:focus {
+  color: #bdbdbd;
+  background-color: transparent;
+}
+.navbar-default .navbar-toggle {
+  border-color: transparent;
+}
+.navbar-default .navbar-toggle:hover,
+.navbar-default .navbar-toggle:focus {
+  background-color: fadeout(@grey200, 70%);
+}
+.navbar-default .navbar-toggle .icon-bar {
+  background-color: @bodyColor;
+}
+.navbar-default .navbar-collapse,
+.navbar-default .navbar-form {
+  border-color: #e0e0e0;
+}
+.navbar-default .navbar-nav > .open > a,
+.navbar-default .navbar-nav > .open > a:hover,
+.navbar-default .navbar-nav > .open > a:focus {
+  background-color: fadeout(@grey200, 40%);
+  color: @focus;
+}
+@media (max-width: 767px) {
+  .navbar-default .navbar-nav .open .dropdown-menu > li > a {
+    color: @bodyColor;
+  }
+  .navbar-default .navbar-nav .open .dropdown-menu > li > a:hover,
+  .navbar-default .navbar-nav .open .dropdown-menu > li > a:focus {
+    color: @focus;
+    background-color: fadeout(@grey200, 70%);
+  }
+  .navbar-default .navbar-nav .open .dropdown-menu > .active > a,
+  .navbar-default .navbar-nav .open .dropdown-menu > .active > a:hover,
+  .navbar-default .navbar-nav .open .dropdown-menu > .active > a:focus {
+    color: @focus;
+    background-color: fadeout(@grey200, 40%);
+  }
+  .navbar-default .navbar-nav .open .dropdown-menu > .disabled > a,
+  .navbar-default .navbar-nav .open .dropdown-menu > .disabled > a:hover,
+  .navbar-default .navbar-nav .open .dropdown-menu > .disabled > a:focus {
+    color: #bdbdbd;
+    background-color: transparent;
+  }
+}
+.navbar-default .navbar-link {
+  color: @bodyColor;
+}
+.navbar-default .navbar-link:hover {
+  color: @focus;
+}
+.navbar-default .btn-link {
+  color: @bodyColor;
+}
+.navbar-default .btn-link:hover,
+.navbar-default .btn-link:focus {
+  color: @focus;
+}
+.navbar-default .btn-link[disabled]:hover,
+fieldset[disabled] .navbar-default .btn-link:hover,
+.navbar-default .btn-link[disabled]:focus,
+fieldset[disabled] .navbar-default .btn-link:focus {
+  color: #bdbdbd;
+}
+.navbar-inverse {
+  background-color: @color-500;
+  border-color: rgba(0, 0, 0, 0.1);
+}
+.navbar-inverse .navbar-brand {
+  color: @white;
+}
+.navbar-inverse .navbar-brand:hover,
+.navbar-inverse .navbar-brand:focus {
+  color: @white;
+  background-color: none;
+}
+.navbar-inverse .navbar-text {
+  color: @white;
+}
+.navbar-inverse .navbar-nav > li > a {
+  color: @white;
+}
+.navbar-inverse .navbar-nav > li > a:hover,
+.navbar-inverse .navbar-nav > li > a:focus {
+  color: @white;
+  background-color: rgba(0, 0, 0, 0.1);
+}
+.navbar-inverse .navbar-nav > .active > a,
+.navbar-inverse .navbar-nav > .active > a:hover,
+.navbar-inverse .navbar-nav > .active > a:focus {
+  color: @white;
+  background-color: rgba(0, 0, 0, 0.1);
+}
+.navbar-inverse .navbar-nav > .disabled > a,
+.navbar-inverse .navbar-nav > .disabled > a:hover,
+.navbar-inverse .navbar-nav > .disabled > a:focus {
+  color: @white;
+  background-color: transparent;
+}
+.navbar-inverse .navbar-toggle {
+  border-color: transparent;
+}
+.navbar-inverse .navbar-toggle:hover,
+.navbar-inverse .navbar-toggle:focus {
+  background-color: rgba(0, 0, 0, 0.1);
+}
+.navbar-inverse .navbar-toggle .icon-bar {
+  background-color: @white;
+}
+.navbar-inverse .navbar-collapse,
+.navbar-inverse .navbar-form {
+  border-color: #0c84e4;
+}
+.navbar-inverse .navbar-nav > .open > a,
+.navbar-inverse .navbar-nav > .open > a:hover,
+.navbar-inverse .navbar-nav > .open > a:focus {
+  background-color: rgba(0, 0, 0, 0.1);
+  color: @white;
+}
+@media (max-width: 767px) {
+  .navbar-inverse .navbar-nav .open .dropdown-menu > .dropdown-header {
+    border-color: rgba(0, 0, 0, 0.1);
+  }
+  .navbar-inverse .navbar-nav .open .dropdown-menu .divider {
+    background-color: rgba(0, 0, 0, 0.1);
+  }
+  .navbar-inverse .navbar-nav .open .dropdown-menu > li > a {
+    color: @white;
+  }
+  .navbar-inverse .navbar-nav .open .dropdown-menu > li > a:hover,
+  .navbar-inverse .navbar-nav .open .dropdown-menu > li > a:focus {
+    color: @white;
+    background-color: rgba(0, 0, 0, 0.1);
+  }
+  .navbar-inverse .navbar-nav .open .dropdown-menu > .active > a,
+  .navbar-inverse .navbar-nav .open .dropdown-menu > .active > a:hover,
+  .navbar-inverse .navbar-nav .open .dropdown-menu > .active > a:focus {
+    color: @white;
+    background-color: rgba(0, 0, 0, 0.1);
+  }
+  .navbar-inverse .navbar-nav .open .dropdown-menu > .disabled > a,
+  .navbar-inverse .navbar-nav .open .dropdown-menu > .disabled > a:hover,
+  .navbar-inverse .navbar-nav .open .dropdown-menu > .disabled > a:focus {
+    color: @white;
+    background-color: transparent;
+  }
+}
+.navbar-inverse .navbar-link {
+  color: @white;
+}
+.navbar-inverse .navbar-link:hover {
+  color: @white;
+}
+.navbar-inverse .btn-link {
+  color: @white;
+}
+.navbar-inverse .btn-link:hover,
+.navbar-inverse .btn-link:focus {
+  color: @white;
+}
+.navbar-inverse .btn-link[disabled]:hover,
+fieldset[disabled] .navbar-inverse .btn-link:hover,
+.navbar-inverse .btn-link[disabled]:focus,
+fieldset[disabled] .navbar-inverse .btn-link:focus {
+  color: @white;
+}
+
+
+
+.navbar-toggle {
+  background: transparent !important;
+}
+.navbar-toggle:hover {
+  background: transparent !important;
+}
+.navbar {
+  border: none;
+}
+.navbar-form .icon {
+  color: rgba(66, 66, 66, 0.4);
+}
+.navbar-form .form-control {
+  background-color: #eeeeee;
+  border: none;
+}
+@media (max-width: 767px) {
+  .navbar-search .navbar-form {
+    border-bottom: none;
+  }
+}
+.navbar-search-overlap {
+  background-color: @white;
+}
+.navbar-search-overlap .form-control {
+  background-color: transparent !important;
+}
+.navbar-search-overlap .form-control:focus {
+  border-color: transparent;
+}
+.navbar-default .navbar-toolbar > li > a {
+  color: @bodyColor;
+}
+.navbar-default .navbar-toolbar > li > a:hover,
+.navbar-default .navbar-toolbar > li > a:focus {
+  color: @focus;
+  background-color: fadeout(@grey200, 70%);
+}
+.navbar-default .navbar-toolbar > .active > a,
+.navbar-default .navbar-toolbar > .active > a:hover,
+.navbar-default .navbar-toolbar > .active > a:focus {
+  color: @focus;
+  background-color: fadeout(@grey200, 40%);
+}
+.navbar-default .navbar-toolbar > .disabled > a,
+.navbar-default .navbar-toolbar > .disabled > a:hover,
+.navbar-default .navbar-toolbar > .disabled > a:focus {
+  color: #bdbdbd;
+  background-color: transparent;
+}
+.navbar-default .navbar-toggle {
+  color: @bodyColor;
+}
+.navbar-default .navbar-toolbar > .open > a,
+.navbar-default .navbar-toolbar > .open > a:hover,
+.navbar-default .navbar-toolbar > .open > a:focus {
+  color: @focus;
+  background-color: fadeout(@grey200, 40%);
+}
+.navbar-inverse .navbar-toolbar > li > a {
+  color: @white;
+}
+.navbar-inverse .navbar-toolbar > li > a:hover,
+.navbar-inverse .navbar-toolbar > li > a:focus {
+  color: @white;
+  background-color: rgba(0, 0, 0, 0.1);
+}
+.navbar-inverse .navbar-toolbar > .active > a,
+.navbar-inverse .navbar-toolbar > .active > a:hover,
+.navbar-inverse .navbar-toolbar > .active > a:focus {
+  color: @white;
+  background-color: rgba(0, 0, 0, 0.1);
+}
+.navbar-inverse .navbar-toolbar > .disabled > a,
+.navbar-inverse .navbar-toolbar > .disabled > a:hover,
+.navbar-inverse .navbar-toolbar > .disabled > a:focus {
+  color: @white;
+  background-color: transparent;
+}
+.navbar-inverse .navbar-toggle {
+  color: @white;
+}
+.navbar-inverse .navbar-toolbar > .open > a,
+.navbar-inverse .navbar-toolbar > .open > a:hover,
+.navbar-inverse .navbar-toolbar > .open > a:focus {
+  color: @white;
+  background-color: rgba(0, 0, 0, 0.1);
+}

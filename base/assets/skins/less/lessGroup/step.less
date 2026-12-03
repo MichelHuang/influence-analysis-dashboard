@@ -1,0 +1,54 @@
+@import "../skins";
+.step {
+  color: @bodyColor200;
+  background-color: #eeeeee;
+}
+.step-number {
+  color: @white;
+  background: #e0e0e0;
+}
+.step-title {
+  color: @focus;
+}
+.step.current {
+  color: @white;
+  background-color: @color-500;
+}
+.step.current .step-title {
+  color: @white;
+}
+.step.current .step-number {
+  color: @color-500;
+  background-color: @white;
+}
+.step.disabled {
+  color: #bdbdbd;
+}
+.step.disabled .step-title {
+  color: #bdbdbd;
+}
+.step.disabled .step-number {
+  background-color: #bdbdbd;
+}
+.step.error {
+  color: @white;
+  background-color: @dangerColor;
+}
+.step.error .step-title {
+  color: @white;
+}
+.step.error .step-number {
+  color: @dangerColor;
+  background-color: @white;
+}
+.step.done {
+  color: @white;
+  background-color: @successColor;
+}
+.step.done .step-title {
+  color: @white;
+}
+.step.done .step-number {
+  color: @successColor;
+  background-color: @white;
+}

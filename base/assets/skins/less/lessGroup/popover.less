@@ -1,0 +1,101 @@
+@import "../skins";
+.popover {
+  background-color: @white;
+  -webkit-background-clip: padding-box;
+          background-clip: padding-box;
+  .border-line;
+  border: 1px solid rgba(189, 189, 189, 0.8);
+}
+.popover-title {
+  background-color: #eeeeee;
+  border-bottom: 1px solid #e1e1e1;
+}
+.popover.top > .arrow {
+  border-top-color: #adadad;
+  border-top-color: rgba(189, 189, 189, 0.85);
+}
+.popover.top > .arrow:after {
+  border-top-color: @white;
+}
+.popover.right > .arrow {
+  border-right-color: #adadad;
+  border-right-color: rgba(189, 189, 189, 0.85);
+}
+.popover.right > .arrow:after {
+  border-right-color: @white;
+}
+.popover.bottom > .arrow {
+  border-bottom-color: #adadad;
+  border-bottom-color: rgba(189, 189, 189, 0.85);
+}
+.popover.bottom > .arrow:after {
+  border-bottom-color: @white;
+}
+.popover.left > .arrow {
+  border-left-color: #adadad;
+  border-left-color: rgba(189, 189, 189, 0.85);
+}
+.popover.left > .arrow:after {
+  border-left-color: @white;
+}
+
+///////////////////////////////
+
+.popover.bottom > .arrow:after {
+  border-bottom-color: #eeeeee;
+}
+.popover-primary + .popover .popover-title {
+  color: @white;
+  background-color: @color-500;
+  border-color: @color-500;
+}
+.popover-primary + .popover.bottom .arrow {
+  border-bottom-color: @color-500;
+}
+.popover-primary + .popover.bottom .arrow:after {
+  border-bottom-color: @color-500;
+}
+.popover-success + .popover .popover-title {
+  color: @white;
+  background-color: @successColor;
+  border-color: @successColor;
+}
+.popover-success + .popover.bottom .arrow {
+  border-bottom-color: @successColor;
+}
+.popover-success + .popover.bottom .arrow:after {
+  border-bottom-color: @successColor;
+}
+.popover-info + .popover .popover-title {
+  color: @white;
+  background-color: @infoColor;
+  border-color: @infoColor;
+}
+.popover-info + .popover.bottom .arrow {
+  border-bottom-color: @infoColor;
+}
+.popover-info + .popover.bottom .arrow:after {
+  border-bottom-color: @infoColor;
+}
+.popover-warning + .popover .popover-title {
+  color: @white;
+  background-color: @warningColor;
+  border-color: @warningColor;
+}
+.popover-warning + .popover.bottom .arrow {
+  border-bottom-color: @warningColor;
+}
+.popover-warning + .popover.bottom .arrow:after {
+  border-bottom-color: @warningColor;
+}
+.popover-danger + .popover .popover-title {
+  color: @white;
+  background-color: @dangerColor;
+  border-color: @dangerColor;
+}
+.popover-danger + .popover.bottom .arrow {
+  border-bottom-color: @dangerColor;
+}
+.popover-danger + .popover.bottom .arrow:after {
+  border-bottom-color: @dangerColor;
+}

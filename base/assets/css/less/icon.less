@@ -1,0 +1,303 @@
+.icon {
+    position: relative;
+    display: inline-block;
+    font-style: normal;
+    font-weight: 400;
+    text-rendering: auto;
+    speak: none;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    -webkit-transform: translate(0, 0);
+    -ms-transform: translate(0, 0);
+    -o-transform: translate(0, 0);
+    transform: translate(0, 0);
+    line-height: 1;
+}
+
+.icon.pull-left {
+    margin-right: 0.3em;
+}
+
+.icon.pull-right {
+    margin-left: 0.3em;
+}
+
+.icon.icon-circle {
+    position: relative;
+    margin: 0.5em;
+}
+
+.icon.icon-circle:before {
+    position: relative;
+    z-index: 1;
+}
+
+.icon.icon-circle:after {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    z-index: 0;
+    content: "";
+    width: 2em;
+    height: 2em;
+    background-color: inherit;
+    border-radius: 100%;
+    -ms-transform: translate(-50%, -50%);
+    -webkit-transform: translate(-50%, -50%);
+    -o-transform: translate(-50%, -50%);
+    transform: translate(-50%, -50%);
+}
+
+.icon.icon-lg {
+    font-size: 1.33333333em;
+    vertical-align: -15%;
+}
+
+.icon.icon-2x {
+    font-size: 2em;
+}
+
+.icon.icon-3x {
+    font-size: 3em;
+}
+
+.icon.icon-4x {
+    font-size: 4em;
+}
+
+.icon.icon-5x {
+    font-size: 5em;
+}
+
+.icon.icon-fw {
+    width: 1.28571429em;
+    text-align: center;
+}
+
+.icon.icon-ul {
+    padding-left: 0;
+    margin-left: 2.14285714em;
+    list-style-type: none;
+}
+
+.icon.icon-ul>li {
+    position: relative;
+}
+
+.icon.icon-li {
+    position: absolute;
+    top: 0.14285714em;
+    left: -2.14285714em;
+    width: 2.14285714em;
+    text-align: center;
+}
+
+.icon.icon-li.icon-lg {
+    left: -1.85714286em;
+}
+
+.icon.icon-border {
+    padding: 0.2em 0.25em 0.15em;
+    border: solid 0.08em #e0e0e0;
+    border-radius: 0.1em;
+}
+
+.icon.icon-spin {
+    -webkit-animation: icon-spin 2s infinite linear;
+    -o-animation: icon-spin 2s infinite linear;
+    animation: icon-spin 2s infinite linear;
+}
+
+.icon.icon-spin-reverse {
+    -webkit-animation: icon-spin-reverse 2s infinite linear;
+    -o-animation: icon-spin-reverse 2s infinite linear;
+    animation: icon-spin-reverse 2s infinite linear;
+}
+
+.icon.icon-rotate-90 {
+    filter: progid:DXImageTransform.Microsoft.BasicImage(rotation=1);
+    -webkit-transform: rotate(90deg);
+    -ms-transform: rotate(90deg);
+    -o-transform: rotate(90deg);
+    transform: rotate(90deg);
+}
+
+.icon.icon-rotate-180 {
+    filter: progid:DXImageTransform.Microsoft.BasicImage(rotation=2);
+    -webkit-transform: rotate(180deg);
+    -ms-transform: rotate(180deg);
+    -o-transform: rotate(180deg);
+    transform: rotate(180deg);
+}
+
+.icon.icon-rotate-270 {
+    filter: progid:DXImageTransform.Microsoft.BasicImage(rotation=3);
+    -webkit-transform: rotate(270deg);
+    -ms-transform: rotate(270deg);
+    -o-transform: rotate(270deg);
+    transform: rotate(270deg);
+}
+
+.icon.icon-flip-horizontal {
+    filter: progid:DXImageTransform.Microsoft.BasicImage(rotation=0, mirror=1);
+    -webkit-transform: scale(-1, 1);
+    -ms-transform: scale(-1, 1);
+    -o-transform: scale(-1, 1);
+    transform: scale(-1, 1);
+}
+
+.icon.icon-flip-vertical {
+    filter: progid:DXImageTransform.Microsoft.BasicImage(rotation=2, mirror=1);
+    -webkit-transform: scale(1, -1);
+    -ms-transform: scale(1, -1);
+    -o-transform: scale(1, -1);
+    transform: scale(1, -1);
+}
+
+.icon.icon-stack {
+    position: relative;
+    display: inline-block;
+    width: 2em;
+    height: 2em;
+    line-height: 2em;
+    vertical-align: middle;
+}
+
+.icon.icon-stack-1x,
+.icon.icon-stack-2x {
+    position: absolute;
+    left: 0;
+    width: 100%;
+    text-align: center;
+}
+
+.icon.icon-stack-1x {
+    line-height: inherit;
+}
+
+.icon.icon-stack-2x {
+    font-size: 2em;
+}
+
+.icon.icon-stack-inverse {
+    color: #fff;
+}
+
+.icon-color {
+    color: rgba(66, 66, 66, .4);
+}
+
+.icon-color:focus,
+.icon-color:hover {
+    color: rgba(66, 66, 66, .6);
+}
+
+.icon-color.active,
+.icon-color:active {
+    color: #424242;
+}
+
+.icon-color-alt {
+    color: rgba(66, 66, 66, .6);
+}
+
+.icon-color-alt:focus,
+.icon-color-alt:hover {
+    color: rgba(66, 66, 66, .8);
+}
+
+.icon-color-alt.active,
+.icon-color-alt:active {
+    color: #424242;
+}
+
+.active>.auto .text,
+.active>.text,
+.text-active {display: none!important}
+.active>.auto .text-active,
+.active>.text-active {display: inline-block!important}
+.active .icon {line-height: 1}
+
+
+:root-flip-horizontal,
+:root-flip-vertical,
+:root-rotate-180,
+:root-rotate-270,
+:root-rotate-90 {
+    -webkit-filter: none;
+    filter: none;
+}
+
+@-webkit-keyframes icon-spin {
+    0% {
+        -webkit-transform: rotate(0);
+        transform: rotate(0);
+    }
+    100% {
+        -webkit-transform: rotate(359deg);
+        transform: rotate(359deg);
+    }
+}
+
+@-o-keyframes icon-spin {
+    0% {
+        -webkit-transform: rotate(0);
+        -o-transform: rotate(0);
+        transform: rotate(0);
+    }
+    100% {
+        -webkit-transform: rotate(359deg);
+        -o-transform: rotate(359deg);
+        transform: rotate(359deg);
+    }
+}
+
+@keyframes icon-spin {
+    0% {
+        -webkit-transform: rotate(0);
+        -o-transform: rotate(0);
+        transform: rotate(0);
+    }
+    100% {
+        -webkit-transform: rotate(359deg);
+        -o-transform: rotate(359deg);
+        transform: rotate(359deg);
+    }
+}
+
+@-webkit-keyframes icon-spin-reverse {
+    0% {
+        -webkit-transform: rotate(0);
+        transform: rotate(0);
+    }
+    100% {
+        -webkit-transform: rotate(-359deg);
+        transform: rotate(-359deg);
+    }
+}
+
+@-o-keyframes icon-spin-reverse {
+    0% {
+        -webkit-transform: rotate(0);
+        -o-transform: rotate(0);
+        transform: rotate(0);
+    }
+    100% {
+        -webkit-transform: rotate(-359deg);
+        -o-transform: rotate(-359deg);
+        transform: rotate(-359deg);
+    }
+}
+
+@keyframes icon-spin-reverse {
+    0% {
+        -webkit-transform: rotate(0);
+        -o-transform: rotate(0);
+        transform: rotate(0);
+    }
+    100% {
+        -webkit-transform: rotate(-359deg);
+        -o-transform: rotate(-359deg);
+        transform: rotate(-359deg);
+    }
+}

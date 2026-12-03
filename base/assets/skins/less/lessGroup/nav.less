@@ -1,0 +1,311 @@
+@import "../skins";
+.nav > li > a:hover,
+.nav > li > a:focus {
+  background-color: #eeeeee;
+}
+.nav > li.disabled > a {
+  color: @bodyColor200;
+}
+.nav > li.disabled > a:hover,
+.nav > li.disabled > a:focus {
+  color: @bodyColor200;
+}
+.nav .open > a,
+.nav .open > a:hover,
+.nav .open > a:focus {
+  background-color: #eeeeee;
+  border-color: @color-600;
+}
+.nav-tabs {
+  .border-bottom-line;
+}
+.nav-tabs > li > a:hover {
+  border-color: transparent transparent #e0e0e0;
+}
+.nav-tabs > li.active > a,
+.nav-tabs > li.active > a:hover,
+.nav-tabs > li.active > a:focus {
+  color: #1976d2;
+  background-color: @white;
+  .border-line;
+}
+.nav-pills > li.active > a,
+.nav-pills > li.active > a:hover,
+.nav-pills > li.active > a:focus {
+  color: @white;
+  background-color: @color-500;
+}
+.nav-tabs-justified > .active > a,
+.nav-tabs-justified > .active > a:hover,
+.nav-tabs-justified > .active > a:focus {
+  .border-line;
+}
+@media (min-width: 768px) {
+  .nav-tabs-justified > li > a {
+    .border-bottom-line;
+  }
+  .nav-tabs-justified > .active > a,
+  .nav-tabs-justified > .active > a:hover,
+  .nav-tabs-justified > .active > a:focus {
+    border-bottom-color: @white;
+  }
+}
+
+
+.nav .open > a,
+.nav .open > a:hover,
+.nav .open > a:focus {
+  border-color: transparent;
+}
+.nav-quick {
+  background-color: @white;
+}
+.nav-quick a {
+  color: @bodyColor;
+}
+.nav-quick a:hover {
+  background-color: #eeeeee;
+}
+.nav-quick-bordered {
+  .border-top-line;
+  .border-left-line;
+}
+.nav-quick-bordered li {
+  .border-bottom-line;
+.border-right-line;
+}
+.nav-tabs > li > a {
+  color: @bodyColor;
+}
+.nav-tabs > li.active > a,
+.nav-tabs > li.active > a:hover,
+.nav-tabs > li.active > a:focus {
+  color: @white;
+  background-color: @color-500;
+  border-color: transparent;
+  border-bottom-color: @color-500;
+}
+.nav-tabs.nav-justified > li.active > a,
+.nav-tabs.nav-justified > li.active > a:hover,
+.nav-tabs.nav-justified > li.active > a:focus {
+  border-color: transparent;
+  border-bottom-color: @color-500;
+}
+.nav-tabs.nav-tabs-bottom {
+  .border-top-line;
+  border-bottom: none;
+}
+.nav-tabs.nav-tabs-bottom > li > a:hover,
+.nav-tabs.nav-tabs-bottom > li > a:focus {
+  border-bottom-color: transparent;
+  border-top-color: #e0e0e0;
+}
+.nav-tabs.nav-tabs-bottom.nav-justified {
+  border-top: none;
+}
+.nav-tabs.nav-tabs-bottom.nav-justified > li > a {
+  border-bottom-color: transparent;
+  border-top-color: #e0e0e0;
+}
+.nav-tabs.nav-tabs-bottom.nav-justified > li.active > a,
+.nav-tabs.nav-tabs-bottom.nav-justified > li.active > a:hover,
+.nav-tabs.nav-tabs-bottom.nav-justified > li.active > a:focus {
+  border-top: 1px solid @color-500;
+}
+.nav-tabs-solid {
+  border-bottom-color: #eeeeee;
+}
+.nav-tabs-solid > li > a:hover {
+  border-color: transparent;
+}
+.nav-tabs-solid > li.active > a,
+.nav-tabs-solid > li.active > a:hover,
+.nav-tabs-solid > li.active > a:focus {
+  color: @bodyColor;
+  background-color: #eeeeee;
+  border-color: transparent;
+}
+.nav-tabs-solid ~ .tab-content {
+  background-color: #eeeeee;
+}
+.nav-tabs-solid.nav-justified > li > a {
+  border: none;
+}
+.nav-tabs-solid.nav-justified > li.active > a,
+.nav-tabs-solid.nav-justified > li.active > a:hover,
+.nav-tabs-solid.nav-justified > li.active > a:focus {
+  border: none;
+}
+.nav-tabs-solid.nav-tabs-bottom > li.active > a,
+.nav-tabs-solid.nav-tabs-bottom > li.active > a:hover,
+.nav-tabs-solid.nav-tabs-bottom > li.active > a:focus {
+  border: none;
+}
+.nav-tabs-line > li > a {
+  border-bottom: 2px solid transparent;
+}
+.nav-tabs-line > li > a:hover,
+.nav-tabs-line > li > a:focus {
+  background-color: transparent;
+}
+.nav-tabs-line > li > a:hover {
+  border-bottom-color: #bdbdbd;
+}
+.nav-tabs-line > li.active > a,
+.nav-tabs-line > li.active > a:hover,
+.nav-tabs-line > li.active > a:focus {
+  color: @color-500;
+  background-color: transparent;
+  border-bottom: 2px solid transparent;
+}
+.nav-tabs-line .open > a,
+.nav-tabs-line .open > a:hover,
+.nav-tabs-line .open > a:focus {
+  border-color: transparent;
+  border-bottom-color: #bdbdbd;
+}
+.nav-tabs-line > .nav-tabs-autoline {
+  background-color: @color-500;
+}
+.nav-tabs-line.nav-tabs-bottom > li > a {
+  border-top: 2px solid transparent;
+  border-bottom: none;
+}
+.nav-tabs-line.nav-tabs-bottom > li > a:hover {
+  border-top-color: #bdbdbd;
+  border-bottom-color: transparent;
+}
+.nav-tabs-line.nav-tabs-bottom > li.active > a,
+.nav-tabs-line.nav-tabs-bottom > li.active > a:hover,
+.nav-tabs-line.nav-tabs-bottom > li.active > a:focus {
+  border-top: 2px solid transparent;
+  border-bottom: none;
+}
+.nav-tabs-line.nav-justified > li > a {
+  margin-bottom: -1px;
+  .border-bottom-line(@y:2px;);
+}
+.nav-tabs-line.nav-justified > li > a:hover {
+  border-bottom-color: #bdbdbd;
+}
+.nav-tabs-line.nav-justified > li.active > a,
+.nav-tabs-line.nav-justified > li.active > a:hover,
+.nav-tabs-line.nav-justified > li.active > a:focus {
+  border-color: transparent;
+  .border-bottom-line(@y:2px;);
+}
+.nav-tabs-line.nav-justified.nav-tabs-bottom {
+  border-top: none;
+}
+.nav-tabs-line.nav-justified.nav-tabs-bottom > li > a {
+  .border-top-line(@y:2px;);
+  border-bottom: none;
+}
+.nav-tabs-line.nav-justified.nav-tabs-bottom > li > a:hover {
+  border-top-color: #bdbdbd;
+}
+.nav-tabs-line.nav-justified.nav-tabs-bottom > li.active > a,
+.nav-tabs-line.nav-justified.nav-tabs-bottom > li.active > a:hover,
+.nav-tabs-line.nav-justified.nav-tabs-bottom > li.active > a:focus {
+  border-top-color: #e0e0e0;
+  border-bottom: none;
+}
+.nav-tabs-vertical:before,
+.nav-tabs-vertical:after {
+  content: " ";
+  display: table;
+}
+.nav-tabs-vertical:after {
+  clear: both;
+}
+.nav-tabs-vertical .nav-tabs {
+.border-right-line;
+  border-bottom: none;
+}
+.nav-tabs-vertical .nav-tabs > li > a {
+  border-radius: 4px 0 0 4px;
+}
+.nav-tabs-vertical .nav-tabs > li > a:hover {
+  border-bottom-color: transparent;
+  border-right-color: #e0e0e0;
+}
+.nav-tabs-vertical .nav-tabs > li.active > a,
+.nav-tabs-vertical .nav-tabs > li.active > a:hover,
+.nav-tabs-vertical .nav-tabs > li.active > a:focus {
+  border-right-color: @color-500;
+}
+.nav-tabs-vertical .nav-tabs-reverse {
+  border-right: none;
+  .border-left-line;
+}
+.nav-tabs-vertical .nav-tabs-reverse > li > a {
+  border-radius: 0 4px 4px 0;
+}
+.nav-tabs-vertical .nav-tabs-reverse > li > a:hover {
+  border-right-color: transparent;
+  border-left-color: #e0e0e0;
+}
+.nav-tabs-vertical .nav-tabs-reverse > li.active > a,
+.nav-tabs-vertical .nav-tabs-reverse > li.active > a:hover,
+.nav-tabs-vertical .nav-tabs-reverse > li.active > a:focus {
+  border-left-color: @color-500;
+}
+.nav-tabs-vertical .nav-tabs-solid {
+  border-right-color: #eeeeee;
+}
+.nav-tabs-vertical .nav-tabs-solid > li > a:hover {
+  border-color: transparent;
+}
+.nav-tabs-vertical .nav-tabs-solid > li.active > a,
+.nav-tabs-vertical .nav-tabs-solid > li.active > a:hover,
+.nav-tabs-vertical .nav-tabs-solid > li.active > a:focus {
+  border-color: transparent;
+}
+.nav-tabs-vertical .nav-tabs-solid.nav-tabs-reverse {
+  border-left-color: #eeeeee;
+}
+.nav-tabs-vertical .nav-tabs-line > li > a {
+  border-right: 2px solid transparent;
+  border-bottom: none;
+}
+.nav-tabs-vertical .nav-tabs-line > li > a:hover {
+  border-right-color: #bdbdbd;
+}
+.nav-tabs-vertical .nav-tabs-line > li.active > a,
+.nav-tabs-vertical .nav-tabs-line > li.active > a:hover,
+.nav-tabs-vertical .nav-tabs-line > li.active > a:focus {
+  border-right: 2px solid transparent;
+  border-bottom: none;
+}
+.nav-tabs-vertical .nav-tabs-line.nav-tabs-reverse > li > a {
+  border-right-width: 1px;
+  border-left: 2px solid transparent;
+}
+.nav-tabs-vertical .nav-tabs-line.nav-tabs-reverse > li > a:hover {
+  border-color: transparent;
+  border-left-color: #bdbdbd;
+}
+.nav-tabs-vertical .nav-tabs-line.nav-tabs-reverse > li.active > a,
+.nav-tabs-vertical .nav-tabs-line.nav-tabs-reverse > li.active > a:hover,
+.nav-tabs-vertical .nav-tabs-line.nav-tabs-reverse > li.active > a:focus {
+  border-right: 1px solid transparent;
+  border-left: 2px solid transparent;
+}
+.nav-tabs-inverse .nav-tabs-solid {
+  border-bottom-color: @white;
+}
+.nav-tabs-inverse .nav-tabs-solid > li.active > a,
+.nav-tabs-inverse .nav-tabs-solid > li.active > a:hover,
+.nav-tabs-inverse .nav-tabs-solid > li.active > a:focus {
+  color: @bodyColor;
+  background-color: @white;
+}
+.nav-tabs-inverse.nav-tabs-vertical .nav-tabs-solid {
+  border-right-color: @white;
+}
+.nav-tabs-inverse.nav-tabs-vertical .nav-tabs-solid.nav-tabs-reverse {
+  border-left-color: @white;
+}
+.nav-tabs-inverse .tab-content {
+  background: @white;
+}

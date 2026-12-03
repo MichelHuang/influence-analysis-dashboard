@@ -1,0 +1,159 @@
+@import "../skins";
+.dropdown-menu {
+  background-color: @white;
+ .border-line;
+  & .divider {
+  height: 1px;
+  margin: 10px 0;
+  overflow: hidden;
+  background-color: @grey300;
+}
+& > li > a {
+  color: @bodyColor;
+}
+& > li > a:hover,
+& > li > a:focus {
+  color: @bodyColor;
+  background-color: @grey200;
+}
+& > .active > a,
+& > .active > a:hover,
+& > .active > a:focus {
+  color: @bodyColor;
+  background-color: @grey200;
+}
+& > .disabled > a,
+& > .disabled > a:hover,
+& > .disabled > a:focus {
+  color: #bdbdbd;
+}
+&.bullet:before,
+&.bullet:after {
+  border: 7px solid transparent;
+}
+&.bullet:before {
+  border-bottom-color: @grey300;
+}
+&.bullet:after {
+  border-bottom-color: @white;
+}
+
+}
+
+.dropdown-header {
+  color: @bodyColor100;
+}
+.btn-group.open .dropdown-toggle {
+    .box-shadow-inset(inset;0; 3px; 5px; fadeout(@black, 98.75%););
+}
+
+.caret {
+  border-top: 4px solid;
+}
+
+.dropup .dropdown-menu.bullet:before,
+.navbar-fixed-bottom .dropdown .dropdown-menu.bullet:before {
+  border-top-color: @grey300;
+}
+.dropup .dropdown-menu.bullet:after,
+.navbar-fixed-bottom .dropdown .dropdown-menu.bullet:after {
+  border-top-color: @white;
+}
+.dropdown-menu > .dropdown-submenu > a:after {
+  border-top: 4px solid transparent;
+  border-bottom: 4px solid transparent;
+}
+.dropdown-menu-media .dropdown-menu-header {
+  background-color: @white;
+  .border-bottom-line;
+}
+.dropdown-menu-media .list-group-item {
+  border: none;
+}
+.dropdown-menu-media .list-group-item .media {
+  .border-top-line;
+}
+.dropdown-menu-media .list-group-item:first-child .media {
+  border-top: none;
+}
+.dropdown-menu-media > .dropdown-menu-footer {
+  .border-top-line;
+  background-color: @grey200;
+}
+.dropdown-menu-media > .dropdown-menu-footer > a {
+  color: @bodyColor200 !important;
+}
+.dropdown-menu-media > .dropdown-menu-footer > a:hover {
+  background-color: transparent !important;
+  color: @btn-primary !important;
+}
+.dropdown-menu-media > .dropdown-menu-footer > .dropdown-menu-footer-btn:hover {
+  color: @btn-primary !important;
+  background-color: transparent !important;
+}
+.dropdown-menu-primary > li > a:hover,
+.dropdown-menu-primary > li > a:focus {
+  color: @white;
+  background-color: @btn-primary;
+}
+.dropdown-menu-primary > .active > a,
+.dropdown-menu-primary > .active > a:hover,
+.dropdown-menu-primary > .active > a:focus {
+  color: @white;
+  background-color: @btn-primary;
+}
+.dropdown-menu-success > li > a:hover,
+.dropdown-menu-success > li > a:focus {
+  color: @white;
+  background-color: @btn-success;
+}
+.dropdown-menu-success > .active > a,
+.dropdown-menu-success > .active > a:hover,
+.dropdown-menu-success > .active > a:focus {
+  color: @white;
+  background-color: @btn-success;
+}
+.dropdown-menu-info > li > a:hover,
+.dropdown-menu-info > li > a:focus {
+  color: @white;
+  background-color: @btn-info;
+}
+.dropdown-menu-info > .active > a,
+.dropdown-menu-info > .active > a:hover,
+.dropdown-menu-info > .active > a:focus {
+  color: @white;
+  background-color: @btn-info;
+}
+.dropdown-menu-warning > li > a:hover,
+.dropdown-menu-warning > li > a:focus {
+  color: @white;
+  background-color: @btn-warning;
+}
+.dropdown-menu-warning > .active > a,
+.dropdown-menu-warning > .active > a:hover,
+.dropdown-menu-warning > .active > a:focus {
+  color: @white;
+  background-color: @btn-warning;
+}
+.dropdown-menu-danger > li > a:hover,
+.dropdown-menu-danger > li > a:focus {
+  color: @white;
+  background-color: @btn-danger;
+}
+.dropdown-menu-danger > .active > a,
+.dropdown-menu-danger > .active > a:hover,
+.dropdown-menu-danger > .active > a:focus {
+  color: @white;
+  background-color: @btn-danger;
+}
+.dropdown-menu-dark > li > a:hover,
+.dropdown-menu-dark > li > a:focus {
+  color: @white;
+  background-color: @focus;
+}
+.dropdown-menu-dark > .active > a,
+.dropdown-menu-dark > .active > a:hover,
+.dropdown-menu-dark > .active > a:focus {
+  color: @white;
+  background-color: @focus;
+}

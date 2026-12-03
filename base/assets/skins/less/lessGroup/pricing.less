@@ -1,0 +1,42 @@
+@import "../skins";
+.pricing-list [class^="bg-"],
+.pricing-list [class*="bg-"],
+.pricing-list [class^="bg-"] *,
+.pricing-list [class*="bg-"] * {
+  color: @white;
+}
+.pricing-list .pricing-header {
+  .border-bottom-line;
+}
+.pricing-list .pricing-price {
+  color: @bodyColor100;
+}
+.pricing-list .pricing-features li {
+  border-top: 1px dashed #e0e0e0;
+}
+.pricing-list .pricing-features li:first-child {
+  border-top: none;
+}
+.pricing-table:before,
+.pricing-table:after {
+  content: " ";
+  display: table;
+}
+.pricing-table:after {
+  clear: both;
+}
+.pricing-table [class*="pricing-column"] {
+  background-color: #eeeeee;
+  .border-line;
+  border-right: none;
+}
+.pricing-table [class*="pricing-column"]:last-child {
+  .border-right-line;
+}
+.pricing-table [class*="pricing-column"].featured {
+  background-color: @white;
+  .border-right-line;
+}
+.pricing-table .pricing-header {
+  .border-bottom-line;
+}

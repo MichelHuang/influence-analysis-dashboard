@@ -1,0 +1,100 @@
+.black {
+  color: #000000 !important;
+}
+.white {
+  color: #fff !important;
+}
+.bg-white {
+  color: #757575;
+  background-color: #fff;
+}
+.bg-primary {
+  color: #fff;
+  background-color: #2196F3;
+}
+.bg-primary:hover {
+  background-color: #51adf6;
+}
+.bg-primary a,
+a.bg-primary {
+  color: #fff;
+}
+.bg-primary a:hover,
+a.bg-primary:hover {
+  color: #fff;
+}
+.bg-success {
+  color: #fff;
+  background-color: #4CAF50;
+}
+.bg-success:hover {
+  background-color: #6ec071;
+}
+.bg-success a,
+a.bg-success {
+  color: #fff;
+}
+.bg-success a:hover,
+a.bg-success:hover {
+  color: #fff;
+}
+.bg-info {
+  color: #fff;
+  background-color: #00BCD4;
+}
+.bg-info:hover {
+  background-color: #08e3ff;
+}
+.bg-info a,
+a.bg-info {
+  color: #fff;
+}
+.bg-info a:hover,
+a.bg-info:hover {
+  color: #fff;
+}
+.bg-warning {
+  color: #fff;
+  background-color: #FF9800;
+}
+.bg-warning:hover {
+  background-color: #ffad33;
+}
+.bg-warning a,
+a.bg-warning {
+  color: #fff;
+}
+.bg-warning a:hover,
+a.bg-warning:hover {
+  color: #fff;
+}
+.bg-danger {
+  color: #fff;
+  background-color: #F44336;
+}
+.bg-danger:hover {
+  background-color: #f77066;
+}
+.bg-danger a,
+a.bg-danger {
+  color: #fff;
+}
+.bg-danger a:hover,
+a.bg-danger:hover {
+  color: #fff;
+}
+.bg-dark {
+  color: #fff;
+  background-color: #616161;
+}
+.bg-dark:hover {
+  background-color: #7a7a7a;
+}
+.bg-dark a,
+a.bg-dark {
+  color: #fff;
+}
+.bg-dark a:hover,
+a.bg-dark:hover {
+  color: #fff;
+}

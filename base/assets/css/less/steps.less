@@ -1,0 +1,204 @@
+.steps {
+    margin-bottom: 22px;
+    -webkit-box-shadow: 0 1px 4px 0 rgba(0, 0, 0, .1);
+    box-shadow: 0 1px 4px 0 rgba(0, 0, 0, .1);
+}
+
+.steps.row {
+    margin-left: 0;
+    margin-right: 0;
+    display: block;
+}
+
+.step {
+    position: relative;
+    padding: 12px 20px;
+    margin: 0;
+    color: #9e9e9e;
+    font-size: inherit;
+    vertical-align: top;
+    background-color: #eee;
+    border-radius: 0;
+}
+
+.step-icon {
+    float: left;
+    font-size: 27px;
+    margin-right: 0.5em;
+}
+
+.step-number {
+    position: absolute;
+    top: 50%;
+    -ms-transform: translateY(-50%);
+    -webkit-transform: translateY(-50%);
+    -o-transform: translateY(-50%);
+    transform: translateY(-50%);
+    left: 20px;
+    width: 40px;
+    height: 40px;
+    font-size: 24px;
+    line-height: 40px;
+    color: #fff;
+    text-align: center;
+    background: #e0e0e0;
+    border-radius: 50%;
+}
+
+.step-number~.step-desc {
+    min-height: 40px;
+    margin-left: 50px;
+}
+
+.step-title {
+    font-size: 20px;
+    color: #616161;
+    margin-bottom: 0;
+}
+
+.step-desc {
+    text-align: left;
+}
+
+.step-desc p {
+    margin-bottom: 0;
+}
+
+.steps-vertical .step {
+    display: block;
+    padding: 18px 20px;
+}
+
+.steps-vertical .step[class*=col-] {
+    width: 100%;
+    float: none;
+}
+
+.step.current {
+    color: #fff;
+    background-color: #66bb6a;
+}
+
+.step.current .step-title {
+    color: #fff;
+}
+
+.step.current .step-number {
+    color: #66bb6a;
+    background-color: #fff;
+}
+
+.step.disabled {
+    color: #bdbdbd;
+    pointer-events: none;
+    cursor: auto;
+}
+
+.step.disabled .step-title {
+    color: #bdbdbd;
+}
+
+.step.disabled .step-number {
+    background-color: #bdbdbd;
+}
+
+.step.error {
+    color: #fff;
+    background-color: #f44336;
+}
+
+.step.error .step-title {
+    color: #fff;
+}
+
+.step.error .step-number {
+    color: #f44336;
+    background-color: #fff;
+}
+
+.step.done {
+    color: #fff;
+    background-color: #4caf50;
+}
+
+.step.done .step-title {
+    color: #fff;
+}
+
+.step.done .step-number {
+    color: #4caf50;
+    background-color: #fff;
+}
+
+.steps-lg .step {
+    padding: 20px;
+    font-size: 16px;
+}
+
+.steps-lg .step-icon {
+    font-size: 32px;
+}
+
+.steps-lg .step-title {
+    font-size: 22px;
+}
+
+.steps-lg .step-number {
+    width: 46px;
+    height: 46px;
+    font-size: 28px;
+    line-height: 46px;
+}
+
+.steps-lg .step-number~.step-desc {
+    min-height: 46px;
+    margin-left: 56px;
+}
+
+.steps-sm .step {
+    font-size: 12px;
+}
+
+.steps-sm .step-icon {
+    font-size: 24px;
+}
+
+.steps-sm .step-title {
+    font-size: 18px;
+}
+
+.steps-sm .step-number {
+    width: 30px;
+    height: 30px;
+    font-size: 24px;
+    line-height: 30px;
+}
+
+.steps-sm .step-number~.step-desc {
+    min-height: 30px;
+    margin-left: 40px;
+}
+
+.steps-xs .step {
+    font-size: 10px;
+}
+
+.steps-xs .step-icon {
+    font-size: 22px;
+}
+
+.steps-xs .step-title {
+    font-size: 16px;
+}
+
+.steps-xs .step-number {
+    width: 24px;
+    height: 24px;
+    font-size: 20px;
+    line-height: 24px;
+}
+
+.steps-xs .step-number~.step-desc {
+    min-height: 24px;
+    margin-left: 34px;
+}

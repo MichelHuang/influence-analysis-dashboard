@@ -1,0 +1,36 @@
+.layout-full {
+    height: 100%;
+}
+
+body.layout-full {
+    padding-top: 0;
+}
+
+.layout-full .page {
+    height: 100%;
+    margin: 0 !important;
+    padding: 0;
+    background-color: transparent;
+}
+
+.layout-full>.loader {
+    margin-left: 0!important;
+}
+
+@media (min-width:1200px) {
+    .layout-boxed {
+        background: #e0e0e0;
+    }
+    .layout-boxed,
+    .layout-boxed .site-navbar {
+        max-width: 1320px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
+
+.layout-boxed .slidePanel-left,
+.layout-boxed .slidePanel-right {
+    top: 0;
+    z-index: 1510;
+}

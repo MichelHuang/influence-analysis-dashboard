@@ -1,0 +1,373 @@
+i {
+    font-style: normal !important;
+}
+/* 自适应布局 */
+@media only screen and (min-width: 1280px) and (max-width: 1800px) {
+    .same-charts {
+        height: calc(100% - 88px) !important;
+    }
+    .task-part {
+        padding-top: 9% !important;
+    }
+    .circle-mychart {
+        min-height: 140px !important;
+    }
+    .daterangepicker .calendar th, .daterangepicker .calendar td {
+        transform: scale(0.83,0.83) !important;
+        min-width: 20px !important;
+    }
+    .table-condensed>tbody>tr>td, .table-condensed>tbody>tr>th, .table-condensed>tfoot>tr>td, .table-condensed>tfoot>tr>th, .table-condensed>thead>tr>td, .table-condensed>thead>tr>th {
+        padding: 0px !important;
+    }
+}
+@media screen and (max-width: 1280px) {
+    .yestdayData {
+        font-size: 12px !important
+    }
+    .panel-content {
+        margin-top: -5px;
+    }
+    .task-part {
+        padding-top: 10% !important; 
+    }
+    .page-main .page-header {
+        margin-top: -10px !important;
+        margin-bottom: 0px !important;
+    }
+    .same-speed .page-header {
+        margin-bottom: 10px !important;
+    }
+    .error-task .page-header {
+        margin-bottom: 10px !important;
+    }
+    .same-charts  { 
+        height: calc(100% - 88px) !important;
+    }
+    .page-main {
+        height: calc(100% - 66px) !important;
+    }
+    .create-amount h2 {
+        font-size: 34px !important;
+    }
+    .create-amount p {
+        font-size: 12px !important;
+    }
+    .circle-mychart {
+        flex: 1 !important;
+    }
+    .circle-mychart {
+        min-height: 140px !important;
+    }
+    .taskTime_finish {
+        margin-top: 7px !important;
+    }
+    .form-control {
+        font-size: 12px !important;
+    }
+    .ranges {
+        margin: 2px !important;
+    }
+    .daterangepicker .calendar th, .daterangepicker .calendar td {
+        transform: scale(0.83,0.83) !important;
+        min-width: 15px !important;
+    }
+    .ranges li {
+        margin-bottom: 4px !important;
+        transform: scale(0.83,0.83) !important;
+        font-size: 10px !important;
+        padding: 0px 12px !important;
+    }
+    .daterangepicker .input-mini {
+        transform: scale(0.83,0.83) !important;
+        height: 20px !important;
+    }
+    .ranges ul {
+        margin: 0 !important;
+    }
+    .range_inputs .btn {
+        transform: scale(0.83,0.83) !important;
+        padding: 1px 3px !important;
+    }
+    @media (min-width: 564px) {
+        .daterangepicker .ranges ul {
+            width: 70px !important;
+        }
+    }
+    @media (min-width: 564px) {
+        .daterangepicker.ltr .left .daterangepicker_input {
+            padding-right: 7px;
+        }
+    }
+    .table-condensed>tbody>tr>td, .table-condensed>tbody>tr>th, .table-condensed>tfoot>tr>td, .table-condensed>tfoot>tr>th, .table-condensed>thead>tr>td, .table-condensed>thead>tr>th {
+        padding: 0px !important;
+    }
+    .daterangepicker td, .daterangepicker th {
+        width: 15px !important;
+    }
+    .daterangepicker .calendar {
+        max-width: 138px !important;
+    }
+    .config-date {
+        padding: 2px 0 !important;
+        font-size: 12px !important;
+    }
+}
+.page-header .yestdayData {
+    font-size: 14px;
+    color: #fff;
+}
+.page-main .page-header{
+    padding: 10px 20px;
+}
+.section-third .panel{
+    margin: 0 10px;
+    background-color: transparent;
+}
+.circleData-part {
+    height: 100%;
+}
+.circle-mychart {
+    width: 100%;
+    height: 100%;
+    min-height: 180px;
+    position: relative;
+    flex: 2;
+    background-color: transparent;
+}
+.cirle-echart {
+    height: 100%;
+}
+.create-amount {
+    flex: 1;
+    align-self: center;
+    color: #fff;
+}
+.create-amount h2 {
+    color: #fff;
+}
+.page-main .page-header{
+    margin-top: 0;
+}
+/* .create-amount,p,h2 {
+    color: #fff;
+} */
+.taskTime-header {
+    display: flex;
+}
+.panel-content {
+    width: 100%;
+    height: 35%;
+}
+.page-main {
+    height: calc(100% - 100px);
+}
+.echart-part2-show {
+    width: 100%;
+    height: 100%;
+}
+.circle-chart {
+    height: 100%;
+}
+.cirle-echart {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+}
+.shadow-line {
+    flex: 1;
+    height: 2px;
+    background-image: linear-gradient(to left, #3dc0d4, #0b242e);
+    margin-top: 10px;
+}
+.taskTime-header span {
+   padding: 0 10px;
+    text-align: center;
+    color: #3dc0d4;
+}
+.shadow-line2 {
+    margin-top: 10px;
+    flex: 1;
+    height: 2px;
+    background-image: linear-gradient(to right, #3dc0d4, #0b242e);
+}
+.taskTime-part {
+    border-right: 4px solid #161e2a;
+    height: 100%;
+    background-color: #222732;
+}
+.taskTime {
+    height: 100%;
+}
+.page-header {
+    width: 100%;
+}
+.taskTime_finish {
+    height: 100%;
+    margin-top: -15px;
+}
+.data-total {
+    height: 50%;
+}
+.task-part {
+    margin-left: 10px;
+    padding-top: 12%;
+}
+.effect-font1 {
+    color: #029bf1;
+    box-shadow: 0 0 6px 0 rgb(3, 152, 235) inset;
+}
+.effect-font2 {
+    color: #1df9f5;
+    box-shadow: 0 0 6px 0 rgb(29, 248, 233) inset;
+}
+.effect-font3 {
+    color: #fc4949;
+    box-shadow: 0 0 6px 0 rgb(241, 56, 56) inset;
+}
+.effect-font4 {
+    color: #fa9728;
+    box-shadow: 0 0 6px 0 rgb(246, 150, 40) inset;
+}
+.effect-font1,
+.effect-font2,
+.effect-font3,
+.effect-font4 {
+    display: inline-block;
+    border: 1px solid;
+    padding: 2% 4%;
+}
+.task-part, .part-time, i {
+    color: #fff;
+}
+.part-time {
+    position: relative;
+}
+.same-charts {
+    height: calc(100% - 90px);
+}
+/* 第二部分 */
+.page-map {
+    height: 65%;
+}
+.same-speed {
+    height: 100%;
+}
+.main-map {
+    height: 100%;
+    display: flex;
+    flex-direction: row;
+}
+.same-chart  { 
+    width: 100%;
+    height: calc(100% - 48px);
+    background-color: transparent;
+}
+.error-task {
+    height: 100%;
+}
+.page-map {
+    width: 100%;
+    height: 60%;
+}
+.nav-title {
+    display: flex;
+    justify-content: space-between;
+}
+.nav-title  h4 {
+    flex: 2;
+    text-align: center;
+    color: #fff;
+    transform: translateX(10%);
+}
+.nav-title  .nav>li>a:focus, .nav>li>a:hover {
+    text-decoration: none;
+    background-color: transparent;
+    color: #fff;
+    border-bottom-color: transparent;
+}
+.nav-title  .nav-tabs>li.active>a, .nav-tabs>li.active>a:focus, .nav-tabs>li.active>a:hover {
+    color: #fff;
+    background-color: #48a6df;
+    border-color: transparent;
+    border-bottom-color: transparent;
+}
+.chart-nav li {
+    background-color: #002c38;
+}
+.chart-nav li a {
+    color: #fff;
+    font-weight: 400;
+    font-size: 12px;
+}
+/* 时间样式修改 */
+.nav-title .dropdown-menu{
+    color: #eee;
+    background-color: #fff;
+}
+.daterangepicker .calendar-time {
+    display: none;
+}
+.daterangepicker {
+  padding: 0 ;
+}
+.daterangepicker .input-mini {
+    margin: 0 ;
+}
+.table-condensed>tbody>tr>td, .table-condensed>tbody>tr>th, .table-condensed>tfoot>tr>td, .table-condensed>tfoot>tr>th, .table-condensed>thead>tr>td, .table-condensed>thead>tr>th {
+    padding: 1px ;
+}
+@media (min-width: 564px) {
+    .daterangepicker .ranges ul {
+        width: 92px;
+    }
+}
+.daterangepicker .calendar-table {
+    padding: 0;
+}
+.daterangepicker .calendar th, .daterangepicker .calendar td {
+    min-width: 23px;
+    font-size: 8px;
+}
+.config-demo {
+    background-color: transparent;
+    color: #fff;
+    border: none;
+    outline-style: none;
+}
+.ranges li {
+    font-size: 12px;
+    margin-bottom: 6px;
+    padding: 0px 12px;
+}
+.daterangepicker .input-mini {
+    height: 25px;
+}
+@media (min-width: 564px) {
+    .daterangepicker.ltr .calendar.left .calendar-table {
+        padding-right: 2px;
+    }
+}
+.btn-sm {
+    padding: 6px 9px;
+}
+.daterangepicker .calendar {
+    max-width: 195px;
+}
+.daterangepicker .input-mini {
+    font-size: 12px;
+    padding: 0 6px 0 5px;
+    text-align: center;
+}
+.config-date {
+    border: 1px solid #004a54;
+    background-color: #002c38;
+    border-radius: 5px !important;
+    color: #fff;
+    /* padding: 5px 0;
+    line-height: 5px; */
+    outline-style: none;
+    font-size: 16px;
+}
