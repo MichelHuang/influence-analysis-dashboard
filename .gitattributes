@@ -1,0 +1,20 @@
+# Third-party libraries — excluded from GitHub language stats
+global/** linguist-vendored
+base/** linguist-vendored
+js/echarts/** linguist-vendored
+js/*.min.js linguist-vendored
+js/jquery*.js linguist-vendored
+js/moment*.js linguist-vendored
+js/daterangepicker.js linguist-vendored
+js/jqPaginator.js linguist-vendored
+js/numberAnimate.js linguist-vendored
+js/jquery.leoTextAnimate.js linguist-vendored
+js/sweet-alert.min.js linguist-vendored
+css/bootstrap-theme.css linguist-vendored
+css/daterangepicker.css linguist-vendored
+css/normalize.css linguist-vendored
+css/swiper*.css linguist-vendored
+css/sweet-alert*.css linguist-vendored
+css/htmleaf-demo.css linguist-vendored
+css/numberAnimate.css linguist-vendored
+img/font_*/** linguist-vendored

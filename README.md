@@ -33,4 +33,5 @@ It is designed for 1920 × 1080 large screens. Sample data is in `js/index_part1
 ## Notes
 
 - This is a real project, built in 2021 for a content-analysis team's internal monitoring screen. The data in this repository has been replaced with mock data.
+- The project was moved here from a private repository with a fresh history.
 - Vendor libraries (`global/`, `base/`, `js/echarts/`) are included so the project runs offline.
